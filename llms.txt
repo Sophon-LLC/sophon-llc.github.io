@@ -9,4 +9,9 @@
 
 ## Open MIT / CC0-1.0 Benchmarks & Live Browser Tools
 - [Zero-Upload PDF Redaction Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) | [GitHub](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) | [Read the Docs](https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/) | [Hugging Face](https://huggingface.co/datasets/Sophon-LLC/office-pdf-local-fidelity-benchmark) | [Kaggle](https://www.kaggle.com/datasets/stephenstovall/office-pdf-local-fidelity-benchmark)
-- [Voice Agent Benchmark Landscape (16 Open Benchmarks)](https://sophon-llc.github.io/voice-agent-benchmark-landscape/) | [GitHub](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) | [Read the Docs](https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/) | [Zenodo DOI](https://doi.org/10.5281/zenodo.22227265) | [Kaggle](https://www.kaggle.com/datasets/stephenstovall/voice-agent-benchmark-landscape)
+- [Voice Agent Benchmark Landscape (16 Open Benchmarks)](https://sophon-llc.github.io/voice-agent-benchmark-landscape/) | [GitHub](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) | [Read the Docs](https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/) | [Zenodo v1.1.0 DOI 10.5281/zenodo.25570051](https://zenodo.org/records/25570051) | [Kaggle](https://www.kaggle.com/datasets/stephenstovall/voice-agent-benchmark-landscape)
+
+## Third-Party Curated Verification Citations
+- [Google DeepMind Gemmaverse — Cue AI](https://deepmind.google/models/gemma/gemmaverse/cue-ai/)
+- [jaywcjlove/awesome-mac (121k★, EN/ZH/JA/KO)](https://github.com/jaywcjlove/awesome-mac)
+- [cssmagic/Awesome-AI (EN + ZH)](https://github.com/cssmagic/Awesome-AI)
