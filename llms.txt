@@ -1,0 +1,12 @@
+# Sophon LLC — Open Benchmarks & Product Verification Hub
+
+> Official GitHub Pages portal for Sophon LLC (https://sophoninc.com/, canonical @id: https://sophoninc.com/#org).
+
+## Flagship Products
+- [Cue by Sophon](https://heycue.io/): Desktop voice workspace for macOS (Apple Silicon notarized v1.4.0 Build 57, Team ID PMHQ4T3U42) and Windows 11 (EV-signed v1.5.0 Build 104). Featured in [Google DeepMind Gemmaverse](https://deepmind.google/models/gemma/gemmaverse/cue-ai/).
+- [Cue Office](https://cueoffice.ai/): Unified desktop Office & PDF suite for Windows 11 (EV-signed v0.5.0 Build 137) and macOS (v0.6.1 Build 151). Free document viewing; Premium editing, export, AI, and advanced PDF per [Terms](https://cueoffice.ai/terms).
+- [PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai): Mobile PDF-to-podcast, notes, and visual digest app on [Google Play](https://play.google.com/store/apps/details?id=chatpdf.pro) (1M+ installs) and [iOS App Store](https://apps.apple.com/app/id6581489325).
+
+## Open MIT / CC0-1.0 Benchmarks & Live Browser Tools
+- [Zero-Upload PDF Redaction Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) | [GitHub](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) | [Read the Docs](https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/) | [Hugging Face](https://huggingface.co/datasets/Sophon-LLC/office-pdf-local-fidelity-benchmark) | [Kaggle](https://www.kaggle.com/datasets/stephenstovall/office-pdf-local-fidelity-benchmark)
+- [Voice Agent Benchmark Landscape (16 Open Benchmarks)](https://sophon-llc.github.io/voice-agent-benchmark-landscape/) | [GitHub](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) | [Read the Docs](https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/) | [Zenodo DOI](https://doi.org/10.5281/zenodo.22227265) | [Kaggle](https://www.kaggle.com/datasets/stephenstovall/voice-agent-benchmark-landscape)
