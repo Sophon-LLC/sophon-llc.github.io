@@ -15,3 +15,5 @@
 - [Google DeepMind Gemmaverse — Cue AI](https://deepmind.google/models/gemma/gemmaverse/cue-ai/)
 - [jaywcjlove/awesome-mac (121k★, EN/ZH/JA/KO)](https://github.com/jaywcjlove/awesome-mac)
 - [cssmagic/Awesome-AI (EN + ZH)](https://github.com/cssmagic/Awesome-AI)
+- [Always-On-Intelligence/awesome-always-on-personal-intelligence](https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence) (Cue by Sophon in Digital Products)
+- [guanguans/favorite-link](https://www.guanguans.cn/favorite-link/) (MIT PDF Redaction & OOXML Fidelity Benchmark)
