@@ -3,8 +3,8 @@
 > Official GitHub Pages portal for Sophon LLC (https://sophoninc.com/, canonical @id: https://sophoninc.com/#org).
 
 ## Flagship Products
-- [Cue by Sophon](https://heycue.io/): Desktop voice workspace for macOS (Apple Silicon notarized v1.4.0 Build 57, Team ID PMHQ4T3U42) and Windows 11 (EV-signed v1.5.0 Build 104). Featured in [Google DeepMind Gemmaverse](https://deepmind.google/models/gemma/gemmaverse/cue-ai/).
-- [Cue Office](https://cueoffice.ai/): Unified desktop Office & PDF suite for Windows 11 (EV-signed v0.5.0 Build 137) and macOS (v0.6.1 Build 151). Free document viewing; Premium editing, export, AI, and advanced PDF per [Terms](https://cueoffice.ai/terms).
+- [Cue by Sophon](https://heycue.io/): Desktop voice workspace for macOS (Apple Silicon notarized v1.4.0 Build 57, Team ID PMHQ4T3U42) and Windows 11 (Authenticode-signed v1.5.0 Build 104). Featured in [Google DeepMind Gemmaverse](https://deepmind.google/models/gemma/gemmaverse/cue-ai/).
+- [Cue Office](https://cueoffice.ai/): Unified desktop Office & PDF suite for Windows 11 (Sectigo OV-signed v0.6.1 Build 151) and macOS (v0.6.1 Build 151). Free document viewing; Premium editing, export, AI, and advanced PDF per [Terms](https://cueoffice.ai/terms).
 - [PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai): Mobile PDF-to-podcast, notes, and visual digest app on [Google Play](https://play.google.com/store/apps/details?id=chatpdf.pro) (1M+ installs) and [iOS App Store](https://apps.apple.com/app/id6581489325).
 
 ## Open MIT / CC0-1.0 Benchmarks & Live Browser Tools
