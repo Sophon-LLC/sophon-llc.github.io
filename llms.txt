@@ -17,3 +17,8 @@
 - [cssmagic/Awesome-AI (EN + ZH)](https://github.com/cssmagic/Awesome-AI)
 - [Always-On-Intelligence/awesome-always-on-personal-intelligence](https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence) (Cue by Sophon in Digital Products)
 - [guanguans/favorite-link](https://www.guanguans.cn/favorite-link/) (MIT PDF Redaction & OOXML Fidelity Benchmark)
+
+## Live Hugging Face Spaces & Org Datasets (DR 90)
+- [PDF Redaction & Metadata Leak Checker Space](https://huggingface.co/spaces/Sophon-LLC/pdf-redaction-leak-checker) (`https://sophon-llc-pdf-redaction-leak-checker.static.hf.space/`)
+- [Voice Agent Benchmark Explorer Space](https://huggingface.co/spaces/Sophon-LLC/voice-agent-benchmark-explorer) (`https://sophon-llc-voice-agent-benchmark-explorer.static.hf.space/`)
+- [Sophon-LLC/voice-agent-benchmark-landscape Org Dataset](https://huggingface.co/datasets/Sophon-LLC/voice-agent-benchmark-landscape)
