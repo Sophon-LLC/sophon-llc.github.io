@@ -127,12 +127,14 @@
     "https://github.com/ZhiningLiu1998/awesome-machine-learning-resources"
   ],
   "ecosystemIntegrations": {
-    "mcpServer": "npx -y @sophon-llc/sophon-mcp",
+    "mcpServer": "npx -y github:Sophon-LLC/sophon-mcp#v1.0.7",
     "agentSkill": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/pdf-redaction-audit",
     "githubAction": "Sophon-LLC/sophon-mcp@main",
     "sarifCodeScanning": "sophon-pdf-audit --sarif audit.sarif (OASIS SARIF 2.1.0, SOPHON-PDF-001..006)",
     "preCommitHook": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/.pre-commit-hooks.yaml",
-    "standaloneCli": "npx --yes --package=@sophon-llc/sophon-mcp sophon-pdf-audit",
+    "standaloneCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.0.7 sophon-pdf-audit",
+    "pythonStdlibCli": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/python",
+    "cloudflareRemoteMcpWorker": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/examples/remote-mcp-worker",
     "n8nWorkflow": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/n8n-pdf-redaction-gate-workflow.json",
     "openWebUiTool": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/open-webui-pdf-redaction-audit-tool.py",
     "pythonRagGuard": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/rag_pdf_redaction_guard.py",
