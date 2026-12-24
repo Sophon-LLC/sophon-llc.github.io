@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-24T04:40:00Z",
+  "organization": {
+    "@id": "https://sophoninc.com/#org",
+    "name": "Sophon LLC",
+    "url": "https://sophoninc.com/",
+    "github": "https://github.com/Sophon-LLC",
+    "huggingface": "https://huggingface.co/Sophon-LLC"
+  },
+  "products": [
+    {
+      "id": "cue-by-sophon",
+      "name": "Cue by Sophon",
+      "url": "https://heycue.io/",
+      "pricingUrl": "https://heycue.io/pricing",
+      "platforms": [
+        "macOS (v1.4.0 Build 57, Apple notarized)",
+        "Windows (v1.5.0 Build 104, Sectigo OV)"
+      ],
+      "gemmaverseUrl": "https://deepmind.google/models/gemma/gemmaverse/cue-ai/"
+    },
+    {
+      "id": "cue-office",
+      "name": "Cue Office",
+      "url": "https://cueoffice.ai/",
+      "termsUrl": "https://cueoffice.ai/terms",
+      "platforms": [
+        "Windows (v0.6.1 Build 151, Sectigo OV)",
+        "macOS (v0.6.1 Build 151)"
+      ]
+    },
+    {
+      "id": "pdf-ai",
+      "name": "PDF AI: Podcast, Notes & Visual Digest",
+      "url": "https://sophoninc.com/pdf-ai",
+      "googlePlay": "https://play.google.com/store/apps/details?id=chatpdf.pro",
+      "appStore": "https://apps.apple.com/app/id6581489325"
+    }
+  ],
+  "mcpServer": {
+    "registryName": "io.github.Sophon-LLC/sophon-mcp",
+    "version": "1.0.6",
+    "license": "MIT",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
+    "repository": "https://github.com/Sophon-LLC/sophon-mcp",
+    "documentation": "https://sophon-mcp.readthedocs.io/en/latest/",
+    "glamaDirectory": "https://glama.ai/mcp/servers/Sophon-LLC/sophon-mcp",
+    "transports": [
+      "stdio",
+      "streamable-http"
+    ],
+    "tools": [
+      "audit_pdf_file",
+      "audit_pdf_base64",
+      "list_ooxml_fixtures",
+      "get_ooxml_fixture",
+      "list_voice_benchmarks",
+      "get_voice_benchmark"
+    ]
+  },
+  "benchmarks": [
+    {
+      "id": "office-pdf-local-fidelity-benchmark",
+      "license": "MIT",
+      "url": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/",
+      "repository": "https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark",
+      "docs": "https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/",
+      "llmsTxt": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/llms.txt"
+    },
+    {
+      "id": "voice-agent-benchmark-landscape",
+      "license": "MIT / CC0-1.0",
+      "doi": "10.5281/zenodo.25570051",
+      "url": "https://sophon-llc.github.io/voice-agent-benchmark-landscape/",
+      "repository": "https://github.com/Sophon-LLC/voice-agent-benchmark-landscape",
+      "docs": "https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/",
+      "llmsTxt": "https://sophon-llc.github.io/voice-agent-benchmark-landscape/llms.txt"
+    }
+  ]
+}
