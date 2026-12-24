@@ -28,7 +28,8 @@
 - **Glama.ai MCP Directory (Official Badge, A-License Grade)**: https://glama.ai/mcp/servers/Sophon-LLC/sophon-mcp
 - **Additional Verified Third-Party Lists**: [eudk/awesome-ai-tools](https://github.com/eudk/awesome-ai-tools), [mehmetkahya0/AI-Catalog](https://github.com/mehmetkahya0/AI-Catalog), [tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers), [dhotrey/awesome-cybersec](https://github.com/dhotrey/awesome-cybersec), [huangcanan/Awesome-Large-Speech-Model](https://github.com/huangcanan/Awesome-Large-Speech-Model), [dr-mushtaq/Awesome-AI-Tools-Resources](https://github.com/dr-mushtaq/Awesome-AI-Tools-Resources), [Awesome Free AI](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/)
 
-## Agent Skills & Codex Plugin (MIT)
+## Agent Skills, Codex Plugin & DevSecOps Integrations (MIT)
 - [pdf-redaction-audit SKILL.md](https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/pdf-redaction-audit): Read-only offline PDF redaction leak & metadata audit skill for Claude Code, Codex, and Cursor (`audit_pdf_bytes_locally`).
+- **CLI, GitHub Action (SARIF 2.1.0) & `pre-commit`**: `sophon-pdf-audit --fail-on high --sarif audit.sarif` (`action.yml` + `.pre-commit-hooks.yaml` + OASIS SARIF 2.1.0 rules `SOPHON-PDF-001`–`006` for GitHub Code Scanning), plus self-hosted `n8n` workflow, Open WebUI native Python tool, and pure-Python RAG pre-ingestion guard under `examples/integrations/`.
 - [Portable Agent Plugin 1.0.0 Manifest](https://github.com/Sophon-LLC/sophon-mcp/blob/main/plugin.json) | [Security Policy](https://github.com/Sophon-LLC/sophon-mcp/blob/main/SECURITY.md)
 - [Glama Official Listing](https://glama.ai/mcp/servers/Sophon-LLC/sophon-mcp) | [RSS 2.0 Feed](https://sophon-llc.github.io/feed.xml)

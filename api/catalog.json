@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-24T07:01:00Z",
+  "updatedAt": "2026-12-24T07:25:00Z",
   "organization": {
     "@id": "https://sophoninc.com/#org",
     "name": "Sophon LLC",
@@ -51,12 +51,10 @@
       "streamable-http"
     ],
     "tools": [
-      "audit_pdf_file",
-      "audit_pdf_base64",
-      "list_ooxml_fixtures",
-      "get_ooxml_fixture",
-      "list_voice_benchmarks",
-      "get_voice_benchmark"
+      "audit_pdf_bytes_locally",
+      "search_voice_agent_benchmarks",
+      "get_voice_benchmark_by_id",
+      "list_pdf_ooxml_fixtures"
     ]
   },
   "benchmarks": [
@@ -129,6 +127,7 @@
     "mcpServer": "npx -y @sophon-llc/sophon-mcp",
     "agentSkill": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/pdf-redaction-audit",
     "githubAction": "Sophon-LLC/sophon-mcp@main",
+    "sarifCodeScanning": "sophon-pdf-audit --sarif audit.sarif (OASIS SARIF 2.1.0, SOPHON-PDF-001..006)",
     "preCommitHook": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/.pre-commit-hooks.yaml",
     "standaloneCli": "npx --yes --package=@sophon-llc/sophon-mcp sophon-pdf-audit",
     "n8nWorkflow": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/n8n-pdf-redaction-gate-workflow.json",
