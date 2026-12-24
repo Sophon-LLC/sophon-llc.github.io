@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:05:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:14:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP Adds Zero-Dependency Python CLI, Stateless Cloudflare Workers Remote MCP &amp; OIDC Trusted Publishing</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/tree/main/examples/remote-mcp-worker</link>
+      <guid isPermaLink="false">sophon-mcp-python-worker-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 09:14:00 +0000</pubDate>
+      <description>Sophon-LLC/sophon-mcp now includes a pure Python 3.10+ stdlib CLI package (python/, matching OASIS SARIF 2.1.0 rules SOPHON-PDF-001..006), a zero-persistence stateless Cloudflare Workers Streamable HTTP MCP server (examples/remote-mcp-worker/), and npm/PyPI OIDC Trusted Publishing workflows.</description>
+    </item>
     <item>
       <title>Sophon MCP v1.0.7 + PDF Redaction Audit Agent Skill Live Across Official MCP Registry, Glama, and OSINT/Security Catalogs</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp</link>
