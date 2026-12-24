@@ -16,7 +16,7 @@
       "pricingUrl": "https://heycue.io/pricing",
       "platforms": [
         "macOS (v1.4.0 Build 57, Apple notarized)",
-        "Windows (v1.5.0 Build 104, Sectigo OV)"
+        "Windows (v1.5.0 Build 104, SSL.com EV)"
       ],
       "gemmaverseUrl": "https://deepmind.google/models/gemma/gemmaverse/cue-ai/"
     },
@@ -25,6 +25,9 @@
       "name": "Cue Office",
       "url": "https://cueoffice.ai/",
       "termsUrl": "https://cueoffice.ai/terms",
+      "redactionCheckerUrl": "https://cueoffice.ai/tools/pdf-redaction-checker",
+      "llmsTxt": "https://cueoffice.ai/llms.txt",
+      "padXml": "https://cueoffice.ai/pad.xml",
       "platforms": [
         "Windows (v0.6.1 Build 151, Sectigo OV)",
         "macOS (v0.6.1 Build 151)"
@@ -61,7 +64,8 @@
     {
       "id": "office-pdf-local-fidelity-benchmark",
       "license": "MIT",
-      "url": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/",
+      "url": "https://cueoffice.ai/tools/pdf-redaction-checker",
+      "mirrorUrl": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/",
       "repository": "https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark",
       "docs": "https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/",
       "llmsTxt": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/llms.txt"
@@ -124,7 +128,10 @@
     "https://github.com/yazgx97/MLSecOps-DevSecOps-Awesome",
     "https://github.com/NHTanvir/awesome-ai-dev-tools",
     "https://github.com/xyNNN/awesome-mac",
-    "https://github.com/ZhiningLiu1998/awesome-machine-learning-resources"
+    "https://github.com/ZhiningLiu1998/awesome-machine-learning-resources",
+    "https://github.com/rohitg00/awesome-claude-code-toolkit",
+    "https://github.com/LinuxSuRen/awesome-ai",
+    "https://github.com/lucifertrj/Awesome-RAG"
   ],
   "ecosystemIntegrations": {
     "mcpServer": "npx -y github:Sophon-LLC/sophon-mcp#v1.0.7",

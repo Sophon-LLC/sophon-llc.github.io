@@ -6,10 +6,17 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:35:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Live on Cue Office: 15-Locale Zero-Upload PDF Redaction Checker, llms.txt &amp; PAD XML</title>
+      <link>https://cueoffice.ai/tools/pdf-redaction-checker</link>
+      <guid isPermaLink="false">cueoffice-live-pdf-redaction-checker-15-locales-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 14:30:00 +0000</pubDate>
+      <description>Cue Office (cueoffice.ai) now hosts the canonical zero-upload client-side PDF redaction and hidden metadata checker across 15 locales (en, ko, ja, pt-br, es, zh-tw, de, fr, it, pl, vi, id, th, ar, zh-cn), alongside cueoffice.ai/llms.txt and cueoffice.ai/pad.xml.</description>
+    </item>
     <item>
       <title>4-Surface Geometric PDF Redaction Parity: &lt;4pt Table Rule Filtering, CMYK Dark Boxes, /Length Boundaries &amp; Annotation /Contents</title>
-      <link>https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/</link>
+      <link>https://cueoffice.ai/tools/pdf-redaction-checker</link>
       <guid isPermaLink="false">sophon-pdf-geometric-parity-2026-12-24</guid>
       <pubDate>Thu, 24 Dec 2026 09:35:00 +0000</pubDate>
       <description>Unified geometric text-to-box overlap (0 g, 0 0 0 rg, 0 0 0 1 k CMYK), &lt;4pt thin table rule filtering, strict 1.0 g white-box boundaries, /Length stream slicing, multi-stage filter transparency, and unflattened /Annots /Contents detection across Sophon MCP (Node + SARIF 2.1.0), Python CLI/Open WebUI/RAG guard, and the Zero-Upload Browser PDF Redaction Checker.</description>
