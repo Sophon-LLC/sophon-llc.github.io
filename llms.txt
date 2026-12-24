@@ -23,4 +23,4 @@
 - [Voice Agent Benchmark Explorer Space](https://huggingface.co/spaces/Sophon-LLC/voice-agent-benchmark-explorer) (`https://sophon-llc-voice-agent-benchmark-explorer.static.hf.space/`)
 - [Sophon-LLC/voice-agent-benchmark-landscape Org Dataset](https://huggingface.co/datasets/Sophon-LLC/voice-agent-benchmark-landscape)
 
-- **Sophon MCP Server (MIT, stdio + Streamable HTTP)**: https://github.com/Sophon-LLC/sophon-mcp (v1.0.4 — zero-dependency read-only MCP server for local in-memory raw + /FlateDecode PDF redaction/metadata leak auditing and querying 16 open voice-agent benchmarks + 25 PDF/OOXML fidelity fixtures)
+- **Sophon MCP Server (MIT, stdio + Streamable HTTP)**: https://github.com/Sophon-LLC/sophon-mcp (v1.0.5 — zero-dependency read-only MCP server for local in-memory raw + /FlateDecode PDF redaction/metadata leak auditing and querying 16 open voice-agent benchmarks + 25 PDF/OOXML fidelity fixtures)
