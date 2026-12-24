@@ -1,0 +1,39 @@
+# Sophon LLC — Open Benchmarks & Product Verification Hub
+
+> Official GitHub Pages portal for Sophon LLC (https://sophoninc.com/, canonical @id: https://sophoninc.com/#org).
+
+## Flagship Products
+- [Cue by Sophon](https://heycue.io/): Desktop voice workspace for macOS (Apple Silicon notarized v1.4.0 Build 57, Team ID PMHQ4T3U42) and Windows 11 (Authenticode-signed v1.5.0 Build 104). Featured in [Google DeepMind Gemmaverse](https://deepmind.google/models/gemma/gemmaverse/cue-ai/).
+- [Cue Office](https://cueoffice.ai/): Unified desktop Office & PDF suite for Windows 11 (Sectigo OV-signed v0.6.1 Build 151) and macOS (v0.6.1 Build 151). Free document viewing; Premium editing, export, AI, and advanced PDF per [Terms](https://cueoffice.ai/terms).
+- [PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai): Mobile PDF-to-podcast, notes, and visual digest app on [Google Play](https://play.google.com/store/apps/details?id=chatpdf.pro) (1M+ installs) and [iOS App Store](https://apps.apple.com/app/id6581489325).
+
+## Open MIT / CC0-1.0 Benchmarks & Live Browser Tools
+- [Zero-Upload PDF Redaction Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) | [GitHub](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) | [Read the Docs](https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/) | [Hugging Face](https://huggingface.co/datasets/Sophon-LLC/office-pdf-local-fidelity-benchmark) | [Kaggle](https://www.kaggle.com/datasets/stephenstovall/office-pdf-local-fidelity-benchmark)
+- [Voice Agent Benchmark Landscape (16 Open Benchmarks)](https://sophon-llc.github.io/voice-agent-benchmark-landscape/) | [GitHub](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) | [Read the Docs](https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/) | [Zenodo v1.1.0 DOI 10.5281/zenodo.25570051](https://zenodo.org/records/25570051) | [Kaggle](https://www.kaggle.com/datasets/stephenstovall/voice-agent-benchmark-landscape)
+
+## Third-Party Curated Verification Citations
+- [Google DeepMind Gemmaverse — Cue AI](https://deepmind.google/models/gemma/gemmaverse/cue-ai/)
+- [jaywcjlove/awesome-mac (121k★, EN/ZH/JA/KO)](https://github.com/jaywcjlove/awesome-mac)
+- [cssmagic/Awesome-AI (EN + ZH)](https://github.com/cssmagic/Awesome-AI)
+- [Always-On-Intelligence/awesome-always-on-personal-intelligence](https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence) (Cue by Sophon in Digital Products)
+- [guanguans/favorite-link](https://www.guanguans.cn/favorite-link/) (MIT PDF Redaction & OOXML Fidelity Benchmark)
+
+## Live Hugging Face Spaces & Org Datasets (DR 90)
+- [PDF Redaction & Metadata Leak Checker Space](https://huggingface.co/spaces/Sophon-LLC/pdf-redaction-leak-checker) (`https://sophon-llc-pdf-redaction-leak-checker.static.hf.space/`)
+- [Voice Agent Benchmark Explorer Space](https://huggingface.co/spaces/Sophon-LLC/voice-agent-benchmark-explorer) (`https://sophon-llc-voice-agent-benchmark-explorer.static.hf.space/`)
+- [Sophon-LLC/voice-agent-benchmark-landscape Org Dataset](https://huggingface.co/datasets/Sophon-LLC/voice-agent-benchmark-landscape)
+
+- **Sophon MCP Server (MIT, stdio + Streamable HTTP)**: https://github.com/Sophon-LLC/sophon-mcp (v1.0.6 (Official MCP Registry: io.github.Sophon-LLC/sophon-mcp) — zero-dependency read-only MCP server for local in-memory raw + /FlateDecode PDF redaction/metadata leak auditing and querying 16 open voice-agent benchmarks + 25 PDF/OOXML fidelity fixtures)
+- **Sophon MCP Docs (Read the Docs)**: https://sophon-mcp.readthedocs.io/en/latest/
+- **Glama.ai MCP Directory (Official Badge, A-License Grade)**: https://glama.ai/mcp/servers/Sophon-LLC/sophon-mcp
+- **Additional Verified Third-Party Lists**: [eudk/awesome-ai-tools](https://github.com/eudk/awesome-ai-tools), [mehmetkahya0/AI-Catalog](https://github.com/mehmetkahya0/AI-Catalog), [tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers), [dhotrey/awesome-cybersec](https://github.com/dhotrey/awesome-cybersec), [huangcanan/Awesome-Large-Speech-Model](https://github.com/huangcanan/Awesome-Large-Speech-Model), [dr-mushtaq/Awesome-AI-Tools-Resources](https://github.com/dr-mushtaq/Awesome-AI-Tools-Resources), [Awesome Free AI](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/)
+
+## Machine-Readable Discovery Endpoints
+- Catalog JSON API: https://sophon-llc.github.io/api/catalog.json
+- OpenAPI 3.1 Spec: https://sophon-llc.github.io/openapi.json
+- AI Plugin Manifest: https://sophon-llc.github.io/.well-known/ai-plugin.json
+- MCP Manifest: https://sophon-llc.github.io/.well-known/mcp.json
+- MCP Server Card: https://sophon-llc.github.io/.well-known/mcp/server-card.json
+- RSS 2.0 Feed: https://sophon-llc.github.io/feed.xml
+- Sitemap: https://sophon-llc.github.io/sitemap.xml
+- Agent Skill (SKILL.md): https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/pdf-redaction-audit
