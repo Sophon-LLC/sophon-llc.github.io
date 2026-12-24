@@ -13,6 +13,9 @@
 
 ## Third-Party Curated Verification Citations
 - [Google DeepMind Gemmaverse — Cue AI](https://deepmind.google/models/gemma/gemmaverse/cue-ai/)
+- **B2B Software Directories (Cue Office)**: [G2](https://www.g2.com/products/cue-office/reviews) · [Capterra](https://www.capterra.com/p/10285602/Cue-Office/) · [GetApp](https://www.getapp.com/all-software/a/cue-office/) · [Software Advice](https://www.softwareadvice.com/product/792924-Cue-Office/)
+- **B2B Software Directories (Cue by Sophon)**: [G2](https://www.g2.com/products/sophon-llc-cue/reviews) · [Capterra](https://www.capterra.com/p/10285873/Cue/) · [GetApp](https://www.getapp.com/all-software/a/cue-7/) · [Software Advice](https://www.softwareadvice.com/product/793193-Cue/)
+- [sickn33/agentic-awesome-skills (`pdf-redaction-audit`, 54k★)](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pdf-redaction-audit/SKILL.md)
 - [jaywcjlove/awesome-mac (121k★, EN/ZH/JA/KO)](https://github.com/jaywcjlove/awesome-mac)
 - [cssmagic/Awesome-AI (EN + ZH)](https://github.com/cssmagic/Awesome-AI)
 - [Always-On-Intelligence/awesome-always-on-personal-intelligence](https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence) (Cue by Sophon in Digital Products)

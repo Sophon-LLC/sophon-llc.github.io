@@ -18,7 +18,13 @@
         "macOS (v1.4.0 Build 57, Apple notarized)",
         "Windows (v1.5.0 Build 104, SSL.com EV)"
       ],
-      "gemmaverseUrl": "https://deepmind.google/models/gemma/gemmaverse/cue-ai/"
+      "gemmaverseUrl": "https://deepmind.google/models/gemma/gemmaverse/cue-ai/",
+      "b2bDirectories": {
+        "g2": "https://www.g2.com/products/sophon-llc-cue/reviews",
+        "capterra": "https://www.capterra.com/p/10285873/Cue/",
+        "getapp": "https://www.getapp.com/all-software/a/cue-7/",
+        "softwareAdvice": "https://www.softwareadvice.com/product/793193-Cue/"
+      }
     },
     {
       "id": "cue-office",
@@ -28,6 +34,12 @@
       "redactionCheckerUrl": "https://cueoffice.ai/tools/pdf-redaction-checker",
       "llmsTxt": "https://cueoffice.ai/llms.txt",
       "padXml": "https://cueoffice.ai/pad.xml",
+      "b2bDirectories": {
+        "g2": "https://www.g2.com/products/cue-office/reviews",
+        "capterra": "https://www.capterra.com/p/10285602/Cue-Office/",
+        "getapp": "https://www.getapp.com/all-software/a/cue-office/",
+        "softwareAdvice": "https://www.softwareadvice.com/product/792924-Cue-Office/"
+      },
       "platforms": [
         "Windows (v0.6.1 Build 151, Sectigo OV)",
         "macOS (v0.6.1 Build 151)"
