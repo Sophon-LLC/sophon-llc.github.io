@@ -1,7 +1,7 @@
 {
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF redactions and metadata leaks, OOXML fidelity fixture lookups, and 16-benchmark voice-agent dataset queries.",
   "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
   "repository": "https://github.com/Sophon-LLC/sophon-mcp",

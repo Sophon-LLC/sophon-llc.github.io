@@ -40,7 +40,7 @@
   ],
   "mcpServer": {
     "registryName": "io.github.Sophon-LLC/sophon-mcp",
-    "version": "1.0.6",
+    "version": "1.0.7",
     "license": "MIT",
     "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
     "repository": "https://github.com/Sophon-LLC/sophon-mcp",

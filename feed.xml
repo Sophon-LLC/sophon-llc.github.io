@@ -8,14 +8,14 @@
     <language>en-us</language>
     <lastBuildDate>Thu, 24 Dec 2026 05:05:00 +0000</lastBuildDate>
     <item>
-      <title>Sophon MCP v1.0.6 + PDF Redaction Audit Agent Skill Live Across Official MCP Registry, Glama, and OSINT/Security Catalogs</title>
+      <title>Sophon MCP v1.0.7 + PDF Redaction Audit Agent Skill Live Across Official MCP Registry, Glama, and OSINT/Security Catalogs</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp</link>
       <guid isPermaLink="false">sophon-mcp-ecosystem-2026-12-24</guid>
       <pubDate>Thu, 24 Dec 2026 06:28:00 GMT</pubDate>
       <description>Zero-dependency MIT local MCP server (audit_pdf_bytes_locally) and Agent Skill (skills/pdf-redaction-audit/SKILL.md) with Dependabot and SHA-pinned GitHub Actions, verified live on Official MCP Registry, Glama.ai, skills.sh, and Awesome-AI-OSINT.</description>
     </item>
     <item>
-      <title>Sophon MCP v1.0.6 + pdf-redaction-audit Agent Skill (Official MCP Registry)</title>
+      <title>Sophon MCP v1.0.7 + pdf-redaction-audit Agent Skill (Official MCP Registry)</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp</link>
       <guid isPermaLink="true">https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/pdf-redaction-audit</guid>
       <pubDate>Thu, 24 Dec 2026 05:00:00 +0000</pubDate>
