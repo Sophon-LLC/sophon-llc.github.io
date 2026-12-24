@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-24T07:25:00Z",
+  "updatedAt": "2026-12-24T07:38:00Z",
   "organization": {
     "@id": "https://sophoninc.com/#org",
     "name": "Sophon LLC",
@@ -121,7 +121,8 @@
     "https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/",
     "https://github.com/hanishrao/collective-ai-tools",
     "https://github.com/Billy1900/Awesome-AI-for-cybersecurity",
-    "https://github.com/yazgx97/MLSecOps-DevSecOps-Awesome"
+    "https://github.com/yazgx97/MLSecOps-DevSecOps-Awesome",
+    "https://github.com/NHTanvir/awesome-ai-dev-tools"
   ],
   "ecosystemIntegrations": {
     "mcpServer": "npx -y @sophon-llc/sophon-mcp",
