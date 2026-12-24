@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-24T06:28:00Z",
+  "updatedAt": "2026-12-24T07:01:00Z",
   "organization": {
     "@id": "https://sophoninc.com/#org",
     "name": "Sophon LLC",
@@ -120,6 +120,20 @@
     "https://github.com/cipher387/osint_stuff_tool_collection",
     "https://github.com/guanguans/favorite-link",
     "https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence",
-    "https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/"
-  ]
+    "https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/",
+    "https://github.com/hanishrao/collective-ai-tools",
+    "https://github.com/Billy1900/Awesome-AI-for-cybersecurity",
+    "https://github.com/yazgx97/MLSecOps-DevSecOps-Awesome"
+  ],
+  "ecosystemIntegrations": {
+    "mcpServer": "npx -y @sophon-llc/sophon-mcp",
+    "agentSkill": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/pdf-redaction-audit",
+    "githubAction": "Sophon-LLC/sophon-mcp@main",
+    "preCommitHook": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/.pre-commit-hooks.yaml",
+    "standaloneCli": "npx --yes --package=@sophon-llc/sophon-mcp sophon-pdf-audit",
+    "n8nWorkflow": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/n8n-pdf-redaction-gate-workflow.json",
+    "openWebUiTool": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/open-webui-pdf-redaction-audit-tool.py",
+    "pythonRagGuard": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/rag_pdf_redaction_guard.py",
+    "remediationLoopGuide": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/remediation-loop-qpdf-mat2.md"
+  }
 }
