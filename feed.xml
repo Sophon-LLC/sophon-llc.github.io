@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:14:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:35:00 +0000</lastBuildDate>
+    <item>
+      <title>4-Surface Geometric PDF Redaction Parity: &lt;4pt Table Rule Filtering, CMYK Dark Boxes, /Length Boundaries &amp; Annotation /Contents</title>
+      <link>https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/</link>
+      <guid isPermaLink="false">sophon-pdf-geometric-parity-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 09:35:00 +0000</pubDate>
+      <description>Unified geometric text-to-box overlap (0 g, 0 0 0 rg, 0 0 0 1 k CMYK), &lt;4pt thin table rule filtering, strict 1.0 g white-box boundaries, /Length stream slicing, multi-stage filter transparency, and unflattened /Annots /Contents detection across Sophon MCP (Node + SARIF 2.1.0), Python CLI/Open WebUI/RAG guard, and the Zero-Upload Browser PDF Redaction Checker.</description>
+    </item>
     <item>
       <title>Sophon MCP Adds Zero-Dependency Python CLI, Stateless Cloudflare Workers Remote MCP &amp; OIDC Trusted Publishing</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp/tree/main/examples/remote-mcp-worker</link>
