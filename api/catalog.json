@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-24T05:38:00Z",
+  "updatedAt": "2026-12-24T06:28:00Z",
   "organization": {
     "@id": "https://sophoninc.com/#org",
     "name": "Sophon LLC",
@@ -103,5 +103,23 @@
       "https://github.com/dr-mushtaq/Awesome-AI-Tools-Resources",
       "https://github.com/huangcanan/Awesome-Large-Speech-Model"
     ]
-  }
+  },
+  "distributions": {
+    "skillsSh": "https://skills.sh/Sophon-LLC/sophon-mcp/pdf-redaction-audit",
+    "gitBook": "https://sophoninc.gitbook.io/sophoninc-docs/"
+  },
+  "verifiedThirdPartyCatalogs": [
+    "https://github.com/ubikron/Awesome-AI-OSINT",
+    "https://github.com/abordage/awesome-mcp",
+    "https://github.com/tolkonepiu/best-of-mcp-servers",
+    "https://github.com/launchapp-dev/awesome-ai-coding-tools",
+    "https://github.com/dr-mushtaq/Awesome-AI-Tools-Resources",
+    "https://github.com/huangcanan/Awesome-Large-Speech-Model",
+    "https://github.com/dhotrey/awesome-cybersec",
+    "https://github.com/HITsz-TMG/Awesome-Speech-Centric-Interaction",
+    "https://github.com/cipher387/osint_stuff_tool_collection",
+    "https://github.com/guanguans/favorite-link",
+    "https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence",
+    "https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/"
+  ]
 }
