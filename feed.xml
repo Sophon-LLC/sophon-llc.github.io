@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:35:00 +0000</lastBuildDate>
+    <item>
+      <title>Global 15-Locale Rollout: Cue Office Zero-Upload OOXML (.docx/.xlsx/.pptx) Security Checker with Full hreflang &amp; Arabic RTL</title>
+      <link>https://cueoffice.ai/tools/ooxml-security-checker</link>
+      <guid isPermaLink="false">cueoffice-ooxml-security-checker-15-locales-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 13:35:00 +0000</pubDate>
+      <description>Cue Office expands its zero-upload, CSP connect-src 'none' browser OOXML (.docx/.xlsx/.pptx) security &amp; outbound leak checker to all 15 localized routes (en, zh-cn, zh-tw, ja, ko, pt-br, es, de, fr, it, pl, vi, id, th, ar with native RTL layout), complete with 16-entry hreflang alternates, localized WebApplication + FAQPage JSON-LD, XSS-immune textContent-only DOM, and 100% parity with Sophon MCP v1.1.0.</description>
+    </item>
     <item>
       <title>Live on Cue Office: Zero-Upload Browser OOXML (.docx/.xlsx/.pptx) Security &amp; Outbound Leak Checker (Engine v1.1.0, CSP connect-src 'none')</title>
       <link>https://cueoffice.ai/tools/ooxml-security-checker</link>
