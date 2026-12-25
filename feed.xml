@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:40:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP v1.1.0 + Agent Plugins v1.1.0 + Cue Office A2A/RFC 9727 Discovery: Offline OOXML (.docx/.xlsx/.pptx) Security Auditor, Invisible Unicode Scanner &amp; MCP 2025-06-18</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.1.0</link>
+      <guid isPermaLink="false">sophon-mcp-v110-agent-plugins-v110-ooxml-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 12:40:00 +0000</pubDate>
+      <description>Sophon MCP v1.1.0 (Official MCP Registry io.github.Sophon-LLC/sophon-mcp) and Sophon-LLC/agent-plugins v1.1.0 launch zero-dependency offline OOXML (.docx/.xlsx/.pptx) security &amp; outbound leak auditing (Node + Python stdlib + SARIF 2.1.0 + 6th MIT skill ooxml-leak-audit: macros, DDE/web formulas, external beacons, XXE, Zip-Slip, duplicate shadowing, tracked deletions, vanished text, veryHidden sheets, speaker notes, UTF-16 &amp; ZIP64), invisible Unicode prompt-injection scanning, MCP 2025-06-18 Resources &amp; Prompts, and A2A /.well-known/agent-card.json + RFC 9727 /.well-known/api-catalog on cueoffice.ai.</description>
+    </item>
     <item>
       <title>Sophon MCP v1.0.10 + Agent Plugins v1.0.4 + Browser Engine v2.0.1: Forward-Lexing Annotation Hardening, Shoelace Rotated Polygon Filter &amp; Fail-Safe Unclosed Delimiter Recovery</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.0.10</link>

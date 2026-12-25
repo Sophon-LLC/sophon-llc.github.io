@@ -36,6 +36,8 @@
       "llmsTxt": "https://cueoffice.ai/llms.txt",
       "llmsFullTxt": "https://cueoffice.ai/llms-full.txt",
       "mcpServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
+      "a2aAgentCard": "https://cueoffice.ai/.well-known/agent-card.json",
+      "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
       "padXml": "https://cueoffice.ai/pad.xml",
       "b2bDirectories": {
         "g2": "https://www.g2.com/products/cue-office/reviews",
@@ -58,13 +60,13 @@
   ],
   "mcpServer": {
     "registryName": "io.github.Sophon-LLC/sophon-mcp",
-    "version": "1.0.10",
-    "protocolVersion": "2025-03-26",
+    "version": "1.1.0",
+    "protocolVersion": "2025-06-18",
     "license": "MIT",
     "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
     "serverCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
     "repository": "https://github.com/Sophon-LLC/sophon-mcp",
-    "documentation": "https://sophon-mcp.readthedocs.io/en/latest/",
+    "documentation": "https://cueoffice.ai/docs/mcp",
     "glamaDirectory": "https://glama.ai/mcp/servers/Sophon-LLC/sophon-mcp",
     "tensorBlockDirectory": "https://www.tensorblock.co/mcp/servers/github-sophon-llc-sophon-mcp-d1662171",
     "transports": [
@@ -73,9 +75,20 @@
     ],
     "tools": [
       "audit_pdf_bytes_locally",
+      "audit_ooxml_locally",
+      "scan_invisible_unicode",
       "search_voice_agent_benchmarks",
       "get_voice_benchmark_by_id",
       "list_pdf_ooxml_fixtures"
+    ],
+    "resources": [
+      "sophon://catalog/voice-agent-benchmarks",
+      "sophon://catalog/pdf-ooxml-fixtures",
+      "sophon://guides/outbound-document-audit"
+    ],
+    "prompts": [
+      "audit-outbound-office-file",
+      "compare-voice-agent-benchmarks"
     ]
   },
   "benchmarks": [
@@ -99,12 +112,13 @@
     }
   ],
   "agentPluginsMarketplace": {
-    "version": "1.0.4",
+    "version": "1.1.0",
     "license": "MIT",
     "repository": "https://github.com/Sophon-LLC/agent-plugins",
     "documentation": "https://cueoffice.ai/docs/skills",
     "skills": [
       "pdf-redaction-audit",
+      "ooxml-leak-audit",
       "unicode-invisible-scanner",
       "meeting-notes-protocol",
       "mac-app-trust-check",
@@ -119,6 +133,8 @@
     "securityPolicyUrl": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/SECURITY.md",
     "tools": [
       "audit_pdf_bytes_locally",
+      "audit_ooxml_locally",
+      "scan_invisible_unicode",
       "search_voice_agent_benchmarks",
       "get_voice_benchmark_by_id",
       "list_pdf_ooxml_fixtures"
@@ -165,12 +181,14 @@
     "https://github.com/lucifertrj/Awesome-RAG"
   ],
   "ecosystemIntegrations": {
-    "mcpServer": "npx -y github:Sophon-LLC/sophon-mcp#v1.0.10",
+    "mcpServer": "npx -y github:Sophon-LLC/sophon-mcp#v1.1.0",
     "agentSkill": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/pdf-redaction-audit",
+    "ooxmlAuditSkill": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/ooxml-leak-audit",
     "githubAction": "Sophon-LLC/sophon-mcp@main",
-    "sarifCodeScanning": "sophon-pdf-audit --sarif audit.sarif (OASIS SARIF 2.1.0, SOPHON-PDF-001..006)",
+    "sarifCodeScanning": "sophon-pdf-audit / sophon-ooxml-audit --sarif audit.sarif (OASIS SARIF 2.1.0)",
     "preCommitHook": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/.pre-commit-hooks.yaml",
-    "standaloneCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.0.10 sophon-pdf-audit",
+    "standaloneCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.1.0 sophon-pdf-audit",
+    "standaloneOoxmlCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.1.0 sophon-ooxml-audit",
     "pythonStdlibCli": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/python",
     "cloudflareRemoteMcpWorker": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/examples/remote-mcp-worker",
     "n8nWorkflow": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/n8n-pdf-redaction-gate-workflow.json",

@@ -1,0 +1,61 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Cue Office & Sophon Local Security Agent Ecosystem",
+  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security/audit tools (io.github.Sophon-LLC/sophon-mcp v1.1.0: PDF redaction, OOXML DOCX/XLSX/PPTX security & leak auditing, invisible Unicode prompt-injection scanning, 25 fidelity fixtures, 17 voice-agent benchmarks), 6 MIT Agent Skills (Sophon-LLC/agent-plugins v1.1.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
+  "url": "https://cueoffice.ai/",
+  "documentationUrl": "https://cueoffice.ai/docs",
+  "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
+  "version": "1.1.0",
+  "provider": {
+    "organization": "Sophon LLC",
+    "url": "https://sophoninc.com/"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/markdown"
+  ],
+  "skills": [
+    {
+      "id": "audit-pdf-bytes-locally",
+      "name": "Offline PDF Redaction & Metadata Audit",
+      "description": "Zero-upload static audit of PDF bytes and /FlateDecode streams for fake black-box overlays, /Info + XMP metadata (including /ObjStm), unflattened /AcroForm fields, /Annots /Contents, and incremental %%EOF revisions.",
+      "tags": ["pdf", "redaction", "security", "sarif", "offline", "mcp"]
+    },
+    {
+      "id": "audit-ooxml-locally",
+      "name": "Offline OOXML (DOCX/XLSX/PPTX) Security & Leak Audit",
+      "description": "Zero-upload static audit of DOCX, XLSX, and PPTX archives (UTF-8/UTF-16, ZIP/ZIP64) for VBA/XLM/ActiveX macros, Word/Excel DDE & web formulas, external beacons, XXE, Zip-Slip, duplicate ZIP shadowing, tracked deletions, vanished text, veryHidden sheets, comments, speaker notes, residual metadata, and hidden Unicode injections.",
+      "tags": ["ooxml", "docx", "xlsx", "pptx", "security", "dlp", "sarif", "offline", "mcp"]
+    },
+    {
+      "id": "scan-invisible-unicode",
+      "name": "Invisible Unicode & Prompt-Injection Scanner",
+      "description": "Offline detection and ASCII Tag decoding for zero-width characters, Bidi Trojan Source overrides (U+202E), and invisible Unicode Tag payloads (U+E0000..U+E007F).",
+      "tags": ["unicode", "prompt-injection", "trojan-source", "security", "offline"]
+    },
+    {
+      "id": "query-open-benchmarks",
+      "name": "Voice-Agent & Document Fidelity Benchmark Lookup",
+      "description": "Search and query 17 source-audited public voice-agent benchmarks (Zenodo DOI 10.5281/zenodo.25570051) and 25 deterministic PDF/OOXML fidelity fixtures.",
+      "tags": ["benchmarks", "voice-agent", "ooxml", "evaluation", "open-data"]
+    }
+  ],
+  "extensions": {
+    "mcpServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
+    "mcpDiscovery": "https://cueoffice.ai/.well-known/mcp.json",
+    "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
+    "llmsIndex": "https://cueoffice.ai/llms.txt",
+    "llmsFull": "https://cueoffice.ai/llms-full.txt",
+    "officialMcpRegistry": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
+    "agentPluginsMarketplace": "https://github.com/Sophon-LLC/agent-plugins"
+  }
+}

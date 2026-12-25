@@ -1,16 +1,16 @@
 {
   "version": "1.0",
-  "protocolVersion": "2025-03-26",
+  "protocolVersion": "2025-06-18",
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP",
-  "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF redactions and metadata leaks, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for offline auditing of PDF redactions/metadata, OOXML (.docx/.xlsx/.pptx) security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
   "serverInfo": {
     "name": "io.github.Sophon-LLC/sophon-mcp",
     "title": "Sophon MCP",
-    "version": "1.0.10",
-    "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF redactions and metadata leaks, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+    "version": "1.1.0",
+    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for offline auditing of PDF redactions/metadata, OOXML (.docx/.xlsx/.pptx) security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
     "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
-    "documentationUrl": "https://sophon-mcp.readthedocs.io/en/latest/"
+    "documentationUrl": "https://cueoffice.ai/docs/mcp"
   },
   "transport": {
     "type": "stdio"
@@ -22,12 +22,39 @@
   "capabilities": {
     "tools": {
       "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
     }
   },
   "tools": [
     {
       "name": "audit_pdf_bytes_locally",
       "description": "Single-pass O(N) offline PDF auditor inspecting raw bytes and single-stage FlateDecode streams for black-box redaction overlays, residual /Info and XMP metadata, unflattened annotations/forms, and incremental %%EOF revisions (zero uploads).",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "audit_ooxml_locally",
+      "description": "Zero-dependency offline OOXML (.docx/.xlsx/.pptx) security and outbound leak auditor detecting macros/ActiveX/XLM, Word/Excel DDE & web formulas, external relationship beacons, XML XXE, Zip-Slip & duplicate ZIP shadowing, tracked deletions, vanished text, veryHidden sheets, comments, speaker notes, metadata/customXml, cached Excel formula errors, and embedded invisible Unicode prompt injections.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "scan_invisible_unicode",
+      "description": "Offline scanner for zero-width characters, Bidi Trojan Source overrides, and invisible Unicode Tag payloads (U+E0000..U+E007F) with automatic ASCII Tag decoding.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -66,16 +93,45 @@
       }
     }
   ],
+  "resources": [
+    {
+      "uri": "sophon://catalog/voice-agent-benchmarks",
+      "name": "voice-agent-benchmarks",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "sophon://catalog/pdf-ooxml-fixtures",
+      "name": "pdf-ooxml-fixtures",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "sophon://guides/outbound-document-audit",
+      "name": "outbound-document-audit",
+      "mimeType": "text/markdown"
+    }
+  ],
+  "prompts": [
+    {
+      "name": "audit-outbound-office-file",
+      "description": "Run a complete local pre-share or pre-RAG security and privacy audit on a PDF, DOCX, XLSX, or PPTX file."
+    },
+    {
+      "name": "compare-voice-agent-benchmarks",
+      "description": "Query and compare the 17 source-audited public voice-agent benchmarks for a specific evaluation goal."
+    }
+  ],
   "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
   "repository": "https://github.com/Sophon-LLC/sophon-mcp",
-  "documentation": "https://sophon-mcp.readthedocs.io/en/latest/",
+  "documentation": "https://cueoffice.ai/docs/mcp",
   "_meta": {
     "canonicalApexServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
+    "a2aAgentCard": "https://cueoffice.ai/.well-known/agent-card.json",
+    "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
     "developerDocs": "https://cueoffice.ai/docs/mcp",
     "agentPluginsMarketplace": {
-      "version": "1.0.4",
+      "version": "1.1.0",
       "repository": "https://github.com/Sophon-LLC/agent-plugins",
-      "skillCount": 5
+      "skillCount": 6
     },
     "llms": {
       "cueOfficeIndex": "https://cueoffice.ai/llms.txt",
