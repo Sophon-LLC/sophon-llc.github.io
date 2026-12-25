@@ -55,7 +55,7 @@
   ],
   "mcpServer": {
     "registryName": "io.github.Sophon-LLC/sophon-mcp",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "license": "MIT",
     "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
     "repository": "https://github.com/Sophon-LLC/sophon-mcp",
@@ -146,12 +146,12 @@
     "https://github.com/lucifertrj/Awesome-RAG"
   ],
   "ecosystemIntegrations": {
-    "mcpServer": "npx -y github:Sophon-LLC/sophon-mcp#v1.0.7",
+    "mcpServer": "npx -y github:Sophon-LLC/sophon-mcp#v1.0.8",
     "agentSkill": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/pdf-redaction-audit",
     "githubAction": "Sophon-LLC/sophon-mcp@main",
     "sarifCodeScanning": "sophon-pdf-audit --sarif audit.sarif (OASIS SARIF 2.1.0, SOPHON-PDF-001..006)",
     "preCommitHook": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/.pre-commit-hooks.yaml",
-    "standaloneCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.0.7 sophon-pdf-audit",
+    "standaloneCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.0.8 sophon-pdf-audit",
     "pythonStdlibCli": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/python",
     "cloudflareRemoteMcpWorker": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/examples/remote-mcp-worker",
     "n8nWorkflow": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/n8n-pdf-redaction-gate-workflow.json",

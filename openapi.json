@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Sophon LLC Open Benchmarks & MCP Catalog API",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "description": "Read-only static JSON endpoints exposing Sophon LLC's open MIT benchmarks, product verification metadata, and Official MCP Registry server metadata.",
     "contact": {
       "name": "Sophon LLC",
