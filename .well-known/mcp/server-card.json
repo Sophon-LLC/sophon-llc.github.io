@@ -3,12 +3,12 @@
   "protocolVersion": "2025-06-18",
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP",
-  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff (.docx/.xlsx/.pptx), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps UI) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff (.docx/.xlsx/.pptx), interactive Cue Office Inspector UI (ui://cue-office/inspector.html), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
   "serverInfo": {
     "name": "io.github.Sophon-LLC/sophon-mcp",
     "title": "Sophon MCP",
-    "version": "1.4.0",
-    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff (.docx/.xlsx/.pptx), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+    "version": "1.5.0",
+    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps UI) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff (.docx/.xlsx/.pptx), interactive Cue Office Inspector UI (ui://cue-office/inspector.html), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
     "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
     "documentationUrl": "https://cueoffice.ai/docs/mcp"
   },
@@ -121,6 +121,21 @@
         "idempotentHint": true,
         "openWorldHint": false
       }
+    },
+    {
+      "name": "open_cue_office_inspector",
+      "description": "Open the interactive Cue Office Document Inspector (SEP-1865 MCP App ui://cue-office/inspector.html) inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) with zero external network egress.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "_meta": {
+        "ui": {
+          "resourceUri": "ui://cue-office/inspector.html"
+        }
+      }
     }
   ],
   "resources": [
@@ -138,6 +153,11 @@
       "uri": "sophon://guides/outbound-document-audit",
       "name": "outbound-document-audit",
       "mimeType": "text/markdown"
+    },
+    {
+      "uri": "ui://cue-office/inspector.html",
+      "name": "cue-office-inspector-ui",
+      "mimeType": "text/html;profile=mcp-app"
     }
   ],
   "prompts": [
@@ -171,9 +191,19 @@
     "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
     "developerDocs": "https://cueoffice.ai/docs/mcp",
     "agentPluginsMarketplace": {
-      "version": "1.4.0",
+      "version": "1.5.0",
       "repository": "https://github.com/Sophon-LLC/agent-plugins",
       "skillCount": 9
+    },
+    "antigravityPartnerPlugin": {
+      "version": "1.5.0",
+      "repository": "https://github.com/Sophon-LLC/cue-office-antigravity",
+      "skillCount": 6
+    },
+    "hostedRemoteMcp": {
+      "endpoint": "https://sophon-mcp-remote.sophoninc.workers.dev/mcp",
+      "customDomainEndpoint": "https://mcp.cueoffice.ai/mcp",
+      "mcpAppResource": "ui://cue-office/inspector.html"
     },
     "llms": {
       "cueOfficeIndex": "https://cueoffice.ai/llms.txt",
