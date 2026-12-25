@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 17:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP v1.4.0 + Agent Plugins v1.4.0 + Cue Office Browser Engine v1.4.0: Deterministic OOXML Quality &amp; Excel Formula-Graph Gate + Browser L3 Semantic Diff Across 15 Locales</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.4.0</link>
+      <guid isPermaLink="false">sophon-mcp-v140-quality-gate-browser-l3-diff-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 17:30:00 +0000</pubDate>
+      <description>Sophon MCP v1.4.0 (Official MCP Registry io.github.Sophon-LLC/sophon-mcp, 9 tools + 3 resources + 5 prompts), Sophon-LLC/agent-plugins v1.4.0 (9 MIT Agent Skills adding ooxml-quality-gate), and Cue Office Browser Engine v1.4.0 (cueoffice.ai/tools/ooxml-security-checker across 15 locales including Arabic RTL, zero-upload CSP connect-src 'none', zero innerHTML) launch the Deterministic OOXML Quality &amp; Excel Formula-Graph Verifier (verify_ooxml_quality / sophon-ooxml-verify, 10 OASIS SARIF 2.1.0 rules SOPHON-VERIFY-001..010 covering Excel formula errors, circular reference DFS cycles, missing cached &lt;v&gt; values, dangling worksheet refs, R1C1 hardcoded plugs, volatile functions, unresolved template placeholders, broken Word bookmarks with &lt;w:del&gt;/&lt;w:vanish&gt; fencing, heading/table structure, and slide density) plus interactive in-browser L3 Structural &amp; Semantic OOXML Revision Diff with 50/50 real-corpus Node vs Python stdlib parity.</description>
+    </item>
     <item>
       <title>Sophon MCP v1.3.0 + Agent Plugins v1.3.0 + Cue Office Browser Engine v1.3.0: L3 Structural &amp; Semantic OOXML Diff, Systemic Security Hardening &amp; Zero-innerHTML Browser Checkers</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.3.0</link>

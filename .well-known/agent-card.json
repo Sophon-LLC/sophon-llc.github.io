@@ -1,11 +1,11 @@
 {
   "protocolVersion": "0.3.0",
   "name": "Cue Office & Sophon Local Security Agent Ecosystem",
-  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, progressive context & semantic diff tools (io.github.Sophon-LLC/sophon-mcp v1.3.0: Progressive OOXML Context L0/L1/L2, L3 Semantic OOXML Diff, PDF redaction, OOXML DOCX/XLSX/PPTX security & leak auditing, invisible Unicode prompt-injection scanning, 25 fidelity fixtures, 17 voice-agent benchmarks), 8 MIT Agent Skills (Sophon-LLC/agent-plugins v1.3.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
+  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, quality gate, progressive context & semantic diff tools (io.github.Sophon-LLC/sophon-mcp v1.4.0: Deterministic OOXML Quality & Excel Formula-Graph Gate, Progressive OOXML Context L0/L1/L2, L3 Semantic OOXML Diff, PDF redaction, OOXML DOCX/XLSX/PPTX security & leak auditing, invisible Unicode prompt-injection scanning, 25 fidelity fixtures, 17 voice-agent benchmarks), 9 MIT Agent Skills (Sophon-LLC/agent-plugins v1.4.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
   "url": "https://cueoffice.ai/",
   "documentationUrl": "https://cueoffice.ai/docs",
   "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "provider": {
     "organization": "Sophon LLC",
     "url": "https://sophoninc.com/"
@@ -47,6 +47,12 @@
       "name": "L3 Structural & Semantic OOXML Diff",
       "description": "Zero-upload revision comparator for DOCX, XLSX, and PPTX detecting section/table/comment edits, Excel formula-to-hardcoded overrides, #REF!/#DIV/0! error regressions, slide/notes changes, and security risk escalations inside strict token budgets.",
       "tags": ["ooxml", "diff", "docx", "xlsx", "pptx", "financial-audit", "security", "offline", "mcp"]
+    },
+    {
+      "id": "verify-ooxml-quality",
+      "name": "Deterministic OOXML Quality & Excel Formula-Graph Gate",
+      "description": "Zero-upload pre-delivery static verifier (10 SARIF 2.1.0 rules SOPHON-VERIFY-001..010) detecting Excel cached formula errors, circular reference DFS cycles, missing cached values, dangling sheet refs, R1C1 hardcoded plugs, volatile functions, unresolved template placeholders, broken Word bookmarks, and slide density overflows.",
+      "tags": ["ooxml", "quality-gate", "excel", "formula-graph", "sarif", "offline", "mcp"]
     },
     {
       "id": "scan-invisible-unicode",
