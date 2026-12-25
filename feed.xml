@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:20:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP v1.0.9 + Agent Plugins v1.0.3: 3-Engine PDF Hardening, 17 Voice Benchmarks (AICC Bench) &amp; Worker SEP-1649</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.0.9</link>
+      <guid isPermaLink="false">sophon-mcp-v109-agent-plugins-v103-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 11:20:00 +0000</pubDate>
+      <description>Sophon MCP v1.0.9 (Official MCP Registry io.github.Sophon-LLC/sophon-mcp) and Sophon-LLC/agent-plugins v1.0.3 ship unified 3-engine PDF redaction hardening (/IC vs /C + CMYK + empty /IC [] + nested /AP dicts, rotated thin-rule filtering, monotonic O(N) escaped/UTF-16BE/UTF-16LE metadata parsing, remediation parity), 17 source-audited voice-agent benchmarks including AICC Bench (arXiv 2612.30293), and SEP-1649 /.well-known/mcp/server-card.json on the stateless Cloudflare Workers Remote MCP.</description>
+    </item>
     <item>
       <title>Live on Cue Office: 15-Locale Zero-Upload PDF Redaction Checker, llms.txt &amp; PAD XML</title>
       <link>https://cueoffice.ai/tools/pdf-redaction-checker</link>

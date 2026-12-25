@@ -3,12 +3,12 @@
   "protocolVersion": "2025-03-26",
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP",
-  "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF redactions and metadata leaks, OOXML fidelity fixture lookups, and 16-benchmark voice-agent dataset queries.",
+  "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF redactions and metadata leaks, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
   "serverInfo": {
     "name": "io.github.Sophon-LLC/sophon-mcp",
     "title": "Sophon MCP",
-    "version": "1.0.8",
-    "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF redactions and metadata leaks, OOXML fidelity fixture lookups, and 16-benchmark voice-agent dataset queries.",
+    "version": "1.0.9",
+    "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF redactions and metadata leaks, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
     "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
     "documentationUrl": "https://sophon-mcp.readthedocs.io/en/latest/"
   },
@@ -37,7 +37,7 @@
     },
     {
       "name": "search_voice_agent_benchmarks",
-      "description": "Search and filter all 16 source-audited voice-agent, ASR, diarization, full-duplex, and spoken tool-use benchmarks (Zenodo DOI 10.5281/zenodo.25570051).",
+      "description": "Search and filter all 17 source-audited voice-agent, ASR, diarization, full-duplex, and spoken tool-use benchmarks (Zenodo DOI 10.5281/zenodo.25570051).",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -73,7 +73,7 @@
     "canonicalApexServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
     "developerDocs": "https://cueoffice.ai/docs/mcp",
     "agentPluginsMarketplace": {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "repository": "https://github.com/Sophon-LLC/agent-plugins",
       "skillCount": 5
     },
