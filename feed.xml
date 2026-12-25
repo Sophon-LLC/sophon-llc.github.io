@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:05:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:35:00 +0000</lastBuildDate>
+    <item>
+      <title>Zero-Upload Browser OOXML Engine v1.2.0 Across 15 Locales: Interactive Progressive AI Context (L0/L1/L2) + Full sophon-mcp v1.2.0 Security Parity</title>
+      <link>https://cueoffice.ai/tools/ooxml-security-checker</link>
+      <guid isPermaLink="false">cueoffice-browser-ooxml-v120-progressive-context-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 14:35:00 +0000</pubDate>
+      <description>Cue Office (cueoffice.ai/tools/ooxml-security-checker across all 15 locales including Arabic RTL) and its byte-identical GitHub Pages mirror (sophon-llc.github.io/office-pdf-local-fidelity-benchmark/ooxml-checker.html) upgrade to zero-upload Engine v1.2.0 (CSP connect-src 'none'), adding an interactive Progressive AI Context Inspector (L0 Manifest, L1 Outline &amp; Sheet Schema, L2 Targeted Anchor Slice with token savings bar, hidden-content fencing, automatic invisible-Unicode sanitization, pure-JS SHA-256 ETag, and 51/51 real-corpus deep-equality parity with Sophon MCP v1.2.0).</description>
+    </item>
     <item>
       <title>Sophon MCP v1.2.0 + Agent Plugins v1.2.0: Zero-Dependency Progressive OOXML Context Protocol (L0/L1/L2) Across Node, Python Stdlib, MCP &amp; Cloudflare Workers</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.2.0</link>
