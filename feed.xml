@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:25:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:55:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP v1.9.0 + Google Antigravity Plugin v1.9.0 + Agent Plugins v1.9.0 + Browser Engine v1.7.0: Layer-Aware OOXML &amp; PDF PII, Secret &amp; Credential Scanner (Zero-Echo Masked)</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.9.0</link>
+      <guid isPermaLink="false">sophon-mcp-v190-layer-aware-pii-secret-scanner-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 22:55:00 +0000</pubDate>
+      <description>Sophon MCP v1.9.0 (Official MCP Registry io.github.Sophon-LLC/sophon-mcp, 13 read-only tools + 4 resources + 8 prompts, live Cloudflare Workers Streamable HTTP on https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin Sophon-LLC/cue-office-antigravity v1.9.0 (9 skills + partner CI GREEN + agy plugin validate --strict 0 errors/0 warnings), Sophon-LLC/agent-plugins v1.9.0 (12 MIT skills adding doc-pii-secret-scan), and Cue Office 15-Locale Browser Engine v1.7.0 (cueoffice.ai/tools/ooxml-security-checker) ship the zero-dependency Layer-Aware OOXML &amp; PDF PII, Secret &amp; Credential Scanner (scan_document_pii_and_secrets / sophon-doc-pii-scan across Node, pure Python stdlib, Cloudflare Worker, and Browser RAM with 1:1 parity, OASIS SARIF 2.1.0 rules SOPHON-PII-001..008, guaranteed Zero-Echo Masked Output, DOCX/XLSX/PPTX hidden layers + PDF dark-box overlay spatial grid + /Info/XMP/URI/Annots/AcroForm, and a 7th 1-click PII Demo + interactive PII &amp; Secrets tab inside ui://cue-office/inspector.html; strict-CSP Chrome E2E &amp; 4-round Carbon High QA-GATE-01 PASS).</description>
+    </item>
     <item>
       <title>Sophon MCP v1.8.0 + Google Antigravity Plugin v1.8.0 + Agent Plugins v1.8.0 + Browser OOXML Engine v1.6.0: Deterministic Cross-Document Numeric, Chart &amp; KPI Reconciler</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.8.0</link>
