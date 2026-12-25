@@ -9,6 +9,7 @@
 
 ## Open MIT / CC0-1.0 Benchmarks & Live Browser Tools
 - [Zero-Upload PDF Redaction Checker (Live, 15 locales)](https://cueoffice.ai/tools/pdf-redaction-checker) | [GitHub Pages Mirror](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) | [GitHub](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) | [Read the Docs](https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/) | [Hugging Face](https://huggingface.co/datasets/Sophon-LLC/office-pdf-local-fidelity-benchmark) | [Kaggle](https://www.kaggle.com/datasets/stephenstovall/office-pdf-local-fidelity-benchmark)
+- [Zero-Upload OOXML (.docx/.xlsx/.pptx) Security & Leak Checker (Live, Engine v1.1.0)](https://cueoffice.ai/tools/ooxml-security-checker) | [GitHub Pages Mirror](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/ooxml-checker.html) | [Sophon MCP v1.1.0](https://github.com/Sophon-LLC/sophon-mcp)
 - [Voice Agent Benchmark Landscape (17 Open Benchmarks)](https://sophon-llc.github.io/voice-agent-benchmark-landscape/) | [GitHub](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) | [Read the Docs](https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/) | [Zenodo v1.1.0 DOI 10.5281/zenodo.25570051](https://zenodo.org/records/25570051) | [Kaggle](https://www.kaggle.com/datasets/stephenstovall/voice-agent-benchmark-landscape)
 
 ## Third-Party Curated Verification Citations

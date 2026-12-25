@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:40:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:15:00 +0000</lastBuildDate>
+    <item>
+      <title>Live on Cue Office: Zero-Upload Browser OOXML (.docx/.xlsx/.pptx) Security &amp; Outbound Leak Checker (Engine v1.1.0, CSP connect-src 'none')</title>
+      <link>https://cueoffice.ai/tools/ooxml-security-checker</link>
+      <guid isPermaLink="false">cueoffice-live-ooxml-security-checker-v110-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 13:15:00 +0000</pubDate>
+      <description>Cue Office (cueoffice.ai/tools/ooxml-security-checker) and its byte-identical GitHub Pages mirror (sophon-llc.github.io/office-pdf-local-fidelity-benchmark/ooxml-checker.html) launch a zero-upload, CSP connect-src 'none' browser OOXML (.docx/.xlsx/.pptx) security &amp; outbound leak checker powered by native DecompressionStream('deflate-raw') with 100% static parity to Sophon MCP v1.1.0 (macros, DDE/WEBSERVICE formulas, external beacons, XXE, Zip-Slip, duplicate ZIP shadowing, tracked deletions, vanished text, veryHidden sheets, speaker notes, UTF-16 &amp; ZIP64, and invisible Unicode prompt-injection decoding).</description>
+    </item>
     <item>
       <title>Sophon MCP v1.1.0 + Agent Plugins v1.1.0 + Cue Office A2A/RFC 9727 Discovery: Offline OOXML (.docx/.xlsx/.pptx) Security Auditor, Invisible Unicode Scanner &amp; MCP 2025-06-18</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.1.0</link>

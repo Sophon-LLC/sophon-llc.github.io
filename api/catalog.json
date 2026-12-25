@@ -33,6 +33,7 @@
       "termsUrl": "https://cueoffice.ai/terms",
       "docsUrl": "https://cueoffice.ai/docs",
       "redactionCheckerUrl": "https://cueoffice.ai/tools/pdf-redaction-checker",
+      "ooxmlSecurityCheckerUrl": "https://cueoffice.ai/tools/ooxml-security-checker",
       "llmsTxt": "https://cueoffice.ai/llms.txt",
       "llmsFullTxt": "https://cueoffice.ai/llms-full.txt",
       "mcpServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
@@ -96,7 +97,9 @@
       "id": "office-pdf-local-fidelity-benchmark",
       "license": "MIT",
       "url": "https://cueoffice.ai/tools/pdf-redaction-checker",
+      "ooxmlCheckerUrl": "https://cueoffice.ai/tools/ooxml-security-checker",
       "mirrorUrl": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/",
+      "ooxmlMirrorUrl": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/ooxml-checker.html",
       "repository": "https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark",
       "docs": "https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/",
       "llmsTxt": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/llms.txt"
