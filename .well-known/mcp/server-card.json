@@ -7,7 +7,7 @@
   "serverInfo": {
     "name": "io.github.Sophon-LLC/sophon-mcp",
     "title": "Sophon MCP",
-    "version": "1.0.9",
+    "version": "1.0.10",
     "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF redactions and metadata leaks, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
     "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
     "documentationUrl": "https://sophon-mcp.readthedocs.io/en/latest/"
@@ -73,7 +73,7 @@
     "canonicalApexServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
     "developerDocs": "https://cueoffice.ai/docs/mcp",
     "agentPluginsMarketplace": {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "repository": "https://github.com/Sophon-LLC/agent-plugins",
       "skillCount": 5
     },

@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:55:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP v1.0.10 + Agent Plugins v1.0.4 + Browser Engine v2.0.1: Forward-Lexing Annotation Hardening, Shoelace Rotated Polygon Filter &amp; Fail-Safe Unclosed Delimiter Recovery</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.0.10</link>
+      <guid isPermaLink="false">sophon-mcp-v1010-agent-plugins-v104-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 11:55:00 +0000</pubDate>
+      <description>Unified 4-engine PDF redaction security hardening across Sophon MCP v1.0.10 (Node, Python stdlib, Open WebUI), Agent Plugins v1.0.4, and Cue Office Browser Engine v2.0.1: forward-lexing 16 KiB annotation parser with top-level key stripping, rotation-invariant Shoelace polygon thin-rule filtering, stream-isolated annotation scanning, and bounded fail-safe unclosed paren/hex recovery.</description>
+    </item>
     <item>
       <title>Sophon MCP v1.0.9 + Agent Plugins v1.0.3: 3-Engine PDF Hardening, 17 Voice Benchmarks (AICC Bench) &amp; Worker SEP-1649</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.0.9</link>
