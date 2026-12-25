@@ -61,13 +61,13 @@
   ],
   "mcpServer": {
     "registryName": "io.github.Sophon-LLC/sophon-mcp",
-    "version": "1.5.0",
+    "version": "1.6.0",
     "protocolVersion": "2025-06-18",
     "license": "MIT",
     "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
     "serverCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
-    "hostedRemoteMcp": "https://sophon-mcp-remote.sophoninc.workers.dev/mcp",
-    "customDomainRemoteMcp": "https://mcp.cueoffice.ai/mcp",
+    "hostedRemoteMcp": "https://mcp.cueoffice.ai/mcp",
+    "workersDevRemoteMcp": "https://sophon-mcp-remote.sophoninc.workers.dev/mcp",
     "repository": "https://github.com/Sophon-LLC/sophon-mcp",
     "documentation": "https://cueoffice.ai/docs/mcp",
     "glamaDirectory": "https://glama.ai/mcp/servers/Sophon-LLC/sophon-mcp",
@@ -125,7 +125,7 @@
     }
   ],
   "agentPluginsMarketplace": {
-    "version": "1.5.0",
+    "version": "1.6.0",
     "license": "MIT",
     "repository": "https://github.com/Sophon-LLC/agent-plugins",
     "documentation": "https://cueoffice.ai/docs/skills",
@@ -142,7 +142,7 @@
     ]
   },
   "antigravityPartnerPlugin": {
-    "version": "1.5.0",
+    "version": "1.6.0",
     "license": "MIT",
     "repository": "https://github.com/Sophon-LLC/cue-office-antigravity",
     "mcpAppResource": "ui://cue-office/inspector.html",
@@ -215,8 +215,8 @@
     "https://github.com/lucifertrj/Awesome-RAG"
   ],
   "ecosystemIntegrations": {
-    "mcpServer": "npx -y github:Sophon-LLC/sophon-mcp#v1.5.0",
-    "hostedRemoteMcpEndpoint": "https://sophon-mcp-remote.sophoninc.workers.dev/mcp",
+    "mcpServer": "npx -y github:Sophon-LLC/sophon-mcp#v1.6.0",
+    "hostedRemoteMcpEndpoint": "https://mcp.cueoffice.ai/mcp",
     "antigravityPartnerPlugin": "https://github.com/Sophon-LLC/cue-office-antigravity",
     "agentSkill": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/pdf-redaction-audit",
     "ooxmlAuditSkill": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/ooxml-leak-audit",
@@ -226,11 +226,11 @@
     "githubAction": "Sophon-LLC/sophon-mcp@main",
     "sarifCodeScanning": "sophon-pdf-audit / sophon-ooxml-audit / sophon-ooxml-verify --sarif audit.sarif (OASIS SARIF 2.1.0)",
     "preCommitHook": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/.pre-commit-hooks.yaml",
-    "standaloneCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.5.0 sophon-pdf-audit",
-    "standaloneOoxmlCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.5.0 sophon-ooxml-audit",
-    "standaloneOoxmlContextCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.5.0 sophon-ooxml-context",
-    "standaloneOoxmlDiffCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.5.0 sophon-ooxml-diff",
-    "standaloneOoxmlVerifyCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.5.0 sophon-ooxml-verify",
+    "standaloneCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.6.0 sophon-pdf-audit",
+    "standaloneOoxmlCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.6.0 sophon-ooxml-audit",
+    "standaloneOoxmlContextCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.6.0 sophon-ooxml-context",
+    "standaloneOoxmlDiffCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.6.0 sophon-ooxml-diff",
+    "standaloneOoxmlVerifyCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.6.0 sophon-ooxml-verify",
     "pythonStdlibCli": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/python",
     "cloudflareRemoteMcpWorker": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/examples/remote-mcp-worker",
     "n8nWorkflow": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/n8n-pdf-redaction-gate-workflow.json",

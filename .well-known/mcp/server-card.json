@@ -3,12 +3,12 @@
   "protocolVersion": "2025-06-18",
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP",
-  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps UI) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff (.docx/.xlsx/.pptx), interactive Cue Office Inspector UI (ui://cue-office/inspector.html), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps + OpenAI ChatGPT Apps SDK metadata parity) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff (.docx/.xlsx/.pptx), interactive 3-host Cue Office Inspector workbench (ui://cue-office/inspector.html with 4 one-click live demos, local file dropzone & L0-L2 drill-down), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
   "serverInfo": {
     "name": "io.github.Sophon-LLC/sophon-mcp",
     "title": "Sophon MCP",
-    "version": "1.5.0",
-    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps UI) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff (.docx/.xlsx/.pptx), interactive Cue Office Inspector UI (ui://cue-office/inspector.html), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+    "version": "1.6.0",
+    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps + OpenAI ChatGPT Apps SDK metadata parity) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff (.docx/.xlsx/.pptx), interactive 3-host Cue Office Inspector workbench (ui://cue-office/inspector.html with 4 one-click live demos, local file dropzone & L0-L2 drill-down), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
     "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
     "documentationUrl": "https://cueoffice.ai/docs/mcp"
   },
@@ -134,7 +134,9 @@
       "_meta": {
         "ui": {
           "resourceUri": "ui://cue-office/inspector.html"
-        }
+        },
+        "openai/outputTemplate": "ui://cue-office/inspector.html",
+        "openai/widgetAccessible": true
       }
     }
   ],
@@ -191,18 +193,18 @@
     "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
     "developerDocs": "https://cueoffice.ai/docs/mcp",
     "agentPluginsMarketplace": {
-      "version": "1.5.0",
+      "version": "1.6.0",
       "repository": "https://github.com/Sophon-LLC/agent-plugins",
       "skillCount": 9
     },
     "antigravityPartnerPlugin": {
-      "version": "1.5.0",
+      "version": "1.6.0",
       "repository": "https://github.com/Sophon-LLC/cue-office-antigravity",
       "skillCount": 6
     },
     "hostedRemoteMcp": {
-      "endpoint": "https://sophon-mcp-remote.sophoninc.workers.dev/mcp",
-      "customDomainEndpoint": "https://mcp.cueoffice.ai/mcp",
+      "endpoint": "https://mcp.cueoffice.ai/mcp",
+      "workersDevEndpoint": "https://sophon-mcp-remote.sophoninc.workers.dev/mcp",
       "mcpAppResource": "ui://cue-office/inspector.html"
     },
     "llms": {

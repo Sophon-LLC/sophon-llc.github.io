@@ -1,9 +1,9 @@
 {
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "protocolVersion": "2025-06-18",
-  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps UI) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff, interactive Cue Office Inspector UI (ui://cue-office/inspector.html), offline PDF redaction/metadata auditing, OOXML (.docx/.xlsx/.pptx) security & leak auditing, invisible Unicode prompt-injection scanning, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps + OpenAI ChatGPT Apps SDK metadata parity) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff, interactive 3-host Cue Office Inspector workbench (ui://cue-office/inspector.html), offline PDF redaction/metadata auditing, OOXML (.docx/.xlsx/.pptx) security & leak auditing, invisible Unicode prompt-injection scanning, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
   "serverCard": "https://sophon-llc.github.io/.well-known/mcp/server-card.json",
   "apexServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
   "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
@@ -26,6 +26,6 @@
     "list_pdf_ooxml_fixtures",
     "open_cue_office_inspector"
   ],
-  "hostedRemoteMcp": "https://sophon-mcp-remote.sophoninc.workers.dev/mcp",
+  "hostedRemoteMcp": "https://mcp.cueoffice.ai/mcp",
   "antigravityPartnerPlugin": "https://github.com/Sophon-LLC/cue-office-antigravity"
 }

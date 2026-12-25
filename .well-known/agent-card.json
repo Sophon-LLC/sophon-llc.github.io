@@ -1,11 +1,11 @@
 {
   "protocolVersion": "0.3.0",
   "name": "Cue Office & Sophon Local Security Agent Ecosystem",
-  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, quality gate, progressive context, semantic diff & SEP-1865 interactive MCP App tools (io.github.Sophon-LLC/sophon-mcp v1.5.0: 10 tools + 4 resources incl. ui://cue-office/inspector.html + live hosted stateless Cloudflare Workers Streamable HTTP endpoint), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.5.0), 9 MIT Agent Skills (Sophon-LLC/agent-plugins v1.5.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
+  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, quality gate, progressive context, semantic diff & 3-host interactive MCP App workbench tools (io.github.Sophon-LLC/sophon-mcp v1.6.0: 10 tools + 4 resources incl. SEP-1865 + ChatGPT Apps SDK ui://cue-office/inspector.html + live hosted stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.6.0), 9 MIT Agent Skills (Sophon-LLC/agent-plugins v1.6.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
   "url": "https://cueoffice.ai/",
   "documentationUrl": "https://cueoffice.ai/docs",
   "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "provider": {
     "organization": "Sophon LLC",
     "url": "https://sophoninc.com/"
@@ -80,7 +80,7 @@
     "llmsIndex": "https://cueoffice.ai/llms.txt",
     "llmsFull": "https://cueoffice.ai/llms-full.txt",
     "officialMcpRegistry": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
-    "hostedRemoteMcp": "https://sophon-mcp-remote.sophoninc.workers.dev/mcp",
+    "hostedRemoteMcp": "https://mcp.cueoffice.ai/mcp",
     "agentPluginsMarketplace": "https://github.com/Sophon-LLC/agent-plugins",
     "antigravityPartnerPlugin": "https://github.com/Sophon-LLC/cue-office-antigravity"
   }

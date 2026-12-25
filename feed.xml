@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:05:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:50:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP v1.6.0 + Google Antigravity Plugin v1.6.0 + Agent Plugins v1.6.0: Interactive 3-Host MCP App Workbench, OpenAI ChatGPT Apps SDK Parity &amp; Hardened Streamable HTTP on mcp.cueoffice.ai</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.6.0</link>
+      <guid isPermaLink="false">sophon-mcp-v160-interactive-workbench-chatgpt-sdk-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 18:50:00 +0000</pubDate>
+      <description>Sophon MCP v1.6.0 (Official MCP Registry io.github.Sophon-LLC/sophon-mcp, 10 tools + 4 resources + 5 prompts), Sophon-LLC/cue-office-antigravity v1.6.0 (agy plugin validate --strict 0 errors/0 warnings), and Sophon-LLC/agent-plugins v1.6.0 upgrade the zero-egress MCP App ui://cue-office/inspector.html into an interactive 3-host workbench (4 one-click live demos, local DOCX/XLSX/PPTX/PDF dropzone, dual-file L3 revision diff picker, L0-L2 anchor drill-down, live Unicode scanner, and OpenAI Skybridge fallback) with full SEP-1865 + Antigravity + OpenAI ChatGPT Apps SDK tool metadata parity, hardened MCP 2025-06-18 Streamable HTTP &amp; JSON-RPC 2.0 validation on live production https://mcp.cueoffice.ai/mcp, and 9/9 strict-CSP Chrome OOPIF E2E + Carbon High QA-GATE-01 PASS sign-off (0 innerHTML, 0 eval/Function).</description>
+    </item>
     <item>
       <title>Sophon MCP v1.5.0 + Google Antigravity Partner Plugin v1.5.0 + Agent Plugins v1.5.0: SEP-1865 Interactive MCP App Inspector &amp; Live Hosted Stateless Remote MCP Worker</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.5.0</link>
