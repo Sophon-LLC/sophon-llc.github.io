@@ -3,12 +3,12 @@
   "protocolVersion": "2025-06-18",
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP",
-  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for token-budgeted Progressive OOXML Context (L0/L1/L2 for .docx/.xlsx/.pptx), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff (.docx/.xlsx/.pptx), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
   "serverInfo": {
     "name": "io.github.Sophon-LLC/sophon-mcp",
     "title": "Sophon MCP",
-    "version": "1.2.0",
-    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for token-budgeted Progressive OOXML Context (L0/L1/L2 for .docx/.xlsx/.pptx), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+    "version": "1.3.0",
+    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff (.docx/.xlsx/.pptx), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
     "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
     "documentationUrl": "https://cueoffice.ai/docs/mcp"
   },
@@ -55,6 +55,16 @@
     {
       "name": "inspect_ooxml_context",
       "description": "Zero-dependency Progressive OOXML Context Protocol (L0 Manifest + inline security preflight, L1 Structural Outline & Sheet Schema, L2 Targeted Anchor Slice) for .docx, .xlsx, and .pptx with strict token budgeting, hidden-content fencing, untrusted-document-data isolation, and automatic invisible-Unicode sanitization.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "diff_ooxml_documents",
+      "description": "Zero-dependency L3 Structural & Semantic OOXML Diff for two .docx, .xlsx, or .pptx revisions: compares DOCX sections/paragraphs/tables/comments, XLSX sheets/cells/formulas (flagging formula-to-hardcoded overrides and #REF!/#DIV/0! error regressions), PPTX slides/speaker notes, and security deltas inside a strict token budget with hidden-content fencing.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -130,6 +140,10 @@
       "description": "Read a local DOCX, XLSX, or PPTX progressively (L0 Manifest -> L1 Outline/Schema -> L2 Anchor Slice) inside tight token budgets with inline security preflight and untrusted-data isolation."
     },
     {
+      "name": "diff-office-revisions-safely",
+      "description": "Compare two local DOCX, XLSX, or PPTX revisions (L3 Semantic Diff) to surface structural changes, Excel formula-to-hardcoded overrides, error regressions, and security risk escalations."
+    },
+    {
       "name": "compare-voice-agent-benchmarks",
       "description": "Query and compare the 17 source-audited public voice-agent benchmarks for a specific evaluation goal."
     }
@@ -143,9 +157,9 @@
     "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
     "developerDocs": "https://cueoffice.ai/docs/mcp",
     "agentPluginsMarketplace": {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "repository": "https://github.com/Sophon-LLC/agent-plugins",
-      "skillCount": 7
+      "skillCount": 8
     },
     "llms": {
       "cueOfficeIndex": "https://cueoffice.ai/llms.txt",

@@ -1,11 +1,11 @@
 {
   "protocolVersion": "0.3.0",
   "name": "Cue Office & Sophon Local Security Agent Ecosystem",
-  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security & progressive context tools (io.github.Sophon-LLC/sophon-mcp v1.2.0: Progressive OOXML Context L0/L1/L2, PDF redaction, OOXML DOCX/XLSX/PPTX security & leak auditing, invisible Unicode prompt-injection scanning, 25 fidelity fixtures, 17 voice-agent benchmarks), 7 MIT Agent Skills (Sophon-LLC/agent-plugins v1.2.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
+  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, progressive context & semantic diff tools (io.github.Sophon-LLC/sophon-mcp v1.3.0: Progressive OOXML Context L0/L1/L2, L3 Semantic OOXML Diff, PDF redaction, OOXML DOCX/XLSX/PPTX security & leak auditing, invisible Unicode prompt-injection scanning, 25 fidelity fixtures, 17 voice-agent benchmarks), 8 MIT Agent Skills (Sophon-LLC/agent-plugins v1.3.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
   "url": "https://cueoffice.ai/",
   "documentationUrl": "https://cueoffice.ai/docs",
   "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "provider": {
     "organization": "Sophon LLC",
     "url": "https://sophoninc.com/"
@@ -41,6 +41,12 @@
       "name": "Progressive OOXML Context Protocol (L0/L1/L2)",
       "description": "Zero-upload, token-budgeted progressive reader for DOCX, XLSX, and PPTX (L0 Manifest + security preflight, L1 Outline & Sheet Schema, L2 Targeted Anchor Slice) with hidden-content isolation, untrusted-data tagging, and automatic invisible-Unicode sanitization.",
       "tags": ["ooxml", "docx", "xlsx", "pptx", "progressive-context", "token-budget", "offline", "mcp"]
+    },
+    {
+      "id": "diff-ooxml-documents",
+      "name": "L3 Structural & Semantic OOXML Diff",
+      "description": "Zero-upload revision comparator for DOCX, XLSX, and PPTX detecting section/table/comment edits, Excel formula-to-hardcoded overrides, #REF!/#DIV/0! error regressions, slide/notes changes, and security risk escalations inside strict token budgets.",
+      "tags": ["ooxml", "diff", "docx", "xlsx", "pptx", "financial-audit", "security", "offline", "mcp"]
     },
     {
       "id": "scan-invisible-unicode",

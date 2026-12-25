@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:35:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP v1.3.0 + Agent Plugins v1.3.0 + Cue Office Browser Engine v1.3.0: L3 Structural &amp; Semantic OOXML Diff, Systemic Security Hardening &amp; Zero-innerHTML Browser Checkers</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.3.0</link>
+      <guid isPermaLink="false">sophon-mcp-v130-l3-semantic-diff-security-hardening-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
+      <description>Sophon MCP v1.3.0 (Official MCP Registry io.github.Sophon-LLC/sophon-mcp, 8 tools + 3 resources + 4 prompts), Sophon-LLC/agent-plugins v1.3.0 (8 MIT Agent Skills adding ooxml-semantic-diff), and Cue Office Browser Engine v1.3.0 (cueoffice.ai/tools/ooxml-security-checker + 15-locale PDF checker migrated to zero innerHTML) ship the zero-dependency L3 Structural &amp; Semantic OOXML Diff protocol (DOCX sections/tables/comments, XLSX formula-to-hardcoded overrides &amp; #REF!/#DIV/0! error regressions, PPTX slides/notes, security deltas) alongside systemic security hardening: stdio workspace path sandboxing (SOPHON_MCP_ALLOWED_ROOTS + sensitive-path denylist), strict include_hidden=false fencing across explicit L2/L3 anchors and comments, fail-closed Zip-Slip/duplicate ZIP handling, Unicode-codepoint budget enforcement, and SARIF beacon URL redaction.</description>
+    </item>
     <item>
       <title>Zero-Upload Browser OOXML Engine v1.2.0 Across 15 Locales: Interactive Progressive AI Context (L0/L1/L2) + Full sophon-mcp v1.2.0 Security Parity</title>
       <link>https://cueoffice.ai/tools/ooxml-security-checker</link>
