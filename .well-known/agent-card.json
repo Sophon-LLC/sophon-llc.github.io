@@ -1,11 +1,11 @@
 {
   "protocolVersion": "0.3.0",
   "name": "Cue Office & Sophon Local Security Agent Ecosystem",
-  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, quality gate, progressive context, semantic diff & 3-host interactive MCP App workbench tools (io.github.Sophon-LLC/sophon-mcp v1.6.0: 10 tools + 4 resources incl. SEP-1865 + ChatGPT Apps SDK ui://cue-office/inspector.html + live hosted stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.6.0), 9 MIT Agent Skills (Sophon-LLC/agent-plugins v1.6.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
+  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, progressive context, semantic diff, 14-rule quality-gate, deterministic lineage/impact tracer & 3-host interactive MCP App workbench tools (io.github.Sophon-LLC/sophon-mcp v1.7.0: 11 tools + 4 resources incl. SEP-1865 + ChatGPT Apps SDK ui://cue-office/inspector.html + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.7.0, 7 skills), 10 MIT Agent Skills (Sophon-LLC/agent-plugins v1.7.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
   "url": "https://cueoffice.ai/",
   "documentationUrl": "https://cueoffice.ai/docs",
   "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "provider": {
     "organization": "Sophon LLC",
     "url": "https://sophoninc.com/"
@@ -50,9 +50,15 @@
     },
     {
       "id": "verify-ooxml-quality",
-      "name": "Deterministic OOXML Quality & Excel Formula-Graph Gate",
-      "description": "Zero-upload pre-delivery static verifier (10 SARIF 2.1.0 rules SOPHON-VERIFY-001..010) detecting Excel cached formula errors, circular reference DFS cycles, missing cached values, dangling sheet refs, R1C1 hardcoded plugs, volatile functions, unresolved template placeholders, broken Word bookmarks, and slide density overflows.",
-      "tags": ["ooxml", "quality-gate", "excel", "formula-graph", "sarif", "offline", "mcp"]
+      "name": "Deterministic OOXML Quality & Excel Formula-Graph Gate (14 Rules)",
+      "description": "Zero-upload pre-delivery verifier (SOPHON-VERIFY-001..014) for XLSX, DOCX, and PPTX catching Excel circular formula references, missing cached <v> values, dangling/3D sheet refs, R1C1 hardcoded plugs, broken defined names & external workbooks, cached errors, DOCX unresolved placeholders, broken bookmark/REF/PAGEREF links & duplicate defined terms, and PPTX missing titles, empty slides, density overflow, missing WCAG alt-text, <10pt micro-text, brand font drift & broken slide links.",
+      "tags": ["ooxml", "xlsx", "formula-graph", "quality-gate", "sarif", "docx", "pptx", "offline", "mcp"]
+    },
+    {
+      "id": "trace-ooxml-lineage",
+      "name": "Deterministic OOXML Lineage & Impact Tracer",
+      "description": "Zero-upload multi-hop lineage and impact tracer for XLSX (formula precedents/dependents, defined-name graphs, top drivers/outputs, cross-sheet edges), DOCX (legal defined-term usage & bookmark/REF cross-reference graphs), and PPTX (slide-link graph, WCAG alt-text, micro-text & explicit brand fonts) inside strict token budgets.",
+      "tags": ["ooxml", "lineage", "impact-analysis", "xlsx", "docx", "pptx", "formula-graph", "offline", "mcp"]
     },
     {
       "id": "scan-invisible-unicode",
@@ -63,7 +69,7 @@
     {
       "id": "open-cue-office-inspector",
       "name": "Interactive Cue Office MCP App Inspector (SEP-1865)",
-      "description": "Zero-egress interactive HTML widget (ui://cue-office/inspector.html) rendered inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT).",
+      "description": "Zero-egress interactive HTML widget (ui://cue-office/inspector.html) rendered inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) for Quality Gate, L3 Semantic Diff, Progressive Context (L0-L2), PDF/OOXML security audit, and invisible Unicode results.",
       "tags": ["mcp-apps", "sep-1865", "ooxml", "pdf", "inspector", "ui"]
     },
     {
@@ -82,6 +88,8 @@
     "officialMcpRegistry": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
     "hostedRemoteMcp": "https://mcp.cueoffice.ai/mcp",
     "agentPluginsMarketplace": "https://github.com/Sophon-LLC/agent-plugins",
-    "antigravityPartnerPlugin": "https://github.com/Sophon-LLC/cue-office-antigravity"
+    "antigravityPartnerPlugin": "https://github.com/Sophon-LLC/cue-office-antigravity",
+    "browserPdfChecker": "https://cueoffice.ai/tools/pdf-redaction-checker",
+    "browserOoxmlChecker": "https://cueoffice.ai/tools/ooxml-security-checker"
   }
 }

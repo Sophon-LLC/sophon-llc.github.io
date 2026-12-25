@@ -2,13 +2,12 @@
   "version": "1.0",
   "protocolVersion": "2025-06-18",
   "name": "io.github.Sophon-LLC/sophon-mcp",
-  "title": "Sophon MCP",
-  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps + OpenAI ChatGPT Apps SDK metadata parity) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff (.docx/.xlsx/.pptx), interactive 3-host Cue Office Inspector workbench (ui://cue-office/inspector.html with 4 one-click live demos, local file dropzone & L0-L2 drill-down), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+  "title": "Sophon MCP (Cue Office, OOXML, PDF & Unicode Security)",
   "serverInfo": {
     "name": "io.github.Sophon-LLC/sophon-mcp",
     "title": "Sophon MCP",
-    "version": "1.6.0",
-    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps + OpenAI ChatGPT Apps SDK metadata parity) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff (.docx/.xlsx/.pptx), interactive 3-host Cue Office Inspector workbench (ui://cue-office/inspector.html with 4 one-click live demos, local file dropzone & L0-L2 drill-down), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+    "version": "1.7.0",
+    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps + OpenAI ChatGPT Apps SDK metadata parity) for token-budgeted Progressive OOXML Context (L0/L1/L2), L3 Structural/Semantic OOXML Diff, Deterministic OOXML Quality & Excel Formula-Graph Verification (14 SARIF 2.1.0 rules SOPHON-VERIFY-001..014), Deterministic OOXML Lineage & Impact Tracing (trace_ooxml_lineage), interactive 3-host Cue Office Inspector workbench (ui://cue-office/inspector.html with 5 one-click live demos, click-to-trace lineage, local file dropzone & L0-L2 drill-down), offline PDF redaction/metadata auditing, OOXML security & outbound leak auditing, invisible Unicode prompt-injection scanning, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries. Published by Sophon LLC alongside Cue Office Desktop's bundled 25-tool local MCP server.",
     "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
     "documentationUrl": "https://cueoffice.ai/docs/mcp"
   },
@@ -44,7 +43,7 @@
     },
     {
       "name": "audit_ooxml_locally",
-      "description": "Zero-dependency offline OOXML (.docx/.xlsx/.pptx) security and outbound leak auditor detecting macros/ActiveX/XLM, Word/Excel DDE & web formulas, external relationship beacons, XML XXE, Zip-Slip & duplicate ZIP shadowing, tracked deletions, vanished text, veryHidden sheets, comments, speaker notes, metadata/customXml, cached Excel formula errors, and embedded invisible Unicode prompt injections (including sheet names & comment authors).",
+      "description": "Zero-dependency offline OOXML (.docx/.xlsx/.pptx) security and outbound leak auditor detecting macros/ActiveX/XLM, Word/Excel DDE & web formulas, external relationship beacons, XML XXE, Zip-Slip & duplicate ZIP shadowing, tracked deletions, vanished text, veryHidden sheets, comments, speaker notes, residual metadata/customXml, cached Excel formula errors, and embedded invisible Unicode prompt injections (including sheet names & comment authors).",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -74,7 +73,17 @@
     },
     {
       "name": "verify_ooxml_quality",
-      "description": "Zero-dependency deterministic OOXML quality & Excel formula-graph verifier (10 OASIS SARIF 2.1.0 rules SOPHON-VERIFY-001..010) checking Excel cached errors, circular reference DFS cycles, missing <v> caches, dangling sheet refs, R1C1 hardcoded plugs, volatile functions, unresolved template placeholders, broken Word bookmarks (with <w:del>/<w:vanish> fencing), heading/table structure, and slide density.",
+      "description": "Zero-dependency Deterministic OOXML Quality & Excel Formula-Graph Verifier (14 SARIF 2.1.0 rules SOPHON-VERIFY-001..014) for .xlsx, .docx, and .pptx deliverables before delivery: detects Excel circular formula references, missing cached <v> values (+ fullCalcOnLoad check), dangling/3D worksheet refs, R1C1 hardcoded numeric plugs & pattern breaks, broken <definedName>/external workbooks, cached formula errors with precedents, volatile functions, DOCX unresolved placeholders, broken bookmark/REF/PAGEREF links & duplicate legal defined terms, and PPTX placeholders, missing titles, empty slides, density overflow, WCAG missing alt-text, <10pt micro-text, brand font sprawl & broken slide links.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "trace_ooxml_lineage",
+      "description": "Zero-dependency Deterministic OOXML Lineage & Impact Tracer for .xlsx, .docx, and .pptx: traces Excel cell/range/defined-name multi-hop precedents & dependents, cross-sheet graphs, top drivers/outputs, external workbook hints (RFC 8089 redacted), DOCX legal defined-term definitions & usages, REF/PAGEREF/hyperlink cross-reference graphs, and PPTX slide-jump links, WCAG alt-text, micro-text & brand fonts inside strict token budgets with hidden-content fencing.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -84,7 +93,7 @@
     },
     {
       "name": "scan_invisible_unicode",
-      "description": "Offline scanner for zero-width characters, Bidi Trojan Source overrides, and invisible Unicode Tag payloads (U+E0000..U+E007F) with automatic ASCII Tag decoding.",
+      "description": "Offline scanner for zero-width characters (U+200B..U+200F, U+FEFF), Bidi Trojan Source overrides (U+202E, U+2066..U+2069), and invisible Unicode Tag payloads (U+E0000..U+E007F) with automatic ASCII Tag decoding.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -124,7 +133,7 @@
     },
     {
       "name": "open_cue_office_inspector",
-      "description": "Open the interactive Cue Office Document Inspector (SEP-1865 MCP App ui://cue-office/inspector.html) inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) with zero external network egress.",
+      "description": "Open the interactive Cue Office Document Inspector (SEP-1865 MCP App ui://cue-office/inspector.html with 5 live demos & click-to-trace lineage) inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) to visualize OOXML Quality Gate, Lineage & Impact Tracing, L3 Semantic Diff, Progressive Context (L0-L2), PDF/OOXML leak audits, and invisible Unicode scans with zero external network calls.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -177,7 +186,11 @@
     },
     {
       "name": "verify-office-deliverable-before-delivery",
-      "description": "Run a pre-delivery deterministic OOXML quality & Excel formula-graph gate plus outbound security audit on a DOCX, XLSX, or PPTX deliverable."
+      "description": "Deterministically verify an authored or edited XLSX, DOCX, or PPTX deliverable offline across 14 quality rules (formula cycles, missing caches, R1C1 plugs, broken defined names, placeholders, broken bookmarks/REF fields, duplicate defined terms, WCAG alt-text, micro-text, font drift & slide links) before sharing."
+    },
+    {
+      "name": "trace-office-impact-and-lineage",
+      "description": "Trace upstream precedents, downstream impact, defined-name graphs, legal defined-term usage, cross-references, and slide-link/brand/accessibility hygiene in an XLSX, DOCX, or PPTX document offline."
     },
     {
       "name": "compare-voice-agent-benchmarks",
@@ -188,28 +201,75 @@
   "repository": "https://github.com/Sophon-LLC/sophon-mcp",
   "documentation": "https://cueoffice.ai/docs/mcp",
   "_meta": {
-    "canonicalApexServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
-    "a2aAgentCard": "https://cueoffice.ai/.well-known/agent-card.json",
-    "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
-    "developerDocs": "https://cueoffice.ai/docs/mcp",
+    "publisher": {
+      "name": "Sophon LLC",
+      "location": "Sheridan, WY, United States",
+      "website": "https://sophoninc.com/",
+      "productWebsite": "https://cueoffice.ai/",
+      "terms": "https://cueoffice.ai/terms",
+      "privacy": "https://cueoffice.ai/privacy"
+    },
+    "desktopBundledMcp": {
+      "status": "live_today",
+      "product": "Cue Office Desktop",
+      "version": "0.6.1",
+      "command": "cueoffice mcp --compact-schemas",
+      "transports": [
+        "stdio",
+        "streamable-http-loopback"
+      ],
+      "toolCount": 25,
+      "documentation": "https://cueoffice.ai/docs/mcp"
+    },
     "agentPluginsMarketplace": {
-      "version": "1.6.0",
+      "status": "live_today",
+      "license": "MIT",
+      "version": "1.7.0",
       "repository": "https://github.com/Sophon-LLC/agent-plugins",
-      "skillCount": 9
+      "skillCount": 10
     },
     "antigravityPartnerPlugin": {
-      "version": "1.6.0",
+      "status": "live_today",
+      "license": "MIT",
+      "version": "1.7.0",
       "repository": "https://github.com/Sophon-LLC/cue-office-antigravity",
-      "skillCount": 6
+      "skillCount": 7,
+      "strictValidation": "agy plugin validate --strict (0 errors, 0 warnings)"
     },
     "hostedRemoteMcp": {
+      "status": "live_today",
+      "version": "1.7.0",
+      "transport": "streamable-http",
+      "stateless": true,
+      "persistence": "none",
       "endpoint": "https://mcp.cueoffice.ai/mcp",
       "workersDevEndpoint": "https://sophon-mcp-remote.sophoninc.workers.dev/mcp",
-      "mcpAppResource": "ui://cue-office/inspector.html"
+      "serverCard": "https://mcp.cueoffice.ai/.well-known/mcp/server-card.json",
+      "mcpApps": {
+        "spec": "SEP-1865 + OpenAI ChatGPT Apps SDK",
+        "resourceUri": "ui://cue-office/inspector.html",
+        "mimeType": "text/html;profile=mcp-app",
+        "interactiveTool": "open_cue_office_inspector"
+      }
     },
-    "llms": {
-      "cueOfficeIndex": "https://cueoffice.ai/llms.txt",
-      "cueOfficeFull": "https://cueoffice.ai/llms-full.txt"
+    "roadmap": {
+      "phase1StandaloneMcp": {
+        "status": "planned_not_yet_published",
+        "package": "@cueoffice/mcp",
+        "plannedRegistryNamespace": "ai.cueoffice/mcp",
+        "license": "Apache-2.0",
+        "staticToolProfile": "9 static core tools + 1 cueoffice_desktop gateway"
+      }
+    },
+    "machineReadableDocs": {
+      "agentCard": "https://cueoffice.ai/.well-known/agent-card.json",
+      "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
+      "llmsIndex": "https://cueoffice.ai/llms.txt",
+      "llmsFull": "https://cueoffice.ai/llms-full.txt",
+      "docsIndexMd": "https://cueoffice.ai/docs/index.md",
+      "mcpMd": "https://cueoffice.ai/docs/mcp.md",
+      "cliMd": "https://cueoffice.ai/docs/cli.md",
+      "skillsMd": "https://cueoffice.ai/docs/skills.md"
     }
   }
 }

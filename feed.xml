@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:10:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP v1.7.0 + Google Antigravity Plugin v1.7.0 + Agent Plugins v1.7.0 + Browser OOXML Engine v1.5.0: Deterministic OOXML Lineage &amp; Impact Tracer, 14 SARIF Quality Rules &amp; Interactive 5-Demo Workbench</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.7.0</link>
+      <guid isPermaLink="false">sophon-mcp-v170-lineage-tracer-deep-verify-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 20:10:00 +0000</pubDate>
+      <description>Sophon MCP v1.7.0 (Official MCP Registry io.github.Sophon-LLC/sophon-mcp, 11 tools + 4 resources + 6 prompts, live Cloudflare Workers Streamable HTTP on https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin Sophon-LLC/cue-office-antigravity v1.7.0 (7 skills + partner CI GREEN + agy plugin validate --strict 0 errors/0 warnings), Sophon-LLC/agent-plugins v1.7.0 (10 MIT skills adding ooxml-lineage-tracer), and Cue Office 15-Locale Browser OOXML Engine v1.5.0 (cueoffice.ai/tools/ooxml-security-checker) ship the zero-dependency Deterministic OOXML Lineage &amp; Impact Tracer (trace_ooxml_lineage / sophon-ooxml-trace in Node, Python stdlib, Worker, and Browser RAM with 1:1 parity), 4 deep quality-gate rules SOPHON-VERIFY-011..014 (14 OASIS SARIF 2.1.0 rules covering Excel broken definedName/RFC 8089 redacted external workbooks, DOCX REF/PAGEREF cross-refs &amp; duplicate legal defined terms, PPTX WCAG alt-text, &lt;10pt micro-text, brand font drift &amp; broken slide links), and a 5th interactive Lineage Demo + click-to-trace tab inside ui://cue-office/inspector.html (11/11 strict-CSP Chrome E2E + Carbon High QA-GATE-01 PASS).</description>
+    </item>
     <item>
       <title>Sophon MCP v1.6.0 + Google Antigravity Plugin v1.6.0 + Agent Plugins v1.6.0: Interactive 3-Host MCP App Workbench, OpenAI ChatGPT Apps SDK Parity &amp; Hardened Streamable HTTP on mcp.cueoffice.ai</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.6.0</link>

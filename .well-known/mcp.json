@@ -1,15 +1,15 @@
 {
   "name": "io.github.Sophon-LLC/sophon-mcp",
-  "title": "Sophon MCP",
-  "version": "1.6.0",
+  "title": "Sophon MCP & Cue Office Agent Discovery",
+  "version": "1.7.0",
   "protocolVersion": "2025-06-18",
-  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps + OpenAI ChatGPT Apps SDK metadata parity) for Deterministic OOXML Quality & Excel Formula-Graph Gate (SOPHON-VERIFY-001..010), token-budgeted Progressive OOXML Context (L0/L1/L2) & L3 Semantic OOXML Diff, interactive 3-host Cue Office Inspector workbench (ui://cue-office/inspector.html), offline PDF redaction/metadata auditing, OOXML (.docx/.xlsx/.pptx) security & leak auditing, invisible Unicode prompt-injection scanning, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
-  "serverCard": "https://sophon-llc.github.io/.well-known/mcp/server-card.json",
-  "apexServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
+  "description": "Official MCP discovery manifest for Cue Office (cueoffice.ai) and Sophon LLC: live MIT Progressive OOXML Context (L0/L1/L2), L3 Semantic Diff, Deterministic OOXML Quality/Formula-Graph Verifier (14 SARIF rules), Deterministic OOXML Lineage & Impact Tracer, 3-host Interactive MCP App Workbench (SEP-1865 + OpenAI ChatGPT Apps SDK, ui://cue-office/inspector.html with 5 live demos & click-to-trace lineage), PDF, OOXML & Unicode security/benchmark MCP server (io.github.Sophon-LLC/sophon-mcp v1.7.0, 11 tools + 4 resources + 6 prompts, stdio + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Cue Office Desktop's bundled 25-tool local MCP server (v0.6.1), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.7.0, 7 skills + partner CI), and MIT Agent Plugins marketplace (v1.7.0, 10 skills).",
+  "serverCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
+  "agentCard": "https://cueoffice.ai/.well-known/agent-card.json",
+  "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
   "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
   "repository": "https://github.com/Sophon-LLC/sophon-mcp",
-  "documentation": "https://sophon-mcp.readthedocs.io/en/latest/",
-  "developerDocs": "https://cueoffice.ai/docs/mcp",
+  "documentation": "https://cueoffice.ai/docs/mcp",
   "transports": [
     "stdio",
     "streamable-http"
@@ -20,12 +20,52 @@
     "inspect_ooxml_context",
     "diff_ooxml_documents",
     "verify_ooxml_quality",
+    "trace_ooxml_lineage",
     "scan_invisible_unicode",
     "search_voice_agent_benchmarks",
     "get_voice_benchmark_by_id",
     "list_pdf_ooxml_fixtures",
     "open_cue_office_inspector"
   ],
-  "hostedRemoteMcp": "https://mcp.cueoffice.ai/mcp",
-  "antigravityPartnerPlugin": "https://github.com/Sophon-LLC/cue-office-antigravity"
+  "hostedRemoteMcp": {
+    "status": "live_today",
+    "version": "1.7.0",
+    "transport": "streamable-http",
+    "stateless": true,
+    "persistence": "none",
+    "endpoint": "https://mcp.cueoffice.ai/mcp",
+    "workersDevEndpoint": "https://sophon-mcp-remote.sophoninc.workers.dev/mcp",
+    "mcpAppResource": "ui://cue-office/inspector.html"
+  },
+  "desktopBundledMcp": {
+    "status": "live_today",
+    "version": "0.6.1",
+    "command": "cueoffice mcp --compact-schemas",
+    "toolCount": 25,
+    "documentation": "https://cueoffice.ai/docs/mcp"
+  },
+  "agentPlugins": {
+    "status": "live_today",
+    "version": "1.7.0",
+    "skillCount": 10,
+    "repository": "https://github.com/Sophon-LLC/agent-plugins",
+    "documentation": "https://cueoffice.ai/docs/skills"
+  },
+  "antigravityPlugin": {
+    "status": "live_today",
+    "version": "1.7.0",
+    "skillCount": 7,
+    "repository": "https://github.com/Sophon-LLC/cue-office-antigravity"
+  },
+  "roadmap": {
+    "phase1StandaloneMcp": {
+      "status": "planned_not_yet_published",
+      "package": "@cueoffice/mcp",
+      "plannedRegistryNamespace": "ai.cueoffice/mcp"
+    }
+  },
+  "llms": {
+    "index": "https://cueoffice.ai/llms.txt",
+    "full": "https://cueoffice.ai/llms-full.txt"
+  }
 }
