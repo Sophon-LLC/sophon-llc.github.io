@@ -1,9 +1,9 @@
 {
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP",
-  "version": "1.1.0",
-  "protocolVersion": "2025-03-26",
-  "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF redactions and metadata leaks, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+  "version": "1.2.0",
+  "protocolVersion": "2025-06-18",
+  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for token-budgeted Progressive OOXML Context (L0/L1/L2), offline PDF redaction/metadata auditing, OOXML (.docx/.xlsx/.pptx) security & leak auditing, invisible Unicode prompt-injection scanning, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
   "serverCard": "https://sophon-llc.github.io/.well-known/mcp/server-card.json",
   "apexServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
   "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
@@ -16,6 +16,9 @@
   ],
   "tools": [
     "audit_pdf_bytes_locally",
+    "audit_ooxml_locally",
+    "inspect_ooxml_context",
+    "scan_invisible_unicode",
     "search_voice_agent_benchmarks",
     "get_voice_benchmark_by_id",
     "list_pdf_ooxml_fixtures"

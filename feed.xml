@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:35:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:05:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP v1.2.0 + Agent Plugins v1.2.0: Zero-Dependency Progressive OOXML Context Protocol (L0/L1/L2) Across Node, Python Stdlib, MCP &amp; Cloudflare Workers</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.2.0</link>
+      <guid isPermaLink="false">sophon-mcp-v120-progressive-ooxml-context-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 14:05:00 +0000</pubDate>
+      <description>Sophon MCP v1.2.0 (Official MCP Registry io.github.Sophon-LLC/sophon-mcp, 7 tools + 3 resources + 3 prompts) and Sophon-LLC/agent-plugins v1.2.0 (7 MIT Agent Skills) ship the zero-dependency Progressive OOXML Context Protocol (L0 Manifest + inline security preflight, L1 Outline &amp; Sheet Schema, L2 Targeted Anchor Slice) for .docx, .xlsx, and .pptx with untrusted-document-data isolation, automatic invisible-Unicode sanitization (including Excel sheet names and Word comment authors), hidden-content fencing, strict token budgeting, and 51/51 real-corpus Node vs Python stdlib deep-equality parity.</description>
+    </item>
     <item>
       <title>Global 15-Locale Rollout: Cue Office Zero-Upload OOXML (.docx/.xlsx/.pptx) Security Checker with Full hreflang &amp; Arabic RTL</title>
       <link>https://cueoffice.ai/tools/ooxml-security-checker</link>

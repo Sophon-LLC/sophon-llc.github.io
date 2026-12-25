@@ -3,12 +3,12 @@
   "protocolVersion": "2025-06-18",
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP",
-  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for offline auditing of PDF redactions/metadata, OOXML (.docx/.xlsx/.pptx) security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+  "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for token-budgeted Progressive OOXML Context (L0/L1/L2 for .docx/.xlsx/.pptx), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
   "serverInfo": {
     "name": "io.github.Sophon-LLC/sophon-mcp",
     "title": "Sophon MCP",
-    "version": "1.1.0",
-    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for offline auditing of PDF redactions/metadata, OOXML (.docx/.xlsx/.pptx) security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
+    "version": "1.2.0",
+    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18) for token-budgeted Progressive OOXML Context (L0/L1/L2 for .docx/.xlsx/.pptx), offline auditing of PDF redactions/metadata, OOXML security & outbound leaks, invisible Unicode prompt injections, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries.",
     "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
     "documentationUrl": "https://cueoffice.ai/docs/mcp"
   },
@@ -44,7 +44,17 @@
     },
     {
       "name": "audit_ooxml_locally",
-      "description": "Zero-dependency offline OOXML (.docx/.xlsx/.pptx) security and outbound leak auditor detecting macros/ActiveX/XLM, Word/Excel DDE & web formulas, external relationship beacons, XML XXE, Zip-Slip & duplicate ZIP shadowing, tracked deletions, vanished text, veryHidden sheets, comments, speaker notes, metadata/customXml, cached Excel formula errors, and embedded invisible Unicode prompt injections.",
+      "description": "Zero-dependency offline OOXML (.docx/.xlsx/.pptx) security and outbound leak auditor detecting macros/ActiveX/XLM, Word/Excel DDE & web formulas, external relationship beacons, XML XXE, Zip-Slip & duplicate ZIP shadowing, tracked deletions, vanished text, veryHidden sheets, comments, speaker notes, metadata/customXml, cached Excel formula errors, and embedded invisible Unicode prompt injections (including sheet names & comment authors).",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "inspect_ooxml_context",
+      "description": "Zero-dependency Progressive OOXML Context Protocol (L0 Manifest + inline security preflight, L1 Structural Outline & Sheet Schema, L2 Targeted Anchor Slice) for .docx, .xlsx, and .pptx with strict token budgeting, hidden-content fencing, untrusted-document-data isolation, and automatic invisible-Unicode sanitization.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -116,6 +126,10 @@
       "description": "Run a complete local pre-share or pre-RAG security and privacy audit on a PDF, DOCX, XLSX, or PPTX file."
     },
     {
+      "name": "read-office-document-safely",
+      "description": "Read a local DOCX, XLSX, or PPTX progressively (L0 Manifest -> L1 Outline/Schema -> L2 Anchor Slice) inside tight token budgets with inline security preflight and untrusted-data isolation."
+    },
+    {
       "name": "compare-voice-agent-benchmarks",
       "description": "Query and compare the 17 source-audited public voice-agent benchmarks for a specific evaluation goal."
     }
@@ -129,9 +143,9 @@
     "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
     "developerDocs": "https://cueoffice.ai/docs/mcp",
     "agentPluginsMarketplace": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "repository": "https://github.com/Sophon-LLC/agent-plugins",
-      "skillCount": 6
+      "skillCount": 7
     },
     "llms": {
       "cueOfficeIndex": "https://cueoffice.ai/llms.txt",
