@@ -1,19 +1,85 @@
 {
+  "version": "1.0",
+  "protocolVersion": "2025-03-26",
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP",
-  "version": "1.0.8",
   "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF redactions and metadata leaks, OOXML fidelity fixture lookups, and 16-benchmark voice-agent dataset queries.",
-  "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
-  "repository": "https://github.com/Sophon-LLC/sophon-mcp",
-  "documentation": "https://sophon-mcp.readthedocs.io/en/latest/",
+  "serverInfo": {
+    "name": "io.github.Sophon-LLC/sophon-mcp",
+    "title": "Sophon MCP",
+    "version": "1.0.8",
+    "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF redactions and metadata leaks, OOXML fidelity fixture lookups, and 16-benchmark voice-agent dataset queries.",
+    "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
+    "documentationUrl": "https://sophon-mcp.readthedocs.io/en/latest/"
+  },
+  "transport": {
+    "type": "stdio"
+  },
   "transports": [
     "stdio",
     "streamable-http"
   ],
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
   "tools": [
-    "audit_pdf_bytes_locally",
-    "search_voice_agent_benchmarks",
-    "get_voice_benchmark_by_id",
-    "list_pdf_ooxml_fixtures"
-  ]
+    {
+      "name": "audit_pdf_bytes_locally",
+      "description": "Single-pass O(N) offline PDF auditor inspecting raw bytes and single-stage FlateDecode streams for black-box redaction overlays, residual /Info and XMP metadata, unflattened annotations/forms, and incremental %%EOF revisions (zero uploads).",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "search_voice_agent_benchmarks",
+      "description": "Search and filter all 16 source-audited voice-agent, ASR, diarization, full-duplex, and spoken tool-use benchmarks (Zenodo DOI 10.5281/zenodo.25570051).",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_voice_benchmark_by_id",
+      "description": "Retrieve the full 9-axis rubric, license, and audit record for one voice-agent benchmark.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "list_pdf_ooxml_fixtures",
+      "description": "Filter the 25 deterministic open-source PDF redaction and OOXML (DOCX/XLSX/PPTX) fidelity benchmark fixtures.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ],
+  "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
+  "repository": "https://github.com/Sophon-LLC/sophon-mcp",
+  "documentation": "https://sophon-mcp.readthedocs.io/en/latest/",
+  "_meta": {
+    "canonicalApexServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
+    "developerDocs": "https://cueoffice.ai/docs/mcp",
+    "agentPluginsMarketplace": {
+      "version": "1.0.2",
+      "repository": "https://github.com/Sophon-LLC/agent-plugins",
+      "skillCount": 5
+    },
+    "llms": {
+      "cueOfficeIndex": "https://cueoffice.ai/llms.txt",
+      "cueOfficeFull": "https://cueoffice.ai/llms-full.txt"
+    }
+  }
 }

@@ -2,10 +2,14 @@
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP",
   "version": "1.0.8",
+  "protocolVersion": "2025-03-26",
   "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF redactions and metadata leaks, OOXML fidelity fixture lookups, and 16-benchmark voice-agent dataset queries.",
+  "serverCard": "https://sophon-llc.github.io/.well-known/mcp/server-card.json",
+  "apexServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
   "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
   "repository": "https://github.com/Sophon-LLC/sophon-mcp",
   "documentation": "https://sophon-mcp.readthedocs.io/en/latest/",
+  "developerDocs": "https://cueoffice.ai/docs/mcp",
   "transports": [
     "stdio",
     "streamable-http"

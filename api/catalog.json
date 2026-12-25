@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "organization": {
     "@id": "https://sophoninc.com/#org",
     "name": "Sophon LLC",
@@ -31,8 +31,11 @@
       "name": "Cue Office",
       "url": "https://cueoffice.ai/",
       "termsUrl": "https://cueoffice.ai/terms",
+      "docsUrl": "https://cueoffice.ai/docs",
       "redactionCheckerUrl": "https://cueoffice.ai/tools/pdf-redaction-checker",
       "llmsTxt": "https://cueoffice.ai/llms.txt",
+      "llmsFullTxt": "https://cueoffice.ai/llms-full.txt",
+      "mcpServerCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
       "padXml": "https://cueoffice.ai/pad.xml",
       "b2bDirectories": {
         "g2": "https://www.g2.com/products/cue-office/reviews",
@@ -56,11 +59,14 @@
   "mcpServer": {
     "registryName": "io.github.Sophon-LLC/sophon-mcp",
     "version": "1.0.8",
+    "protocolVersion": "2025-03-26",
     "license": "MIT",
     "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
+    "serverCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
     "repository": "https://github.com/Sophon-LLC/sophon-mcp",
     "documentation": "https://sophon-mcp.readthedocs.io/en/latest/",
     "glamaDirectory": "https://glama.ai/mcp/servers/Sophon-LLC/sophon-mcp",
+    "tensorBlockDirectory": "https://www.tensorblock.co/mcp/servers/github-sophon-llc-sophon-mcp-d1662171",
     "transports": [
       "stdio",
       "streamable-http"
@@ -92,6 +98,19 @@
       "llmsTxt": "https://sophon-llc.github.io/voice-agent-benchmark-landscape/llms.txt"
     }
   ],
+  "agentPluginsMarketplace": {
+    "version": "1.0.2",
+    "license": "MIT",
+    "repository": "https://github.com/Sophon-LLC/agent-plugins",
+    "documentation": "https://cueoffice.ai/docs/skills",
+    "skills": [
+      "pdf-redaction-audit",
+      "unicode-invisible-scanner",
+      "meeting-notes-protocol",
+      "mac-app-trust-check",
+      "cueoffice-cli-starter"
+    ]
+  },
   "agentSkill": {
     "name": "pdf-redaction-audit",
     "license": "MIT",
