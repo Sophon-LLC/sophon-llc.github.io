@@ -6,8 +6,8 @@
   "serverInfo": {
     "name": "io.github.Sophon-LLC/sophon-mcp",
     "title": "Sophon MCP",
-    "version": "1.7.0",
-    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps + OpenAI ChatGPT Apps SDK metadata parity) for token-budgeted Progressive OOXML Context (L0/L1/L2), L3 Structural/Semantic OOXML Diff, Deterministic OOXML Quality & Excel Formula-Graph Verification (14 SARIF 2.1.0 rules SOPHON-VERIFY-001..014), Deterministic OOXML Lineage & Impact Tracing (trace_ooxml_lineage), interactive 3-host Cue Office Inspector workbench (ui://cue-office/inspector.html with 5 one-click live demos, click-to-trace lineage, local file dropzone & L0-L2 drill-down), offline PDF redaction/metadata auditing, OOXML security & outbound leak auditing, invisible Unicode prompt-injection scanning, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries. Published by Sophon LLC alongside Cue Office Desktop's bundled 25-tool local MCP server.",
+    "version": "1.8.0",
+    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps + OpenAI ChatGPT Apps SDK metadata parity) for Deterministic Cross-Document OOXML Numeric, Chart & KPI Reconciliation (reconcile_ooxml_numbers, 3 SARIF 2.1.0 rules SOPHON-RECONCILE-001..003), token-budgeted Progressive OOXML Context (L0/L1/L2), L3 Structural/Semantic OOXML Diff, Deterministic OOXML Quality & Excel Formula-Graph Verification (14 SARIF 2.1.0 rules SOPHON-VERIFY-001..014), Deterministic OOXML Lineage & Impact Tracing (trace_ooxml_lineage), interactive 3-host Cue Office Inspector workbench (ui://cue-office/inspector.html with 6 one-click live demos, cross-document Reconcile tab, click-to-trace lineage, local file dropzone & L0-L2 drill-down), offline PDF redaction/metadata auditing, OOXML security & outbound leak auditing, invisible Unicode prompt-injection scanning, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries. Published by Sophon LLC alongside Cue Office Desktop's bundled 25-tool local MCP server.",
     "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
     "documentationUrl": "https://cueoffice.ai/docs/mcp"
   },
@@ -92,6 +92,16 @@
       }
     },
     {
+      "name": "reconcile_ooxml_numbers",
+      "description": "Zero-dependency Deterministic Cross-Document OOXML Numeric, Chart & KPI Reconciler (SOPHON-RECONCILE-001..003): compares numeric KPIs, currency figures, percentages, basis points, tables, and embedded OOXML charts (<c:chart>) in a target deliverable (.pptx/.docx/.xlsx) against a source-of-truth document (.xlsx/.docx/.pptx) offline to catch numeric mismatches beyond tolerance, ungrounded claims, and target claims backed by source #REF!/#DIV/0! or missing-cache Excel cells.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "scan_invisible_unicode",
       "description": "Offline scanner for zero-width characters (U+200B..U+200F, U+FEFF), Bidi Trojan Source overrides (U+202E, U+2066..U+2069), and invisible Unicode Tag payloads (U+E0000..U+E007F) with automatic ASCII Tag decoding.",
       "annotations": {
@@ -133,7 +143,7 @@
     },
     {
       "name": "open_cue_office_inspector",
-      "description": "Open the interactive Cue Office Document Inspector (SEP-1865 MCP App ui://cue-office/inspector.html with 5 live demos & click-to-trace lineage) inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) to visualize OOXML Quality Gate, Lineage & Impact Tracing, L3 Semantic Diff, Progressive Context (L0-L2), PDF/OOXML leak audits, and invisible Unicode scans with zero external network calls.",
+      "description": "Open the interactive Cue Office Document Inspector (SEP-1865 MCP App ui://cue-office/inspector.html with 6 live demos, cross-document Reconcile tab & click-to-trace lineage) inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) to visualize Cross-Document Numeric Reconciliation, OOXML Quality Gate, Lineage & Impact Tracing, L3 Semantic Diff, Progressive Context (L0-L2), PDF/OOXML leak audits, and invisible Unicode scans with zero external network calls.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -193,6 +203,10 @@
       "description": "Trace upstream precedents, downstream impact, defined-name graphs, legal defined-term usage, cross-references, and slide-link/brand/accessibility hygiene in an XLSX, DOCX, or PPTX document offline."
     },
     {
+      "name": "reconcile-deck-or-memo-against-model",
+      "description": "Deterministically reconcile numeric KPIs, tables, and embedded charts in a board deck (.pptx) or memo (.docx) against a source-of-truth Excel model (.xlsx) offline before executive delivery."
+    },
+    {
       "name": "compare-voice-agent-benchmarks",
       "description": "Query and compare the 17 source-audited public voice-agent benchmarks for a specific evaluation goal."
     }
@@ -224,21 +238,21 @@
     "agentPluginsMarketplace": {
       "status": "live_today",
       "license": "MIT",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "repository": "https://github.com/Sophon-LLC/agent-plugins",
-      "skillCount": 10
+      "skillCount": 11
     },
     "antigravityPartnerPlugin": {
       "status": "live_today",
       "license": "MIT",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "repository": "https://github.com/Sophon-LLC/cue-office-antigravity",
-      "skillCount": 7,
+      "skillCount": 8,
       "strictValidation": "agy plugin validate --strict (0 errors, 0 warnings)"
     },
     "hostedRemoteMcp": {
       "status": "live_today",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "transport": "streamable-http",
       "stateless": true,
       "persistence": "none",

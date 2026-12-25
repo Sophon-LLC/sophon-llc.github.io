@@ -1,11 +1,11 @@
 {
   "protocolVersion": "0.3.0",
   "name": "Cue Office & Sophon Local Security Agent Ecosystem",
-  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, progressive context, semantic diff, 14-rule quality-gate, deterministic lineage/impact tracer & 3-host interactive MCP App workbench tools (io.github.Sophon-LLC/sophon-mcp v1.7.0: 11 tools + 4 resources incl. SEP-1865 + ChatGPT Apps SDK ui://cue-office/inspector.html + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.7.0, 7 skills), 10 MIT Agent Skills (Sophon-LLC/agent-plugins v1.7.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
+  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, cross-document numeric/chart/KPI reconciler, progressive context, semantic diff, 14-rule quality-gate, deterministic lineage/impact tracer & 3-host interactive MCP App workbench tools (io.github.Sophon-LLC/sophon-mcp v1.8.0: 12 tools + 4 resources incl. SEP-1865 + ChatGPT Apps SDK ui://cue-office/inspector.html + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.8.0, 8 skills), 11 MIT Agent Skills (Sophon-LLC/agent-plugins v1.8.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
   "url": "https://cueoffice.ai/",
   "documentationUrl": "https://cueoffice.ai/docs",
   "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "provider": {
     "organization": "Sophon LLC",
     "url": "https://sophoninc.com/"
@@ -59,6 +59,12 @@
       "name": "Deterministic OOXML Lineage & Impact Tracer",
       "description": "Zero-upload multi-hop lineage and impact tracer for XLSX (formula precedents/dependents, defined-name graphs, top drivers/outputs, cross-sheet edges), DOCX (legal defined-term usage & bookmark/REF cross-reference graphs), and PPTX (slide-link graph, WCAG alt-text, micro-text & explicit brand fonts) inside strict token budgets.",
       "tags": ["ooxml", "lineage", "impact-analysis", "xlsx", "docx", "pptx", "formula-graph", "offline", "mcp"]
+    },
+    {
+      "id": "reconcile-ooxml-numbers",
+      "name": "Deterministic Cross-Document OOXML Numeric, Chart & KPI Reconciler",
+      "description": "Zero-upload cross-document reconciler (SOPHON-RECONCILE-001..003) comparing numeric KPIs, currency figures, percentages, basis points, tables, and embedded <c:chart> series in PPTX/DOCX/XLSX deliverables against source-of-truth XLSX/DOCX/PPTX models offline.",
+      "tags": ["ooxml", "reconcile", "financial-audit", "kpi", "charts", "xlsx", "pptx", "docx", "sarif", "offline", "mcp"]
     },
     {
       "id": "scan-invisible-unicode",

@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:10:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:25:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP v1.8.0 + Google Antigravity Plugin v1.8.0 + Agent Plugins v1.8.0 + Browser OOXML Engine v1.6.0: Deterministic Cross-Document Numeric, Chart &amp; KPI Reconciler</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.8.0</link>
+      <guid isPermaLink="false">sophon-mcp-v180-cross-doc-reconciler-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 21:25:00 +0000</pubDate>
+      <description>Sophon MCP v1.8.0 (Official MCP Registry io.github.Sophon-LLC/sophon-mcp, 12 read-only tools + 4 resources + 7 prompts, live Cloudflare Workers Streamable HTTP on https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin Sophon-LLC/cue-office-antigravity v1.8.0 (8 skills + partner CI GREEN + agy plugin validate --strict 0 errors/0 warnings), Sophon-LLC/agent-plugins v1.8.0 (11 MIT skills adding ooxml-number-reconcile), and Cue Office 15-Locale Browser OOXML Engine v1.6.0 (cueoffice.ai/tools/ooxml-security-checker) ship the zero-dependency Deterministic Cross-Document OOXML Numeric, Chart &amp; KPI Reconciler (reconcile_ooxml_numbers / sophon-ooxml-reconcile across Node, pure Python stdlib, Worker, and Browser RAM with 1:1 parity, OASIS SARIF 2.1.0 rules SOPHON-RECONCILE-001..003, embedded &lt;c:chart&gt; series &amp; Excel xl/styles.xml parsing, CJK KPI tokenization, and a 6th 1-click Reconcile Demo + interactive Reconcile tab inside ui://cue-office/inspector.html; strict-CSP Chrome E2E &amp; Carbon High QA-GATE-01 PASS).</description>
+    </item>
     <item>
       <title>Sophon MCP v1.7.0 + Google Antigravity Plugin v1.7.0 + Agent Plugins v1.7.0 + Browser OOXML Engine v1.5.0: Deterministic OOXML Lineage &amp; Impact Tracer, 14 SARIF Quality Rules &amp; Interactive 5-Demo Workbench</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.7.0</link>

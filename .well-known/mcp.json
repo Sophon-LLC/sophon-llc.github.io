@@ -1,9 +1,9 @@
 {
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP & Cue Office Agent Discovery",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "protocolVersion": "2025-06-18",
-  "description": "Official MCP discovery manifest for Cue Office (cueoffice.ai) and Sophon LLC: live MIT Progressive OOXML Context (L0/L1/L2), L3 Semantic Diff, Deterministic OOXML Quality/Formula-Graph Verifier (14 SARIF rules), Deterministic OOXML Lineage & Impact Tracer, 3-host Interactive MCP App Workbench (SEP-1865 + OpenAI ChatGPT Apps SDK, ui://cue-office/inspector.html with 5 live demos & click-to-trace lineage), PDF, OOXML & Unicode security/benchmark MCP server (io.github.Sophon-LLC/sophon-mcp v1.7.0, 11 tools + 4 resources + 6 prompts, stdio + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Cue Office Desktop's bundled 25-tool local MCP server (v0.6.1), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.7.0, 7 skills + partner CI), and MIT Agent Plugins marketplace (v1.7.0, 10 skills).",
+  "description": "Official MCP discovery manifest for Cue Office (cueoffice.ai) and Sophon LLC: live MIT Cross-Document OOXML Numeric, Chart & KPI Reconciler (SOPHON-RECONCILE-001..003), Progressive OOXML Context (L0/L1/L2), L3 Semantic Diff, Deterministic OOXML Quality/Formula-Graph Verifier (14 SARIF rules), Deterministic OOXML Lineage & Impact Tracer, 3-host Interactive MCP App Workbench (SEP-1865 + OpenAI ChatGPT Apps SDK, ui://cue-office/inspector.html with 6 live demos, Reconcile tab & click-to-trace lineage), PDF, OOXML & Unicode security/benchmark MCP server (io.github.Sophon-LLC/sophon-mcp v1.8.0, 12 tools + 4 resources + 7 prompts, stdio + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Cue Office Desktop's bundled 25-tool local MCP server (v0.6.1), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.8.0, 8 skills + partner CI), and MIT Agent Plugins marketplace (v1.8.0, 11 skills).",
   "serverCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
   "agentCard": "https://cueoffice.ai/.well-known/agent-card.json",
   "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
@@ -21,6 +21,7 @@
     "diff_ooxml_documents",
     "verify_ooxml_quality",
     "trace_ooxml_lineage",
+    "reconcile_ooxml_numbers",
     "scan_invisible_unicode",
     "search_voice_agent_benchmarks",
     "get_voice_benchmark_by_id",
@@ -29,7 +30,7 @@
   ],
   "hostedRemoteMcp": {
     "status": "live_today",
-    "version": "1.7.0",
+    "version": "1.8.0",
     "transport": "streamable-http",
     "stateless": true,
     "persistence": "none",
@@ -46,15 +47,15 @@
   },
   "agentPlugins": {
     "status": "live_today",
-    "version": "1.7.0",
-    "skillCount": 10,
+    "version": "1.8.0",
+    "skillCount": 11,
     "repository": "https://github.com/Sophon-LLC/agent-plugins",
     "documentation": "https://cueoffice.ai/docs/skills"
   },
   "antigravityPlugin": {
     "status": "live_today",
-    "version": "1.7.0",
-    "skillCount": 7,
+    "version": "1.8.0",
+    "skillCount": 8,
     "repository": "https://github.com/Sophon-LLC/cue-office-antigravity"
   },
   "roadmap": {
