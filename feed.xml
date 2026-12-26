@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:50:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP v1.11.0 + Google Antigravity Plugin v1.11.0 + Agent Plugins v1.11.0 + Browser Engine v1.9.0: Safe LLM Document Ingestion &amp; Unified Pre-Flight Firewall</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.11.0</link>
+      <guid isPermaLink="false">sophon-mcp-v1110-safe-llm-ingestion-unified-gate-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 11:50:00 +0000</pubDate>
+      <description>Sophon MCP v1.11.0 (Official MCP Registry io.github.Sophon-LLC/sophon-mcp, 15 read-only tools + 4 resources + 10 prompts, HTTPS-only Cloudflare Workers Streamable HTTP on https://mcp.cueoffice.ai/mcp with HSTS and CSP-clean 0-Function/0-eval UI bundle), Google Antigravity Partner Plugin Sophon-LLC/cue-office-antigravity v1.11.0 (11 skills adding doc-safe-ingest + partner CI GREEN + agy plugin validate --strict 0 errors/0 warnings), Sophon-LLC/agent-plugins v1.11.0 (14 MIT skills adding doc-safe-ingest), and Cue Office 15-Locale Browser Engine v1.9.0 (cueoffice.ai/tools/ooxml-security-checker) ship the zero-dependency Safe LLM Document Ingestion &amp; Unified Pre-Flight Firewall (prepare_document_for_llm / sophon-doc-prepare across Node, pure Python stdlib, Cloudflare Worker, GitHub Action mode=prepare, pre-commit hook sophon-doc-safe-prepare, and Browser RAM with 1:1 parity, OASIS SARIF 2.1.0 rules SOPHON-PREP-001..004, 3 policies rag_ingest/strict_zero_trust/external_share_gate, hidden-layer quarantine, guaranteed Zero-Echo + Zero-Reinjection fenced Safe Markdown, 9th 1-click demo + interactive Safe LLM Prep &amp; Gate tab inside ui://cue-office/inspector.html, and 156/156 Node/Worker/Python parity &amp; linear O(N) ReDoS tests).</description>
+    </item>
     <item>
       <title>Sophon MCP v1.10.1 + Google Antigravity Plugin v1.10.1 + Agent Plugins v1.10.1 + Browser Engine v1.8.1: OOXML &amp; PDF Indirect Prompt-Injection Firewall &amp; Security Hardening</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.10.1</link>
