@@ -1,11 +1,11 @@
 {
   "protocolVersion": "0.3.0",
   "name": "Cue Office & Sophon Local Security Agent Ecosystem",
-  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, Safe LLM Document Ingestion & Unified Pre-Flight Firewall (prepare_document_for_llm), layer-aware OOXML & PDF prompt-injection & visual-concealment firewall (Zero-Reinjection Defanged), layer-aware OOXML & PDF PII/secret scanner (Zero-Echo Masked), cross-document numeric/chart/KPI reconciler, progressive context, semantic diff, 14-rule quality-gate, deterministic lineage/impact tracer & 3-host interactive MCP App workbench tools (io.github.Sophon-LLC/sophon-mcp v1.11.0: 15 tools + 4 resources incl. SEP-1865 + ChatGPT Apps SDK ui://cue-office/inspector.html + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.11.0, 11 skills), 14 MIT Agent Skills (Sophon-LLC/agent-plugins v1.11.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
+  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, Document Redline/Track-Changes/Comment Auditor (audit_document_revisions_and_comments), Safe LLM Document Ingestion & Unified Pre-Flight Firewall (prepare_document_for_llm), layer-aware OOXML & PDF prompt-injection & visual-concealment firewall (Zero-Reinjection Defanged), layer-aware OOXML & PDF PII/secret scanner (Zero-Echo Masked), cross-document numeric/chart/KPI reconciler, progressive context, semantic diff, 14-rule quality-gate, deterministic lineage/impact tracer & 3-host interactive MCP App workbench tools (io.github.Sophon-LLC/sophon-mcp v1.12.0: 16 tools + 4 resources incl. SEP-1865 + ChatGPT Apps SDK ui://cue-office/inspector.html + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.12.0, 12 skills), 15 MIT Agent Skills (Sophon-LLC/agent-plugins v1.12.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
   "url": "https://cueoffice.ai/",
   "documentationUrl": "https://cueoffice.ai/docs",
   "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "provider": {
     "organization": "Sophon LLC",
     "url": "https://sophoninc.com/"
@@ -83,6 +83,12 @@
       "name": "Safe LLM Document Ingestion & Unified Pre-Flight Firewall",
       "description": "Zero-upload unified pre-flight gate (SOPHON-GATE-001 + INJ + PII) across DOCX, XLSX, PPTX, and PDF that quarantines hidden & visually concealed layers, neutralizes visible prompt injections, inline-masks PII/secrets (Zero-Echo), enforces policy verdicts (rag_ingest, strict_zero_trust, external_share_gate), and outputs token-budgeted fenced safe_markdown and safe_chunks.",
       "tags": ["rag-ingestion", "llm-security", "firewall", "zero-echo", "ooxml", "pdf", "sarif", "offline", "mcp"]
+    },
+    {
+      "id": "audit-document-revisions-and-comments",
+      "name": "Document Redline, Track-Changes & Review-Comment Auditor",
+      "description": "Zero-upload deterministic audit engine (SOPHON-REDLINE-001..006) across DOCX, XLSX, PPTX, and PDF extracting unaccepted tracked changes, threaded comments, Excel revision logs, and PDF review /Annots + %%EOF saves; flags commercial currency/day-basis/duration shifts, EN/ZH legal obligation polarity flips, and Zero-Echo/Zero-Reinjection PII/injection hits with objective review-hygiene verdicts (static check only; manual review required).",
+      "tags": ["redline", "track-changes", "comments", "contracts", "ooxml", "pdf", "sarif", "zero-echo", "offline", "mcp"]
     },
     {
       "id": "scan-invisible-unicode",

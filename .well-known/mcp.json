@@ -1,9 +1,9 @@
 {
   "name": "io.github.Sophon-LLC/sophon-mcp",
   "title": "Sophon MCP & Cue Office Agent Discovery",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "protocolVersion": "2025-06-18",
-  "description": "Official MCP discovery manifest for Cue Office (cueoffice.ai) and Sophon LLC: live MIT Safe LLM Document Ingestion & Unified Pre-Flight Firewall (prepare_document_for_llm, SOPHON-GATE-001 + INJ + PII), Layer-Aware OOXML & PDF Prompt-Injection & Steganographic Concealment Firewall (SOPHON-INJ-001..006, Zero-Reinjection Defanged), Layer-Aware OOXML & PDF PII, Secret & Credential Scanner (SOPHON-PII-001..008, Zero-Echo Masked), Cross-Document OOXML Numeric, Chart & KPI Reconciler (SOPHON-RECONCILE-001..003), Progressive OOXML Context (L0/L1/L2), L3 Semantic Diff, Deterministic OOXML Quality/Formula-Graph Verifier (14 SARIF rules), Deterministic OOXML Lineage & Impact Tracer, 3-host Interactive MCP App Workbench (SEP-1865 + OpenAI ChatGPT Apps SDK, ui://cue-office/inspector.html with 9 live demos, Safe LLM Prep tab, Injection Firewall tab, PII & Secrets tab, Reconcile tab & click-to-trace lineage), PDF, OOXML & Unicode security/benchmark MCP server (io.github.Sophon-LLC/sophon-mcp v1.11.0, 15 tools + 4 resources + 10 prompts, stdio + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Cue Office Desktop's bundled 25-tool local MCP server (v0.6.1), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.11.0, 11 skills + partner CI), and MIT Agent Plugins marketplace (v1.11.0, 14 skills).",
+  "description": "Official MCP discovery manifest for Cue Office (cueoffice.ai) and Sophon LLC: live MIT Document Redline, Track-Changes & Review-Comment Auditor (audit_document_revisions_and_comments, SOPHON-REDLINE-001..006), Safe LLM Document Ingestion & Unified Pre-Flight Firewall (prepare_document_for_llm, SOPHON-GATE-001 + INJ + PII), Layer-Aware OOXML & PDF Prompt-Injection & Steganographic Concealment Firewall (SOPHON-INJ-001..006, Zero-Reinjection Defanged), Layer-Aware OOXML & PDF PII, Secret & Credential Scanner (SOPHON-PII-001..008, Zero-Echo Masked), Cross-Document OOXML Numeric, Chart & KPI Reconciler (SOPHON-RECONCILE-001..003), Progressive OOXML Context (L0/L1/L2), L3 Semantic Diff, Deterministic OOXML Quality/Formula-Graph Verifier (14 SARIF rules), Deterministic OOXML Lineage & Impact Tracer, 3-host Interactive MCP App Workbench (SEP-1865 + OpenAI ChatGPT Apps SDK, ui://cue-office/inspector.html with 10 live demos, Redline Audit tab, Safe LLM Prep tab, Injection Firewall tab, PII & Secrets tab, Reconcile tab & click-to-trace lineage), PDF, OOXML & Unicode security/benchmark MCP server (io.github.Sophon-LLC/sophon-mcp v1.12.0, 16 tools + 4 resources + 11 prompts, stdio + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Cue Office Desktop's bundled 25-tool local MCP server (v0.6.1), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.12.0, 12 skills + partner CI), and MIT Agent Plugins marketplace (v1.12.0, 15 skills).",
   "serverCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
   "agentCard": "https://cueoffice.ai/.well-known/agent-card.json",
   "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
@@ -25,6 +25,7 @@
     "scan_document_pii_and_secrets",
     "scan_document_prompt_injection",
     "prepare_document_for_llm",
+    "audit_document_revisions_and_comments",
     "scan_invisible_unicode",
     "search_voice_agent_benchmarks",
     "get_voice_benchmark_by_id",
@@ -33,7 +34,7 @@
   ],
   "hostedRemoteMcp": {
     "status": "live_today",
-    "version": "1.11.0",
+    "version": "1.12.0",
     "transport": "streamable-http",
     "stateless": true,
     "persistence": "none",
@@ -49,15 +50,15 @@
   },
   "agentPlugins": {
     "status": "live_today",
-    "version": "1.11.0",
-    "skillCount": 14,
+    "version": "1.12.0",
+    "skillCount": 15,
     "repository": "https://github.com/Sophon-LLC/agent-plugins",
     "documentation": "https://cueoffice.ai/docs/skills"
   },
   "antigravityPlugin": {
     "status": "live_today",
-    "version": "1.11.0",
-    "skillCount": 11,
+    "version": "1.12.0",
+    "skillCount": 12,
     "repository": "https://github.com/Sophon-LLC/cue-office-antigravity"
   },
   "roadmap": {

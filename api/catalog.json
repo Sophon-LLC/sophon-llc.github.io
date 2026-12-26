@@ -61,7 +61,7 @@
   ],
   "mcpServer": {
     "registryName": "io.github.Sophon-LLC/sophon-mcp",
-    "version": "1.11.0",
+    "version": "1.12.0",
     "protocolVersion": "2025-06-18",
     "license": "MIT",
     "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
@@ -134,7 +134,7 @@
     }
   ],
   "agentPluginsMarketplace": {
-    "version": "1.11.0",
+    "version": "1.12.0",
     "license": "MIT",
     "repository": "https://github.com/Sophon-LLC/agent-plugins",
     "documentation": "https://cueoffice.ai/docs/skills",
@@ -156,7 +156,7 @@
     ]
   },
   "antigravityPartnerPlugin": {
-    "version": "1.11.0",
+    "version": "1.12.0",
     "license": "MIT",
     "repository": "https://github.com/Sophon-LLC/cue-office-antigravity",
     "mcpAppResource": "ui://cue-office/inspector.html",
@@ -239,7 +239,7 @@
     "https://github.com/lucifertrj/Awesome-RAG"
   ],
   "ecosystemIntegrations": {
-    "mcpServer": "npx -y github:Sophon-LLC/sophon-mcp#v1.11.0",
+    "mcpServer": "npx -y github:Sophon-LLC/sophon-mcp#v1.12.0",
     "hostedRemoteMcpEndpoint": "https://mcp.cueoffice.ai/mcp",
     "antigravityPartnerPlugin": "https://github.com/Sophon-LLC/cue-office-antigravity",
     "agentSkill": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/pdf-redaction-audit",
@@ -253,14 +253,14 @@
     "githubAction": "Sophon-LLC/sophon-mcp@main",
     "sarifCodeScanning": "sophon-pdf-audit / sophon-ooxml-audit / sophon-ooxml-verify / sophon-ooxml-reconcile / sophon-doc-pii-scan / sophon-doc-injection-scan / sophon-doc-prepare --sarif audit.sarif (OASIS SARIF 2.1.0)",
     "preCommitHook": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/.pre-commit-hooks.yaml",
-    "standaloneCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.11.0 sophon-pdf-audit",
-    "standaloneOoxmlCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.11.0 sophon-ooxml-audit",
-    "standaloneOoxmlContextCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.11.0 sophon-ooxml-context",
-    "standaloneOoxmlDiffCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.11.0 sophon-ooxml-diff",
-    "standaloneOoxmlVerifyCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.11.0 sophon-ooxml-verify",
-    "standaloneOoxmlTraceCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.11.0 sophon-ooxml-trace",
-    "standaloneOoxmlReconcileCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.11.0 sophon-ooxml-reconcile",
-    "standaloneDocPiiScanCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.11.0 sophon-doc-pii-scan",
+    "standaloneCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.12.0 sophon-pdf-audit",
+    "standaloneOoxmlCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.12.0 sophon-ooxml-audit",
+    "standaloneOoxmlContextCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.12.0 sophon-ooxml-context",
+    "standaloneOoxmlDiffCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.12.0 sophon-ooxml-diff",
+    "standaloneOoxmlVerifyCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.12.0 sophon-ooxml-verify",
+    "standaloneOoxmlTraceCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.12.0 sophon-ooxml-trace",
+    "standaloneOoxmlReconcileCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.12.0 sophon-ooxml-reconcile",
+    "standaloneDocPiiScanCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.12.0 sophon-doc-pii-scan",
     "pythonStdlibCli": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/python",
     "cloudflareRemoteMcpWorker": "https://github.com/Sophon-LLC/sophon-mcp/tree/main/examples/remote-mcp-worker",
     "n8nWorkflow": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/n8n-pdf-redaction-gate-workflow.json",
@@ -268,8 +268,8 @@
     "pythonRagGuard": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/rag_pdf_redaction_guard.py",
     "remediationLoopGuide": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/examples/integrations/remediation-loop-qpdf-mat2.md",
     "docPromptInjectionGuardSkill": "https://github.com/Sophon-LLC/agent-plugins/tree/main/skills/doc-prompt-injection-guard",
-    "standaloneDocInjectionScanCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.11.0 sophon-doc-injection-scan",
+    "standaloneDocInjectionScanCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.12.0 sophon-doc-injection-scan",
     "docSafeIngestSkill": "https://github.com/Sophon-LLC/agent-plugins/tree/main/skills/doc-safe-ingest",
-    "standaloneDocPrepareCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.11.0 sophon-doc-prepare"
+    "standaloneDocPrepareCli": "npx --yes --package=github:Sophon-LLC/sophon-mcp#v1.12.0 sophon-doc-prepare"
   }
 }
