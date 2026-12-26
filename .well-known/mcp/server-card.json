@@ -6,7 +6,7 @@
   "serverInfo": {
     "name": "io.github.Sophon-LLC/sophon-mcp",
     "title": "Sophon MCP",
-    "version": "1.12.0",
+    "version": "1.13.0",
     "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps + OpenAI ChatGPT Apps SDK metadata parity) for Document Redline, Track-Changes & Review-Comment Auditing (audit_document_revisions_and_comments, SOPHON-REDLINE-001..006), Safe LLM Document Ingestion & Unified Pre-Flight Firewalling (prepare_document_for_llm, SOPHON-GATE-001 + INJ + PII), Layer-Aware OOXML & PDF Prompt-Injection & Steganographic Concealment Firewalling (scan_document_prompt_injection, 6 SARIF 2.1.0 rules SOPHON-INJ-001..006 with Zero-Reinjection Defanged Output), Layer-Aware OOXML & PDF PII, Secret & Credential Scanning (scan_document_pii_and_secrets, 8 SARIF 2.1.0 rules SOPHON-PII-001..008 with Zero-Echo Masked Output), Deterministic Cross-Document OOXML Numeric, Chart & KPI Reconciliation (reconcile_ooxml_numbers, 3 SARIF 2.1.0 rules SOPHON-RECONCILE-001..003), token-budgeted Progressive OOXML Context (L0/L1/L2), L3 Structural/Semantic OOXML Diff, Deterministic OOXML Quality & Excel Formula-Graph Verification (14 SARIF 2.1.0 rules SOPHON-VERIFY-001..014), Deterministic OOXML Lineage & Impact Tracing (trace_ooxml_lineage), interactive 3-host Cue Office Inspector workbench (ui://cue-office/inspector.html with 10 one-click live demos, Redline Audit tab, Safe LLM Prep tab, Injection Firewall tab, PII & Secrets tab, cross-document Reconcile tab, click-to-trace lineage, local file dropzone & L0-L2 drill-down), offline PDF redaction/metadata auditing, OOXML security & outbound leak auditing, invisible Unicode prompt-injection scanning, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries. Published by Sophon LLC alongside Cue Office Desktop's bundled 25-tool local MCP server.",
     "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
     "documentationUrl": "https://cueoffice.ai/docs/mcp"
@@ -294,21 +294,21 @@
     "agentPluginsMarketplace": {
       "status": "live_today",
       "license": "MIT",
-      "version": "1.12.0",
+      "version": "1.13.0",
       "repository": "https://github.com/Sophon-LLC/agent-plugins",
       "skillCount": 15
     },
     "antigravityPartnerPlugin": {
       "status": "live_today",
       "license": "MIT",
-      "version": "1.12.0",
+      "version": "1.13.0",
       "repository": "https://github.com/Sophon-LLC/cue-office-antigravity",
       "skillCount": 12,
       "strictValidation": "agy plugin validate --strict (0 errors, 0 warnings)"
     },
     "hostedRemoteMcp": {
       "status": "live_today",
-      "version": "1.12.0",
+      "version": "1.13.0",
       "transport": "streamable-http",
       "stateless": true,
       "persistence": "none",

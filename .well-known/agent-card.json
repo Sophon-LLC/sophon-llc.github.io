@@ -1,11 +1,11 @@
 {
   "protocolVersion": "0.3.0",
   "name": "Cue Office & Sophon Local Security Agent Ecosystem",
-  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, Document Redline/Track-Changes/Comment Auditor (audit_document_revisions_and_comments), Safe LLM Document Ingestion & Unified Pre-Flight Firewall (prepare_document_for_llm), layer-aware OOXML & PDF prompt-injection & visual-concealment firewall (Zero-Reinjection Defanged), layer-aware OOXML & PDF PII/secret scanner (Zero-Echo Masked), cross-document numeric/chart/KPI reconciler, progressive context, semantic diff, 14-rule quality-gate, deterministic lineage/impact tracer & 3-host interactive MCP App workbench tools (io.github.Sophon-LLC/sophon-mcp v1.12.0: 16 tools + 4 resources incl. SEP-1865 + ChatGPT Apps SDK ui://cue-office/inspector.html + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.12.0, 12 skills), 15 MIT Agent Skills (Sophon-LLC/agent-plugins v1.12.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
+  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, Document Redline/Track-Changes/Comment Auditor (audit_document_revisions_and_comments), Safe LLM Document Ingestion & Unified Pre-Flight Firewall (prepare_document_for_llm), layer-aware OOXML & PDF prompt-injection & visual-concealment firewall (Zero-Reinjection Defanged), layer-aware OOXML & PDF PII/secret scanner (Zero-Echo Masked), cross-document numeric/chart/KPI reconciler, progressive context, semantic diff, 14-rule quality-gate, deterministic lineage/impact tracer & 3-host interactive MCP App workbench tools (io.github.Sophon-LLC/sophon-mcp v1.13.0: 16 tools + 4 resources incl. SEP-1865 + ChatGPT Apps SDK ui://cue-office/inspector.html + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.13.0, 12 skills), 15 MIT Agent Skills (Sophon-LLC/agent-plugins v1.13.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
   "url": "https://cueoffice.ai/",
   "documentationUrl": "https://cueoffice.ai/docs",
   "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
-  "version": "1.12.0",
+  "version": "1.13.0",
   "provider": {
     "organization": "Sophon LLC",
     "url": "https://sophoninc.com/"
