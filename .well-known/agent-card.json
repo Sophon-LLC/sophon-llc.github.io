@@ -1,11 +1,11 @@
 {
   "protocolVersion": "0.3.0",
   "name": "Cue Office & Sophon Local Security Agent Ecosystem",
-  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, layer-aware OOXML & PDF PII/secret scanner (Zero-Echo Masked), cross-document numeric/chart/KPI reconciler, progressive context, semantic diff, 14-rule quality-gate, deterministic lineage/impact tracer & 3-host interactive MCP App workbench tools (io.github.Sophon-LLC/sophon-mcp v1.9.0: 13 tools + 4 resources incl. SEP-1865 + ChatGPT Apps SDK ui://cue-office/inspector.html + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.9.0, 9 skills), 12 MIT Agent Skills (Sophon-LLC/agent-plugins v1.9.0), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
+  "description": "Official A2A Agent Card for Cue Office (cueoffice.ai) and Sophon LLC (Sheridan, WY). Publishes live MIT offline security, layer-aware OOXML & PDF prompt-injection & visual-concealment firewall (Zero-Reinjection Defanged), layer-aware OOXML & PDF PII/secret scanner (Zero-Echo Masked), cross-document numeric/chart/KPI reconciler, progressive context, semantic diff, 14-rule quality-gate, deterministic lineage/impact tracer & 3-host interactive MCP App workbench tools (io.github.Sophon-LLC/sophon-mcp v1.10.1: 14 tools + 4 resources incl. SEP-1865 + ChatGPT Apps SDK ui://cue-office/inspector.html + live stateless Cloudflare Workers Streamable HTTP endpoint at https://mcp.cueoffice.ai/mcp), Google Antigravity Partner Plugin (Sophon-LLC/cue-office-antigravity v1.10.1, 10 skills), 13 MIT Agent Skills (Sophon-LLC/agent-plugins v1.10.1), and Cue Office Desktop's bundled 25-tool local MCP/CLI (v0.6.1).",
   "url": "https://cueoffice.ai/",
   "documentationUrl": "https://cueoffice.ai/docs",
   "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
-  "version": "1.9.0",
+  "version": "1.10.1",
   "provider": {
     "organization": "Sophon LLC",
     "url": "https://sophoninc.com/"
@@ -71,6 +71,12 @@
       "name": "Layer-Aware OOXML & PDF PII, Secret & Credential Scanner (Zero-Echo Masked)",
       "description": "Zero-upload layer-aware PII & secret scanner (SOPHON-PII-001..008) auditing visible and hidden OOXML (.docx/.xlsx/.pptx) and PDF layers (tracked deletions, vanished text, veryHidden sheets, speaker notes, docProps/customXml, PDF text under dark-box overlays, /Info, XMP, /URI, /Annots, /AcroForm) with guaranteed Zero-Echo Masked Output.",
       "tags": ["pii", "secrets", "dlp", "ooxml", "pdf", "docx", "xlsx", "pptx", "sarif", "zero-echo", "offline", "mcp"]
+    },
+    {
+      "id": "scan-document-prompt-injection",
+      "name": "Layer-Aware OOXML & PDF Prompt-Injection & Concealment Firewall (Zero-Reinjection Defanged)",
+      "description": "Zero-upload prompt-injection and visual-concealment firewall (SOPHON-INJ-001..006) auditing visible and concealed OOXML (.docx/.xlsx/.pptx) and PDF layers (PDF 3 Tr invisible text, white-on-white, <=2pt micro-font, PPTX off-slide shapes, tracked deletions, vanished text, veryHidden sheets, Unicode Tags, delimiter spoofing, and multilingual instruction overrides) with guaranteed Zero-Reinjection Defanged Output.",
+      "tags": ["prompt-injection", "rag-security", "firewall", "ooxml", "pdf", "docx", "xlsx", "pptx", "sarif", "defanged", "offline", "mcp"]
     },
     {
       "id": "scan-invisible-unicode",

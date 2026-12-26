@@ -6,8 +6,8 @@
   "serverInfo": {
     "name": "io.github.Sophon-LLC/sophon-mcp",
     "title": "Sophon MCP",
-    "version": "1.9.0",
-    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps + OpenAI ChatGPT Apps SDK metadata parity) for Layer-Aware OOXML & PDF PII, Secret & Credential Scanning (scan_document_pii_and_secrets, 8 SARIF 2.1.0 rules SOPHON-PII-001..008 with guaranteed Zero-Echo Masked Output), Deterministic Cross-Document OOXML Numeric, Chart & KPI Reconciliation (reconcile_ooxml_numbers, 3 SARIF 2.1.0 rules SOPHON-RECONCILE-001..003), token-budgeted Progressive OOXML Context (L0/L1/L2), L3 Structural/Semantic OOXML Diff, Deterministic OOXML Quality & Excel Formula-Graph Verification (14 SARIF 2.1.0 rules SOPHON-VERIFY-001..014), Deterministic OOXML Lineage & Impact Tracing (trace_ooxml_lineage), interactive 3-host Cue Office Inspector workbench (ui://cue-office/inspector.html with 7 one-click live demos, PII & Secrets tab, cross-document Reconcile tab, click-to-trace lineage, local file dropzone & L0-L2 drill-down), offline PDF redaction/metadata auditing, OOXML security & outbound leak auditing, invisible Unicode prompt-injection scanning, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries. Published by Sophon LLC alongside Cue Office Desktop's bundled 25-tool local MCP server.",
+    "version": "1.10.1",
+    "description": "Read-only, zero-dependency MIT MCP server (MCP 2025-06-18 + SEP-1865 MCP Apps + OpenAI ChatGPT Apps SDK metadata parity) for Layer-Aware OOXML & PDF Prompt-Injection & Steganographic Concealment Firewalling (scan_document_prompt_injection, 6 SARIF 2.1.0 rules SOPHON-INJ-001..006 with guaranteed Zero-Reinjection Defanged Output), Layer-Aware OOXML & PDF PII, Secret & Credential Scanning (scan_document_pii_and_secrets, 8 SARIF 2.1.0 rules SOPHON-PII-001..008 with guaranteed Zero-Echo Masked Output), Deterministic Cross-Document OOXML Numeric, Chart & KPI Reconciliation (reconcile_ooxml_numbers, 3 SARIF 2.1.0 rules SOPHON-RECONCILE-001..003), token-budgeted Progressive OOXML Context (L0/L1/L2), L3 Structural/Semantic OOXML Diff, Deterministic OOXML Quality & Excel Formula-Graph Verification (14 SARIF 2.1.0 rules SOPHON-VERIFY-001..014), Deterministic OOXML Lineage & Impact Tracing (trace_ooxml_lineage), interactive 3-host Cue Office Inspector workbench (ui://cue-office/inspector.html with 8 one-click live demos, Injection Firewall tab, PII & Secrets tab, cross-document Reconcile tab, click-to-trace lineage, local file dropzone & L0-L2 drill-down), offline PDF redaction/metadata auditing, OOXML security & outbound leak auditing, invisible Unicode prompt-injection scanning, OOXML fidelity fixture lookups, and 17-benchmark voice-agent dataset queries. Published by Sophon LLC alongside Cue Office Desktop's bundled 25-tool local MCP server.",
     "iconUrl": "https://cueoffice.ai/brand/cue-mark-warm-v2-180.png",
     "documentationUrl": "https://cueoffice.ai/docs/mcp"
   },
@@ -112,6 +112,16 @@
       }
     },
     {
+      "name": "scan_document_prompt_injection",
+      "description": "Zero-dependency Layer-Aware OOXML (.docx/.xlsx/.pptx) & PDF Prompt-Injection & Steganographic Concealment Firewall (SOPHON-INJ-001..006) with guaranteed Zero-Reinjection Defanged Output: detects multilingual instruction overrides, tool/shell/exfiltration hijacks, chat-template & XML boundary delimiter spoofing, ATS/LLM-judge bias manipulation, invisible Unicode stealth payloads, and visually concealed text layers (PDF 3 Tr invisible render mode with benign OCR /Subtype /Image exemption, white-on-white & matching-fill text, <=2pt micro-font, PPTX off-slide shapes, Word <w:vanish>/<w:del>, Excel veryHidden sheets, comments, speaker notes, and PDF text under dark overlays).",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "scan_invisible_unicode",
       "description": "Offline scanner for zero-width characters (U+200B..U+200F, U+FEFF), Bidi Trojan Source overrides (U+202E, U+2066..U+2069), and invisible Unicode Tag payloads (U+E0000..U+E007F) with automatic ASCII Tag decoding.",
       "annotations": {
@@ -153,7 +163,7 @@
     },
     {
       "name": "open_cue_office_inspector",
-      "description": "Open the interactive Cue Office Document Inspector (SEP-1865 MCP App ui://cue-office/inspector.html with 7 live demos, Layer-Aware PII & Secrets tab, cross-document Reconcile tab & click-to-trace lineage) inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) to visualize Layer-Aware OOXML/PDF PII & Secret Scans (Zero-Echo Masked), Cross-Document Numeric Reconciliation, OOXML Quality Gate, Lineage & Impact Tracing, L3 Semantic Diff, Progressive Context (L0-L2), PDF/OOXML leak audits, and invisible Unicode scans with zero external network calls.",
+      "description": "Open the interactive Cue Office Document Inspector (SEP-1865 MCP App ui://cue-office/inspector.html with 8 live demos, Prompt-Injection Firewall tab, Layer-Aware PII & Secrets tab, cross-document Reconcile tab & click-to-trace lineage) inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) to visualize Layer-Aware OOXML/PDF Prompt-Injection Firewall Scans (Zero-Reinjection Defanged), PII & Secret Scans (Zero-Echo Masked), Cross-Document Numeric Reconciliation, OOXML Quality Gate, Lineage & Impact Tracing, L3 Semantic Diff, Progressive Context (L0-L2), PDF/OOXML leak audits, and invisible Unicode scans with zero external network calls.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -221,6 +231,10 @@
       "description": "Run a zero-upload, layer-aware PII, credential, and secret scan (SOPHON-PII-001..008, Zero-Echo Masked) across visible and hidden layers of a local DOCX, XLSX, PPTX, or PDF document before external sharing or LLM ingestion."
     },
     {
+      "name": "scan-document-for-prompt-injection",
+      "description": "Run a zero-upload, layer-aware prompt-injection and visual-concealment firewall scan (SOPHON-INJ-001..006, Zero-Reinjection Defanged) across visible and concealed/hidden layers of a DOCX, XLSX, PPTX, or PDF before LLM or RAG ingestion."
+    },
+    {
       "name": "compare-voice-agent-benchmarks",
       "description": "Query and compare the 17 source-audited public voice-agent benchmarks for a specific evaluation goal."
     }
@@ -252,26 +266,25 @@
     "agentPluginsMarketplace": {
       "status": "live_today",
       "license": "MIT",
-      "version": "1.9.0",
+      "version": "1.10.1",
       "repository": "https://github.com/Sophon-LLC/agent-plugins",
-      "skillCount": 12
+      "skillCount": 13
     },
     "antigravityPartnerPlugin": {
       "status": "live_today",
       "license": "MIT",
-      "version": "1.9.0",
+      "version": "1.10.1",
       "repository": "https://github.com/Sophon-LLC/cue-office-antigravity",
-      "skillCount": 9,
+      "skillCount": 10,
       "strictValidation": "agy plugin validate --strict (0 errors, 0 warnings)"
     },
     "hostedRemoteMcp": {
       "status": "live_today",
-      "version": "1.9.0",
+      "version": "1.10.1",
       "transport": "streamable-http",
       "stateless": true,
       "persistence": "none",
       "endpoint": "https://mcp.cueoffice.ai/mcp",
-      "workersDevEndpoint": "https://sophon-mcp-remote.sophoninc.workers.dev/mcp",
       "serverCard": "https://mcp.cueoffice.ai/.well-known/mcp/server-card.json",
       "mcpApps": {
         "spec": "SEP-1865 + OpenAI ChatGPT Apps SDK",
