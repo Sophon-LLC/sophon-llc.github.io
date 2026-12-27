@@ -10,6 +10,8 @@
   "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
   "repository": "https://github.com/Sophon-LLC/sophon-mcp",
   "documentation": "https://cueoffice.ai/docs/mcp",
+  "securityDocs": "https://cueoffice.ai/docs/security",
+  "toolsHub": "https://cueoffice.ai/tools",
   "transports": [
     "stdio",
     "streamable-http"
@@ -40,6 +42,7 @@
     "stateless": true,
     "persistence": "none",
     "endpoint": "https://mcp.cueoffice.ai/mcp",
+    "recommendedEndpoint": "https://mcp.cueoffice.ai/mcp?toolset=core",
     "toolsets": ["full", "core", "security"],
     "mcpAppResource": "ui://cue-office/inspector.html"
   },

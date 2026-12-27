@@ -193,7 +193,7 @@
     },
     {
       "name": "open_cue_office_inspector",
-      "description": "Open the interactive Cue Office Document Inspector (SEP-1865 MCP App ui://cue-office/inspector.html with 10 live demos, Redline Audit tab, Safe LLM Prep tab, Prompt-Injection Firewall tab, Layer-Aware PII & Secrets tab, cross-document Reconcile tab & click-to-trace lineage) inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) to visualize Document Redline Audits, Safe LLM Document Prep, Layer-Aware OOXML/PDF Prompt-Injection Firewall Scans (Zero-Reinjection Defanged), PII & Secret Scans (Zero-Echo Masked), Cross-Document Numeric Reconciliation, OOXML Quality Gate, Lineage & Impact Tracing, L3 Semantic Diff, Progressive Context (L0-L2), PDF/OOXML leak audits, and invisible Unicode scans with zero external network calls.",
+      "description": "Open the interactive Cue Office Document Inspector (SEP-1865 MCP App ui://cue-office/inspector.html, 114 KB zero-dep bundle with 11 live demos, Sanitize Copy tab, Redline Audit tab, Safe LLM Prep tab, Prompt-Injection Firewall tab, Layer-Aware PII & Secrets tab, cross-document Reconcile tab & click-to-trace lineage) inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) to visualize OOXML Safe Sanitization, Document Redline Audits, Safe LLM Document Prep, Layer-Aware OOXML/PDF Prompt-Injection Firewall Scans (Zero-Reinjection Defanged), PII & Secret Scans (Zero-Echo Masked), Cross-Document Numeric Reconciliation, OOXML Quality Gate, Lineage & Impact Tracing, L3 Semantic Diff, Progressive Context (L0-L2), PDF/OOXML leak audits, and invisible Unicode scans with zero external network calls.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -327,6 +327,7 @@
       "stateless": true,
       "persistence": "none",
       "endpoint": "https://mcp.cueoffice.ai/mcp",
+      "recommendedEndpoint": "https://mcp.cueoffice.ai/mcp?toolset=core",
       "toolsets": ["full", "core", "security"],
       "toolsetQueryParam": "?toolset=core|security",
       "serverCard": "https://mcp.cueoffice.ai/.well-known/mcp/server-card.json",
@@ -351,10 +352,13 @@
       "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
       "llmsIndex": "https://cueoffice.ai/llms.txt",
       "llmsFull": "https://cueoffice.ai/llms-full.txt",
+      "toolsHub": "https://cueoffice.ai/tools",
+      "securityDocs": "https://cueoffice.ai/docs/security",
       "docsIndexMd": "https://cueoffice.ai/docs/index.md",
       "mcpMd": "https://cueoffice.ai/docs/mcp.md",
       "cliMd": "https://cueoffice.ai/docs/cli.md",
-      "skillsMd": "https://cueoffice.ai/docs/skills.md"
+      "skillsMd": "https://cueoffice.ai/docs/skills.md",
+      "securityMd": "https://cueoffice.ai/docs/security.md"
     }
   }
 }
