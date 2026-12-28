@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Sophon MCP v1.14.3 + Official MCP Registry Dual-Transport + 9/9 Node/Python SARIF 2.1.0 Parity &amp; L3 Semantic Diff PR Gate</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.14.3</link>
+      <guid isPermaLink="false">sophon-mcp-v1143-9x9-sarif-diff-pr-gate-registry-remote-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 04:00:00 +0000</pubDate>
+      <description>Sophon MCP v1.14.3 achieves 100% Node.js + pure-Python stdlib OASIS SARIF 2.1.0 parity across all 9 offline audit, diff, and security-gate CLIs (197 automated tests: 144 Node+Worker + 53 Python), ships the 9th GitHub Action mode (mode: 'diff', SOPHON-DIFF-001..004) blocking Excel formula-to-hardcoded overrides and revision security escalations, publishes dual-transport Official MCP Registry metadata (io.github.Sophon-LLC/sophon-mcp v1.14.3: deterministic 68-entry sophon-mcp.mcpb stdio bundle + hosted stateless Streamable HTTP remote https://mcp.cueoffice.ai/mcp), adds public /llms.txt and /robots.txt discovery on mcp.cueoffice.ai, and converges Sophon-LLC/agent-plugins v1.14.3 (16 MIT skills), Sophon-LLC/cue-office-antigravity v1.14.3 (13 skills + 114 KB SEP-1865 UI), and Cue Office interactive docs (https://cueoffice.ai/docs/security 9-mode Gate Builder + https://cueoffice.ai/docs/cli 7-workflow Quickstart).</description>
+    </item>
     <item>
       <title>Sophon MCP v1.14.2 + Cue Office 15-Locale Tools Hub + Security Architecture Hub: 114 KB Zero-Dep SEP-1865 UI, Real LibreOffice/Chrome Corpus CI &amp; Live Worker DX</title>
       <link>https://cueoffice.ai/docs/security</link>
