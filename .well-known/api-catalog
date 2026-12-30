@@ -1,0 +1,177 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://mcp.cueoffice.ai/mcp",
+      "service-desc": [
+        {
+          "href": "https://mcp.cueoffice.ai/.well-known/mcp/server-card.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://mcp.cueoffice.ai/.well-known/mcp.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://cueoffice.ai/docs/mcp",
+          "type": "text/html"
+        },
+        {
+          "href": "https://cueoffice.ai/docs/mcp.md",
+          "type": "text/markdown"
+        },
+        {
+          "href": "https://cueoffice.ai/docs/security",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://mcp.cueoffice.ai/health",
+          "type": "application/json"
+        }
+      ],
+      "describedby": [
+        {
+          "href": "https://mcp.cueoffice.ai/llms.txt",
+          "type": "text/plain"
+        },
+        {
+          "href": "https://mcp.cueoffice.ai/.well-known/security.txt",
+          "type": "text/plain"
+        }
+      ]
+    },
+    {
+      "anchor": "https://cueoffice.ai/.well-known/mcp/server-card.json",
+      "service-desc": [
+        {
+          "href": "https://cueoffice.ai/.well-known/mcp/server-card.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://cueoffice.ai/.well-known/mcp.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://cueoffice.ai/docs/mcp",
+          "type": "text/html"
+        },
+        {
+          "href": "https://cueoffice.ai/docs/mcp.md",
+          "type": "text/markdown"
+        }
+      ]
+    },
+    {
+      "anchor": "https://cueoffice.ai/.well-known/agent-card.json",
+      "service-desc": [
+        {
+          "href": "https://cueoffice.ai/.well-known/agent-card.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://cueoffice.ai/docs",
+          "type": "text/html"
+        },
+        {
+          "href": "https://cueoffice.ai/docs/index.md",
+          "type": "text/markdown"
+        }
+      ]
+    },
+    {
+      "anchor": "https://cueoffice.ai/docs",
+      "service-doc": [
+        {
+          "href": "https://cueoffice.ai/docs",
+          "type": "text/html"
+        },
+        {
+          "href": "https://cueoffice.ai/docs/cli",
+          "type": "text/html"
+        },
+        {
+          "href": "https://cueoffice.ai/docs/skills",
+          "type": "text/html"
+        },
+        {
+          "href": "https://cueoffice.ai/docs/security",
+          "type": "text/html"
+        },
+        {
+          "href": "https://cueoffice.ai/docs/security.md",
+          "type": "text/markdown"
+        },
+        {
+          "href": "https://cueoffice.ai/tools",
+          "type": "text/html"
+        },
+        {
+          "href": "https://cueoffice.ai/tools/pdf-redaction-checker",
+          "type": "text/html"
+        },
+        {
+          "href": "https://cueoffice.ai/tools/ooxml-security-checker",
+          "type": "text/html"
+        },
+        {
+          "href": "https://cueoffice.ai/pricing",
+          "type": "text/html"
+        },
+        {
+          "href": "https://cueoffice.ai/download",
+          "type": "text/html"
+        },
+        {
+          "href": "https://cueoffice.ai/support",
+          "type": "text/html"
+        }
+      ],
+      "describedby": [
+        {
+          "href": "https://cueoffice.ai/llms.txt",
+          "type": "text/plain"
+        },
+        {
+          "href": "https://cueoffice.ai/llms-full.txt",
+          "type": "text/plain"
+        },
+        {
+          "href": "https://cueoffice.ai/.well-known/security.txt",
+          "type": "text/plain"
+        }
+      ]
+    },
+    {
+      "anchor": "https://sophon-llc.github.io/api/catalog.json",
+      "service-desc": [
+        {
+          "href": "https://sophon-llc.github.io/openapi.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://sophon-llc.github.io/",
+          "type": "text/html"
+        }
+      ],
+      "describedby": [
+        {
+          "href": "https://sophon-llc.github.io/llms.txt",
+          "type": "text/plain"
+        },
+        {
+          "href": "https://sophon-llc.github.io/.well-known/security.txt",
+          "type": "text/plain"
+        }
+      ]
+    }
+  ]
+}

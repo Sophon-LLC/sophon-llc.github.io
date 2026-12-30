@@ -7,11 +7,17 @@
   "serverCard": "https://cueoffice.ai/.well-known/mcp/server-card.json",
   "agentCard": "https://cueoffice.ai/.well-known/agent-card.json",
   "apiCatalog": "https://cueoffice.ai/.well-known/api-catalog",
+  "securityTxt": "https://cueoffice.ai/.well-known/security.txt",
   "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
   "repository": "https://github.com/Sophon-LLC/sophon-mcp",
+  "smitheryManifest": "https://github.com/Sophon-LLC/sophon-mcp/blob/main/smithery.yaml",
+  "initializeInstructions": true,
   "documentation": "https://cueoffice.ai/docs/mcp",
   "securityDocs": "https://cueoffice.ai/docs/security",
   "toolsHub": "https://cueoffice.ai/tools",
+  "downloadUrl": "https://cueoffice.ai/download",
+  "supportUrl": "https://cueoffice.ai/support",
+  "deepmindGemmaverseUrl": "https://deepmind.google/models/gemma/gemmaverse/cue-ai/",
   "transports": [
     "stdio",
     "streamable-http"
