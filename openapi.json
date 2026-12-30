@@ -64,6 +64,28 @@
           }
         }
       }
+    },
+    "/.well-known/api-catalog": {
+      "get": {
+        "operationId": "getApiCatalog",
+        "summary": "Get RFC 9727 linkset+json API catalog for Sophon LLC & Cue Office agent discovery endpoints",
+        "responses": {
+          "200": {
+            "description": "RFC 9727 API catalog linkset JSON"
+          }
+        }
+      }
+    },
+    "/.well-known/security.txt": {
+      "get": {
+        "operationId": "getSecurityTxt",
+        "summary": "Get RFC 9116 vulnerability disclosure policy (feedback@sophoninc.com)",
+        "responses": {
+          "200": {
+            "description": "Plain-text RFC 9116 security.txt"
+          }
+        }
+      }
     }
   }
 }

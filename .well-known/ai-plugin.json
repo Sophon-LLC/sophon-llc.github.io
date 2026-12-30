@@ -2,8 +2,8 @@
   "schema_version": "v1",
   "name_for_human": "Sophon LLC Open Benchmarks & MCP Hub",
   "name_for_model": "sophon_open_benchmarks",
-  "description_for_human": "Open MIT PDF redaction security benchmarks, 17-benchmark voice-agent catalog, and Sophon MCP server metadata.",
-  "description_for_model": "Read-only catalog of Sophon LLC open benchmarks (PDF redaction & OOXML fidelity, 17 voice-agent benchmarks), Official MCP Registry server io.github.Sophon-LLC/sophon-mcp, and verified product metadata for Cue by Sophon, Cue Office, and PDF AI.",
+  "description_for_human": "Open MIT PDF redaction & OOXML security benchmarks, 17-benchmark voice-agent catalog, and Sophon MCP v1.14.5 metadata.",
+  "description_for_model": "Read-only catalog of Sophon LLC open benchmarks (PDF redaction & OOXML fidelity, 17 voice-agent benchmarks), Official MCP Registry server io.github.Sophon-LLC/sophon-mcp v1.14.5 (live stateless remote Streamable HTTP endpoint https://mcp.cueoffice.ai/mcp?toolset=core, 15-locale zero-upload browser tools https://cueoffice.ai/tools), Google DeepMind Gemmaverse provenance (https://deepmind.google/models/gemma/gemmaverse/cue-ai/), and verified product metadata for Cue by Sophon, Cue Office (https://cueoffice.ai/pricing), and PDF AI.",
   "auth": {
     "type": "none"
   },
@@ -12,6 +12,6 @@
     "url": "https://sophon-llc.github.io/openapi.json"
   },
   "logo_url": "https://sophoninc.com/brand/apple-touch-icon.png",
-  "contact_email": "support@sophoninc.com",
-  "legal_info_url": "https://sophoninc.com/"
+  "contact_email": "feedback@sophoninc.com",
+  "legal_info_url": "https://cueoffice.ai/terms"
 }
