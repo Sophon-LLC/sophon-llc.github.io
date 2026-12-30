@@ -193,7 +193,7 @@
     },
     {
       "name": "open_cue_office_inspector",
-      "description": "Open the interactive Cue Office Document Inspector (SEP-1865 MCP App ui://cue-office/inspector.html, <140 KiB zero-dep bundle with 11 live demos, Sanitize Copy tab, Redline Audit tab, Safe LLM Prep tab, Prompt-Injection Firewall tab, Layer-Aware PII & Secrets tab, cross-document Reconcile tab & click-to-trace lineage) inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) to visualize OOXML Safe Sanitization, Document Redline Audits, Safe LLM Document Prep, Layer-Aware OOXML/PDF Prompt-Injection Firewall Scans (Zero-Reinjection Defanged), PII & Secret Scans (Zero-Echo Masked), Cross-Document Numeric Reconciliation, OOXML Quality Gate, Lineage & Impact Tracing, L3 Semantic Diff, Progressive Context (L0-L2), PDF/OOXML leak audits, and invisible Unicode scans with zero external network calls.",
+      "description": "Open the interactive Cue Office Document Inspector (SEP-1865 MCP App ui://cue-office/inspector.html with 11 live demos, Safe OOXML Sanitizer tab, Redline Audit tab, Safe LLM Prep tab, Prompt-Injection Firewall tab, Layer-Aware PII & Secrets tab, cross-document Reconcile tab & click-to-trace lineage) inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) to visualize Copy-Only OOXML Sanitization, Document Redline Audits, Safe LLM Document Prep, Layer-Aware OOXML/PDF Prompt-Injection Firewall Scans (Zero-Reinjection Defanged), PII & Secret Scans (Zero-Echo Masked), Cross-Document Numeric Reconciliation, OOXML Quality Gate, Lineage & Impact Tracing, L3 Semantic Diff, Progressive Context (L0-L2), PDF/OOXML leak audits, and invisible Unicode scans with zero external network calls.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -274,7 +274,7 @@
     },
     {
       "name": "sanitize-office-document-for-sharing",
-      "description": "Deterministically sanitize an OOXML (.docx/.xlsx/.pptx) document into a sanitized copy for external sharing or RAG ingestion using sanitize_ooxml_for_sharing (pure in-memory MCP) or copy-only sophon-ooxml-sanitize CLI with Before->After verification."
+      "description": "Deterministically sanitize an OOXML (.docx/.xlsx/.pptx) document into a sanitized copy for external sharing or RAG ingestion using sanitize_ooxml_for_sharing (pure in-memory MCP) or copy-only sophon-ooxml-sanitize CLI with Before->After re-audit."
     },
     {
       "name": "compare-voice-agent-benchmarks",
@@ -330,7 +330,26 @@
       "recommendedEndpoint": "https://mcp.cueoffice.ai/mcp?toolset=core",
       "toolsets": ["full", "core", "security"],
       "toolsetQueryParam": "?toolset=core|security",
+      "health": "https://mcp.cueoffice.ai/health",
+      "llmsTxt": "https://mcp.cueoffice.ai/llms.txt",
       "serverCard": "https://mcp.cueoffice.ai/.well-known/mcp/server-card.json",
+      "pricingUrl": "https://cueoffice.ai/pricing?utm_source=mcp_worker&utm_medium=mcp_discovery&utm_campaign=hosted_tiers&utm_content=discovery_tier",
+      "hostedTiersUrl": "https://cueoffice.ai/docs/mcp#hosted-tiers",
+      "edgeQuotaContract": {
+        "tierHeader": "X-MCP-Tier: public-free",
+        "protocolVersionHeader": "MCP-Protocol-Version (2025-06-18 | 2025-03-26)",
+        "ipv6PrefixBucketing": "/64",
+        "rpcPer60s": 30,
+        "heavyDocPer60s": 10,
+        "heavyUnicodeThresholdBytes": 65536,
+        "maxDecodedBytes": 5242880,
+        "machineReadableErrors": [
+          "RATE_LIMIT_EXCEEDED",
+          "HEAVY_DOC_RATE_LIMIT_EXCEEDED",
+          "PAYLOAD_LIMIT_EXCEEDED",
+          "EDGE_FILE_SIZE_LIMIT_EXCEEDED"
+        ]
+      },
       "mcpApps": {
         "spec": "SEP-1865 + OpenAI ChatGPT Apps SDK",
         "resourceUri": "ui://cue-office/inspector.html",

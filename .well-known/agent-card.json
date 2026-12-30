@@ -105,7 +105,7 @@
     {
       "id": "open-cue-office-inspector",
       "name": "Interactive Cue Office MCP App Inspector (SEP-1865)",
-      "description": "Zero-egress interactive HTML widget (ui://cue-office/inspector.html) rendered inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) for Quality Gate, L3 Semantic Diff, Progressive Context (L0-L2), PDF/OOXML security audit, and invisible Unicode results.",
+      "description": "Zero-egress interactive HTML widget (ui://cue-office/inspector.html) rendered inside MCP Apps-capable hosts (Google Antigravity, Claude, ChatGPT) with client-side 9/9 OASIS SARIF 2.1.0 export for Quality Gate, L3 Semantic Diff, Cross-Document Reconcile, PII/Injection/Prepare/Redline, PDF/OOXML security audit, Progressive Context (L0-L2), and invisible Unicode results.",
       "tags": ["mcp-apps", "sep-1865", "ooxml", "pdf", "inspector", "ui"]
     },
     {
@@ -124,6 +124,10 @@
     "officialMcpRegistry": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest",
     "hostedRemoteMcp": "https://mcp.cueoffice.ai/mcp",
     "hostedRemoteMcpCore": "https://mcp.cueoffice.ai/mcp?toolset=core",
+    "hostedRemoteMcpHealth": "https://mcp.cueoffice.ai/health",
+    "hostedRemoteMcpLlmsTxt": "https://mcp.cueoffice.ai/llms.txt",
+    "hostedTiersDocs": "https://cueoffice.ai/docs/mcp#hosted-tiers",
+    "pricingUrl": "https://cueoffice.ai/pricing?utm_source=mcp_worker&utm_medium=mcp_discovery&utm_campaign=hosted_tiers&utm_content=discovery_tier",
     "toolsHub": "https://cueoffice.ai/tools",
     "securityDocs": "https://cueoffice.ai/docs/security",
     "securityDocsMd": "https://cueoffice.ai/docs/security.md",

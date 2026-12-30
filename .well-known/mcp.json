@@ -43,7 +43,12 @@
     "persistence": "none",
     "endpoint": "https://mcp.cueoffice.ai/mcp",
     "recommendedEndpoint": "https://mcp.cueoffice.ai/mcp?toolset=core",
+    "health": "https://mcp.cueoffice.ai/health",
+    "serverCard": "https://mcp.cueoffice.ai/.well-known/mcp/server-card.json",
     "llmsTxt": "https://mcp.cueoffice.ai/llms.txt",
+    "pricingUrl": "https://cueoffice.ai/pricing?utm_source=mcp_worker&utm_medium=mcp_discovery&utm_campaign=hosted_tiers&utm_content=discovery_tier",
+    "hostedTiersUrl": "https://cueoffice.ai/docs/mcp#hosted-tiers",
+    "protocolVersionHeader": "MCP-Protocol-Version",
     "toolsets": ["full", "core", "security"],
     "mcpAppResource": "ui://cue-office/inspector.html"
   },
