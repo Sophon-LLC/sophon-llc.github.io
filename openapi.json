@@ -2,23 +2,29 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Sophon LLC Open Benchmarks & MCP Catalog API",
-    "version": "1.1.0",
-    "description": "Read-only static JSON endpoints exposing Sophon LLC's open MIT benchmarks, product verification metadata, and Official MCP Registry server metadata.",
+    "version": "1.14.5",
+    "description": "Read-only static JSON and LLM discovery endpoints exposing Sophon LLC's open MIT benchmarks, product verification metadata, Google DeepMind Gemmaverse provenance, and Official MCP Registry server metadata (io.github.Sophon-LLC/sophon-mcp).",
     "contact": {
       "name": "Sophon LLC",
-      "url": "https://sophoninc.com/"
+      "url": "https://sophoninc.com/",
+      "email": "feedback@sophoninc.com"
     }
   },
   "servers": [
     {
-      "url": "https://sophon-llc.github.io"
+      "url": "https://sophon-llc.github.io",
+      "description": "Sophon LLC GitHub Pages Open Engineering Hub"
+    },
+    {
+      "url": "https://mcp.cueoffice.ai",
+      "description": "Cue Office Stateless Remote MCP Server (MCP 2025-06-18)"
     }
   ],
   "paths": {
     "/api/catalog.json": {
       "get": {
         "operationId": "getSophonCatalog",
-        "summary": "Get Sophon LLC verified products, open benchmarks, and Sophon MCP metadata",
+        "summary": "Get Sophon LLC verified products, open benchmarks, and Sophon MCP v1.14.5 metadata",
         "responses": {
           "200": {
             "description": "JSON catalog object"
@@ -29,10 +35,32 @@
     "/.well-known/mcp/server-card.json": {
       "get": {
         "operationId": "getMcpServerCard",
-        "summary": "Get Sophon MCP server discovery card",
+        "summary": "Get Sophon MCP server discovery card (17 read-only tools, 4 resources incl. SEP-1865 UI, 12 prompts)",
         "responses": {
           "200": {
             "description": "MCP server discovery metadata"
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsIndex",
+        "summary": "Get machine-readable llms.txt index of Sophon LLC products, benchmarks, and MCP endpoints",
+        "responses": {
+          "200": {
+            "description": "Plain-text Markdown index"
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "operationId": "getRemoteMcpHealth",
+        "summary": "Get live stateless remote MCP server health, rate limits, and tool/resource/prompt counts (mcp.cueoffice.ai)",
+        "responses": {
+          "200": {
+            "description": "Health and capability summary JSON"
           }
         }
       }
