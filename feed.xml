@@ -6,7 +6,14 @@
     <atom:link href="https://sophon-llc.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official engineering releases, open MIT/CC0 benchmarks, MCP server packages, and verified product references from Sophon LLC (sophoninc.com).</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:20:00 +0000</lastBuildDate>
+    <item>
+      <title>Cue Office &amp; Sophon MCP v1.14.5: 146/146 Sitemap JSON-LD &amp; SERP Parity, 3-Host RFC 9116 security.txt + RFC 9727 api-catalog, MCP 2025-06-18 Instructions &amp; Smithery Manifest</title>
+      <link>https://cueoffice.ai/docs/mcp</link>
+      <guid isPermaLink="false">cue-office-sophon-mcp-v1145-146-jsonld-3host-rfc9116-rfc9727-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 10:20:00 +0000</pubDate>
+      <description>Cue Office (https://cueoffice.ai/) and Sophon MCP v1.14.5 (https://github.com/Sophon-LLC/sophon-mcp) ship Waves 70-84 across web, edge MCP, and GitHub Pages: MCP 2025-06-18 initialize.result.instructions + top-level server-card.json instructions + smithery.yaml container/OCI parity; 3-host RFC 9116 /.well-known/security.txt (feedback@sophoninc.com) and RFC 9727 /.well-known/api-catalog across cueoffice.ai, mcp.cueoffice.ai, and sophon-llc.github.io; 146/146 cueoffice.ai sitemap JSON-LD + &lt;=160-char Google SERP parity across 46 localized homepages, 46 /pricing routes (https://cueoffice.ai/pricing), 45 localized zero-upload security tool routes (https://cueoffice.ai/tools), 5 /docs/* FAQPage guides, /download, /support, /terms, and /privacy; synchronized llms.txt &amp; deterministic llms-full.txt; and verified Google DeepMind Gemmaverse provenance (https://deepmind.google/models/gemma/gemmaverse/cue-ai/).</description>
+    </item>
     <item>
       <title>Sophon MCP v1.14.5 + Official MCP Registry OIDC + R1-R30 5-Runtime Hardening + Edge Anti-Abuse &amp; 15-Locale MCP-to-Pro Funnels</title>
       <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.14.5</link>
