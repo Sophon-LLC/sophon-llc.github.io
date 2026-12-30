@@ -8,11 +8,11 @@
     <language>en-us</language>
     <lastBuildDate>Tue, 29 Dec 2026 20:00:00 +0000</lastBuildDate>
     <item>
-      <title>Sophon MCP v1.14.4 + Official MCP Registry OIDC + R1-R30 5-Runtime Hardening + Edge Anti-Abuse &amp; 15-Locale MCP-to-Pro Funnels</title>
-      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.14.4</link>
+      <title>Sophon MCP v1.14.5 + Official MCP Registry OIDC + R1-R30 5-Runtime Hardening + Edge Anti-Abuse &amp; 15-Locale MCP-to-Pro Funnels</title>
+      <link>https://github.com/Sophon-LLC/sophon-mcp/releases/tag/v1.14.5</link>
       <guid isPermaLink="false">sophon-mcp-v1144-r1-r30-edge-anti-abuse-mcp-registry-2026-12-29</guid>
       <pubDate>Tue, 29 Dec 2026 20:00:00 +0000</pubDate>
-      <description>Sophon MCP v1.14.4 (Official MCP Registry io.github.Sophon-LLC/sophon-mcp@1.14.4 via GitHub OIDC + Sigstore Cosign, deterministic 69-entry sophon-mcp.mcpb SHA-256 f16fd77c..., 230/230 Node+Worker+Python tests PASS) delivers Wave 48-52 R1-R30 Zero-Echo/Zero-Reinjection/64K O(N) hardening across Node, Python, Browser RAM, Agent Plugins (19 synced engines), and GitHub Pages mirror; client-side 9/9 OASIS SARIF 2.1.0 export + Pro/Docs CTAs inside the &lt;140 KiB (142,034 B) SEP-1865 &amp; ChatGPT Apps SDK Inspector UI (pinned esbuild@0.28.2); hardened stateless Remote MCP Worker on https://mcp.cueoffice.ai/mcp (UTF-8 &gt;64 KiB + batch Unicode throttling, IPv6 /64 rate-limit bucketing, GET/HEAD discovery caching, strict 405 MCP CORS, and machine-readable Agent upgrade_url contract); and 15-locale native MCP/security upgrade funnels with server-side GPC-gated V3 checkout attribution on cueoffice.ai.</description>
+      <description>Sophon MCP v1.14.5 (Official MCP Registry io.github.Sophon-LLC/sophon-mcp@1.14.5 via GitHub OIDC + Sigstore Cosign, deterministic 69-entry sophon-mcp.mcpb SHA-256 f16fd77c..., 230/230 Node+Worker+Python tests PASS) delivers Wave 48-52 R1-R30 Zero-Echo/Zero-Reinjection/64K O(N) hardening across Node, Python, Browser RAM, Agent Plugins (19 synced engines), and GitHub Pages mirror; client-side 9/9 OASIS SARIF 2.1.0 export + Pro/Docs CTAs inside the &lt;140 KiB (142,034 B) SEP-1865 &amp; ChatGPT Apps SDK Inspector UI (pinned esbuild@0.28.2); hardened stateless Remote MCP Worker on https://mcp.cueoffice.ai/mcp (UTF-8 &gt;64 KiB + batch Unicode throttling, IPv6 /64 rate-limit bucketing, GET/HEAD discovery caching, strict 405 MCP CORS, and machine-readable Agent upgrade_url contract); and 15-locale native MCP/security upgrade funnels with server-side GPC-gated V3 checkout attribution on cueoffice.ai.</description>
     </item>
     <item>
       <title>Sophon MCP v1.14.3 + Official MCP Registry Dual-Transport + 9/9 Node/Python SARIF 2.1.0 Parity &amp; L3 Semantic Diff PR Gate</title>
