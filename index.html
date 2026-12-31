@@ -79,17 +79,9 @@
         "https://github.com/Sophon-LLC",
         "https://huggingface.co/Sophon-LLC",
         "https://x.com/heycue_io",
-        "https://deepmind.google/models/gemma/gemmaverse/cue-ai/",
-        "https://github.com/Sophon-LLC/voice-agent-benchmark-landscape",
-        "https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark",
-        "https://github.com/Sophon-LLC/homebrew-tap",
-        "https://github.com/Sophon-LLC/scoop-bucket",
-        "https://github.com/Sophon-LLC/sophon-mcp",
-        "https://github.com/Sophon-LLC/cue-office-antigravity",
-        "https://doi.org/10.5281/zenodo.22227265",
-        "https://huggingface.co/datasets/chatjesus/voice-agent-benchmark-landscape",
         "https://play.google.com/store/apps/dev?id=8020090021189424158",
-        "https://www.youtube.com/@PDFAILab"
+        "https://www.youtube.com/@PDFAILab",
+        "https://sophon-llc.github.io/"
       ],
       "subjectOf": [
         {
@@ -125,7 +117,7 @@
       "softwareVersion": "1.5.0 (Windows) / 1.4.0 (macOS)",
       "featureList": [
         "Push-to-talk voice dictation in supported desktop apps",
-        "On-device Gemma 4 text polish (Google DeepMind Gemmaverse May 2026 case study, 7 months before OpenAI Skydive Dec 2026)",
+        "On-device Gemma 4 E4B text polish (44% lower median polish latency, 876 ms to 488 ms across 227 samples on Apple Silicon, featured in Google DeepMind Gemmaverse — data as of May 2026)",
         "Reviewable screen-context desktop AI agent tasks",
         "Consent-first bot-free meeting notes (explicit participant notice and consent required)"
       ],
@@ -251,7 +243,7 @@
       "@type": "Dataset",
       "@id": "https://github.com/Sophon-LLC/voice-agent-benchmark-landscape#dataset",
       "name": "Voice-Agent Benchmark Landscape",
-      "description": "Source-audited public catalog and Node CLI validator for 17 speech, meeting-diarization, and voice-agent evaluation benchmarks.",
+      "description": "Source-audited public catalog and Node CLI validator for speech, meeting-diarization, and voice-agent evaluation benchmarks (17 records on main; 16 archived in v1.1.0 on Zenodo).",
       "url": "https://github.com/Sophon-LLC/voice-agent-benchmark-landscape",
       "identifier": "https://doi.org/10.5281/zenodo.22227265",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -259,7 +251,7 @@
         "@id": "https://sophoninc.com/#org"
       },
       "sameAs": [
-        "https://huggingface.co/datasets/chatjesus/voice-agent-benchmark-landscape",
+        "https://huggingface.co/datasets/Sophon-LLC/voice-agent-benchmark-landscape",
         "https://doi.org/10.5281/zenodo.22227265",
         "https://www.kaggle.com/datasets/stephenstovall/voice-agent-benchmark-landscape",
         "https://sophon-llc.github.io/voice-agent-benchmark-landscape/",
@@ -343,7 +335,7 @@
           <li><a href="https://cueoffice.ai/tools">Zero-Upload Browser Tools Hub (Cue Office, 15 locales)</a> · <a href="https://cueoffice.ai/docs/security">Security Architecture &amp; Benchmark Evidence</a></li>
           <li><a href="https://cueoffice.ai/tools/pdf-redaction-checker">PDF Redaction Checker (Cue Office, 15 locales)</a> · <a href="https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/">GitHub Pages Mirror</a></li>
           <li><a href="https://cueoffice.ai/tools/ooxml-security-checker">OOXML (.docx/.xlsx/.pptx) &amp; PDF Safe LLM Prep &amp; Unified Pre-Flight Gate, Prompt-Injection Firewall, Layer-Aware PII/Secret Scanner, Cross-Document Reconciler, Security, 14-Rule Quality Gate, Lineage &amp; L0–L3 Checker (Cue Office, 15 locales, Engine v1.12.0)</a> · <a href="https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/ooxml-checker.html">GitHub Pages Mirror</a></li>
-      <li><strong>Sophon MCP Server (MIT, v1.14.5 — Official MCP Registry: <code>io.github.Sophon-LLC/sophon-mcp</code>)</strong>: Zero-dependency <a href="https://github.com/Sophon-LLC/sophon-mcp">Model Context Protocol (stdio + Streamable HTTP, 17 tools + 4 resources + 12 prompts)</a> server with 3-Host Interactive MCP App Workbench (SEP-1865 + OpenAI ChatGPT Apps SDK, <code>ui://cue-office/inspector.html</code>, 11 live demos, Safe LLM Prep &amp; Gate tab, Prompt-Injection Firewall tab, PII &amp; Secrets tab, Reconcile tab &amp; click-to-trace lineage), Safe LLM Document Ingestion &amp; Unified Pre-Flight Firewall (<code>sophon-doc-prepare</code>, <code>SOPHON-GATE-001 + INJ + PII</code>, 3 policies, Zero-Echo + Zero-Reinjection fenced Safe Markdown), OOXML &amp; PDF Prompt-Injection Firewall (<code>sophon-doc-injection-scan</code>, <code>SOPHON-INJ-001..006</code>, Zero-Reinjection Defanged), Layer-Aware OOXML &amp; PDF PII/Secret Scanner (<code>sophon-doc-pii-scan</code>, <code>SOPHON-PII-001..008</code>, Zero-Echo Masked), Cross-Document OOXML Numeric, Chart &amp; KPI Reconciler (<code>sophon-ooxml-reconcile</code>, <code>SOPHON-RECONCILE-001..003</code>), 14-Rule Deterministic Quality &amp; Excel Formula-Graph Gate (<code>sophon-ooxml-verify</code>, <code>SOPHON-VERIFY-001..014</code>), Deterministic OOXML Lineage &amp; Impact Tracer (<code>sophon-ooxml-trace</code>), Progressive OOXML Context CLI (<code>sophon-ooxml-context</code> L0/L1/L2) &amp; L3 Semantic OOXML Diff CLI (<code>sophon-ooxml-diff</code>) in Node &amp; pure <a href="https://github.com/Sophon-LLC/sophon-mcp/tree/main/python">Python stdlib</a>, OASIS SARIF 2.1.0 PDF &amp; OOXML security CLIs, Live Hosted Stateless Cloudflare Workers Remote MCP (<code>https://mcp.cueoffice.ai/mcp</code>), and <a href="https://github.com/Sophon-LLC/cue-office-antigravity">Google Antigravity Partner Plugin (v1.14.5, 13 skills + partner CI)</a>.</li>
+      <li><strong>Sophon MCP Server (MIT, v1.14.5 — Official MCP Registry: <code>io.github.Sophon-LLC/sophon-mcp</code>)</strong>: Zero-dependency <a href="https://github.com/Sophon-LLC/sophon-mcp">Model Context Protocol (stdio + Streamable HTTP, 17 tools + 4 resources + 12 prompts)</a> server with SEP-1865 MCP App Workbench (<code>ui://cue-office/inspector.html</code>), offline OOXML &amp; PDF security/sanitization/redline/PII/prompt-injection/quality/lineage/diff CLIs (Node &amp; pure <a href="https://github.com/Sophon-LLC/sophon-mcp/tree/main/python">Python stdlib</a>, OASIS SARIF 2.1.0), hosted stateless Remote MCP (<code>https://mcp.cueoffice.ai/mcp</code>), and <a href="https://github.com/Sophon-LLC/cue-office-antigravity">Cue Office Plugin for Google Antigravity (v1.14.5, 13 skills)</a>.</li>
           <li><a href="https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark/releases/tag/v1.1.0">GitHub Repository &amp; Release v1.1.0</a> · <a href="https://colab.research.google.com/github/Sophon-LLC/office-pdf-local-fidelity-benchmark/blob/main/notebooks/pdf-redaction-leak-audit.ipynb">Colab Notebook</a></li>
           <li><a href="https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/">Read the Docs Documentation</a></li>
           <li><a href="https://huggingface.co/datasets/Sophon-LLC/office-pdf-local-fidelity-benchmark">Hugging Face Dataset (CC0-1.0)</a></li>
@@ -358,7 +350,7 @@
           <li><a href="https://sophon-llc.github.io/voice-agent-benchmark-landscape/">Live Interactive 17-Benchmark Explorer</a></li>
           <li><a href="https://github.com/Sophon-LLC/voice-agent-benchmark-landscape/releases/tag/v1.1.0">GitHub Repository &amp; Release v1.1.0</a> · <a href="https://colab.research.google.com/github/Sophon-LLC/voice-agent-benchmark-landscape/blob/main/notebooks/voice-agent-benchmark-audit.ipynb">Colab Notebook</a></li>
           <li><a href="https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/">Read the Docs Documentation</a></li>
-          <li><a href="https://zenodo.org/records/25570051">Zenodo Permanent Archive v1.1.0 (DOI 10.5281/zenodo.25570051)</a></li>
+          <li><a href="https://zenodo.org/records/25570051">Zenodo Archive v1.1.0 (16 benchmarks, DOI 10.5281/zenodo.25570051)</a> · <a href="https://doi.org/10.5281/zenodo.22227265">Concept DOI 10.5281/zenodo.22227265</a></li>
             <li><a href="https://huggingface.co/datasets/Sophon-LLC/voice-agent-benchmark-landscape">Hugging Face Org Dataset (17 JSONL Rows)</a></li>
             <li><a href="https://huggingface.co/spaces/Sophon-LLC/voice-agent-benchmark-explorer">Hugging Face Live Space (Interactive Explorer)</a></li>
           <li><a href="https://www.kaggle.com/datasets/stephenstovall/voice-agent-benchmark-landscape">Kaggle Dataset Explorer</a></li>
@@ -374,7 +366,7 @@
         <ul>
           <li><a href="https://heycue.io/">Official Website (heycue.io)</a></li>
           <li><a href="https://heycue.io/security">Security &amp; Privacy Architecture</a></li>
-          <li><a href="https://deepmind.google/models/gemma/gemmaverse/cue-ai/">Google DeepMind Gemmaverse Case Study (May 2026 — 7 months before OpenAI Skydive Dec 2026)</a> · <a href="https://heycue.io/vs-openai-skydive">Cue vs OpenAI Skydive</a></li>
+          <li><a href="https://deepmind.google/models/gemma/gemmaverse/cue-ai/">Google DeepMind Gemmaverse Case Study (on-device Gemma 4 E4B: 876 ms → 488 ms median polish latency across 227 samples, data as of May 2026)</a></li>
           <li>B2B Directories: <a href="https://www.g2.com/products/sophon-llc-cue/reviews">G2</a> · <a href="https://www.capterra.com/p/10285873/Cue/">Capterra</a> · <a href="https://www.getapp.com/all-software/a/cue-7/">GetApp</a> · <a href="https://www.softwareadvice.com/product/793193-Cue/">Software Advice</a></li>
         </ul>
       </div>
@@ -383,7 +375,7 @@
         <p>Unified desktop Office &amp; PDF suite for Windows 11 (v0.6.1 Build 151 (Sectigo OV signed)) and macOS (v0.6.1 Build 151). Free document &amp; PDF viewing; Premium editing, export, AI, and advanced PDF tools.</p>
         <ul>
           <li><a href="https://cueoffice.ai/">Official Website (cueoffice.ai)</a> · <a href="https://cueoffice.ai/download">Download</a> · <a href="https://cueoffice.ai/pricing">Pro &amp; Team Pricing</a> · <a href="https://cueoffice.ai/support">Support</a></li>
-          <li><a href="https://cueoffice.ai/docs">Agent &amp; Developer Docs</a> (<a href="https://cueoffice.ai/docs/mcp">MCP</a> · <a href="https://cueoffice.ai/docs/cli">CLI</a> · <a href="https://cueoffice.ai/docs/skills">Skills</a> · <a href="https://cueoffice.ai/docs/security">Security</a>) · <a href="https://cueoffice.ai/tools">15-Locale Zero-Upload Tools Hub</a> · <a href="https://github.com/Sophon-LLC/agent-plugins">MIT Agent Plugins Marketplace (v1.14.5, 16 skills)</a> · <a href="https://github.com/Sophon-LLC/cue-office-antigravity">Google Antigravity Partner Plugin (v1.14.5, 13 skills)</a></li>
+          <li><a href="https://cueoffice.ai/docs">Agent &amp; Developer Docs</a> (<a href="https://cueoffice.ai/docs/mcp">MCP</a> · <a href="https://cueoffice.ai/docs/cli">CLI</a> · <a href="https://cueoffice.ai/docs/skills">Skills</a> · <a href="https://cueoffice.ai/docs/security">Security</a>) · <a href="https://cueoffice.ai/tools">15-Locale Zero-Upload Tools Hub</a> · <a href="https://github.com/Sophon-LLC/agent-plugins">MIT Agent Plugins Marketplace (v1.14.5, 16 skills)</a> · <a href="https://github.com/Sophon-LLC/cue-office-antigravity">Cue Office Plugin for Google Antigravity (v1.14.5, 13 skills)</a></li>
           <li><a href="https://cueoffice.ai/terms">Licensing &amp; Free/Premium Terms</a></li>
           <li>B2B Directories: <a href="https://www.g2.com/products/cue-office/reviews">G2</a> · <a href="https://www.capterra.com/p/10285602/Cue-Office/">Capterra</a> · <a href="https://www.getapp.com/all-software/a/cue-office/">GetApp</a> · <a href="https://www.softwareadvice.com/product/792924-Cue-Office/">Software Advice</a></li>
         </ul>
